@@ -11,7 +11,7 @@
     "states": {
       "with-handle": "fishbowl_handle.png",
       "without-handle": "fishbowl_no_handle.png",
-      "default": "fishbowl-with-handle.png"
+      "default": "fishbowl_handle.png"
     }
   },
   "transform": {

@@ -11,8 +11,8 @@
     "states": {
       "broken": "firealarm_no_handle.png",
       "repaired": "firealarm_with_handle.png",
-      "active": "fire-alarm-active.png",
-      "default": "fire-alarm-broken.png"
+      "active": "firealarm_with_handle.png",
+      "default": "firealarm_no_handle.png"
     }
   },
   "transform": {

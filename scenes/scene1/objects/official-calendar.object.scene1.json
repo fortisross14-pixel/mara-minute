@@ -11,7 +11,7 @@
     "states": {
       "today": "date_09.png",
       "tomorrow": "date_10.png",
-      "default": "calendar-state-1.png"
+      "default": "date_09.png"
     }
   },
   "transform": {

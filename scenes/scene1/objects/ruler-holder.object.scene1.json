@@ -11,7 +11,7 @@
     "states": {
       "rulers-present": "vase_rulers.png",
       "rulers-removed": "vase_empty.png",
-      "default": "ruler-holder-with-rulers.png"
+      "default": "vase_rulers.png"
     }
   },
   "transform": {

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "sea-windows",
+  "name": "Sea Windows",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": "",
+      "ship-visible": ""
+    }
+  },
+  "transform": {
+    "x": 600,
+    "y": 160,
+    "width": 170,
+    "height": 420,
+    "z": 12,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Sea Windows",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 700,
+    "y": 840,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Hotspot over the left harbour windows. Looking before/after the reveal gives different lines; a ship-visible overlay can be added as state art later."
+}

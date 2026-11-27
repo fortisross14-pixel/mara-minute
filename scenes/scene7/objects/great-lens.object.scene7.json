@@ -4,7 +4,7 @@
   "sceneId": "scene7",
   "id": "great-lens",
   "name": "Great Lens",
-  "type": "prop",
+  "type": "hotspot",
   "asset": {
     "path": "",
     "state": "dormant",
@@ -57,5 +57,5 @@
   },
   "character": null,
   "exit": null,
-  "notes": "Central beacon assembly with multiple visual states for the reveal sequence."
+  "notes": "Central beacon assembly with multiple visual states for the reveal sequence. Hotspot over the painted lens until reveal-state art exists."
 }

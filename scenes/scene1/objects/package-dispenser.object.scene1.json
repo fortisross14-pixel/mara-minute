@@ -10,10 +10,10 @@
     "state": "idle",
     "states": {
       "idle": "packaging_closed.png",
-      "package-locked": "package-dispenser-locked.png",
+      "package-locked": "packaging_closed.png",
       "package-released": "packaging_open.png",
-      "empty": "package-dispenser-empty.png",
-      "default": "package-dispenser-idle.png"
+      "empty": "packaging_open.png",
+      "default": "packaging_closed.png"
     }
   },
   "transform": {

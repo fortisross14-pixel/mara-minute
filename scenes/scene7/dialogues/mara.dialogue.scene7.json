@@ -67,6 +67,11 @@
           "id": "s7-reveal-004",
           "speakerId": "mara",
           "text": "Right. Of course the invisible cruise ship is real."
+        },
+        {
+          "id": "beat-end-hint",
+          "speakerId": "mara",
+          "text": "Somebody has to go and knock on its door."
         }
       ],
       "choices": [

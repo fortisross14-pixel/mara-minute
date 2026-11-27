@@ -213,7 +213,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Nib’s hat is up there, guarded by a mechanical seagull with the moral authority of a parking meter."
+          "value": "Mara: Nib\u2019s hat is up there, guarded by a mechanical seagull with the moral authority of a parking meter."
         }
       ]
     },
@@ -253,13 +253,13 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: It’s mechanical, angry, and above my pay grade. Literally."
+          "value": "Mara: It\u2019s mechanical, angry, and above my pay grade. Literally."
         }
       ]
     },
     {
       "id": "r-look-high-hat",
-      "name": "Look at inaccessible Captain’s Hat",
+      "name": "Look at inaccessible Captain\u2019s Hat",
       "event": {
         "type": "onLook",
         "targetType": "object",
@@ -273,13 +273,13 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Captain Nib’s hat. Currently under hostile mechanical occupation."
+          "value": "Mara: Captain Nib\u2019s hat. Currently under hostile mechanical occupation."
         }
       ]
     },
     {
       "id": "r-pickup-high-hat",
-      "name": "Try to pick up inaccessible Captain’s Hat",
+      "name": "Try to pick up inaccessible Captain\u2019s Hat",
       "event": {
         "type": "onPickUp",
         "targetType": "object",
@@ -293,7 +293,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Unless I’ve suddenly become twelve feet tall, that’s not happening."
+          "value": "Mara: Unless I\u2019ve suddenly become twelve feet tall, that\u2019s not happening."
         }
       ]
     },
@@ -350,7 +350,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain’s Hat drops to the dock."
+          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain\u2019s Hat drops to the dock."
         }
       ]
     },
@@ -407,7 +407,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain’s Hat drops to the dock."
+          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain\u2019s Hat drops to the dock."
         }
       ]
     },
@@ -493,7 +493,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: It’s still attached."
+          "value": "Mara: It\u2019s still attached."
         }
       ]
     },
@@ -526,7 +526,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I’m stealing."
+          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I\u2019m stealing."
         }
       ]
     },
@@ -607,7 +607,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I’m stealing."
+          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I\u2019m stealing."
         }
       ]
     },
@@ -661,7 +661,7 @@
     },
     {
       "id": "r-look-stall",
-      "name": "Look at Brine’s fish stall",
+      "name": "Look at Brine\u2019s fish stall",
       "event": {
         "type": "onLook",
         "targetType": "object",
@@ -695,7 +695,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: ‘FERRY DEPARTS WHEN READY.’ Which apparently counts as a timetable here."
+          "value": "Mara: \u2018FERRY DEPARTS WHEN READY.\u2019 Which apparently counts as a timetable here."
         }
       ]
     },
@@ -715,7 +715,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: That’s where Vellum’s trail leads. Assuming Captain Maritime Regulation ever leaves the dock."
+          "value": "Mara: That\u2019s where Vellum\u2019s trail leads. Assuming Captain Maritime Regulation ever leaves the dock."
         }
       ]
     },
@@ -866,7 +866,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: A duck call with amplification. The harbor can’t say I didn’t warn it."
+          "value": "Mara: A duck call with amplification. The harbor can\u2019t say I didn\u2019t warn it."
         }
       ]
     },
@@ -926,7 +926,7 @@
         {
           "type": "say",
           "targetId": "",
-          "value": "Mara: Looks nautical. Doesn’t make a sound."
+          "value": "Mara: Looks nautical. Doesn\u2019t make a sound."
         }
       ]
     },
@@ -997,7 +997,7 @@
     },
     {
       "id": "r-pickup-dropped-hat",
-      "name": "Pick up dropped Captain’s Hat",
+      "name": "Pick up dropped Captain\u2019s Hat",
       "event": {
         "type": "onPickUp",
         "targetType": "object",
@@ -1038,8 +1038,35 @@
       ]
     },
     {
+      "id": "r-look-captains-hat-rattle",
+      "name": "Look at the hat: hint that something is inside",
+      "event": {
+        "type": "onLook",
+        "targetType": "inventory",
+        "targetId": "captains-hat",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "duckCallFound",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nib\u2019s hat. Something rattles inside when I shake it. I could open it up."
+        }
+      ]
+    },
+    {
       "id": "r-open-captains-hat",
-      "name": "Open Captain’s Hat and find Duck Call",
+      "name": "Open Captain\u2019s Hat and find Duck Call",
       "event": {
         "type": "onOpen",
         "targetType": "inventory",
@@ -1076,7 +1103,7 @@
     },
     {
       "id": "r-pickup-sardines-display",
-      "name": "Try to take sardines from Brine’s display",
+      "name": "Try to take sardines from Brine\u2019s display",
       "event": {
         "type": "onPickUp",
         "targetType": "object",
@@ -1361,7 +1388,7 @@
     },
     {
       "id": "r-give-hat-nib-with-duck-call-found",
-      "name": "Return Captain’s Hat to Nib after finding Duck Call",
+      "name": "Return Captain\u2019s Hat to Nib after finding Duck Call",
       "event": {
         "type": "onGive",
         "targetType": "object",
@@ -1409,7 +1436,7 @@
     },
     {
       "id": "r-give-hat-nib-softlock-safe",
-      "name": "Return Captain’s Hat before finding Duck Call",
+      "name": "Return Captain\u2019s Hat before finding Duck Call",
       "event": {
         "type": "onGive",
         "targetType": "object",

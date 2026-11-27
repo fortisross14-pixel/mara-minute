@@ -5,13 +5,13 @@
     "width": 1280,
     "height": 800,
     "backgroundColor": "#111318",
-    "asset": "ChatGPT-Image-Aug-15-2026-01_00_25-PM-1-.png",
+    "asset": "gui-panel.png",
     "assetFit": "contain",
     "guiBackground": {
-      "x": 24,
-      "y": 475,
-      "width": 1200,
-      "height": 500
+      "x": 8,
+      "y": 604,
+      "width": 1264,
+      "height": 192
     }
   },
   "viewport": {
@@ -39,10 +39,10 @@
       "name": "open_button",
       "label": "",
       "transform": {
-        "x": 110,
-        "y": 625,
-        "width": 140,
-        "height": 65,
+        "x": 44,
+        "y": 612,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -64,10 +64,10 @@
       "name": "look button",
       "label": "",
       "transform": {
-        "x": 242,
-        "y": 625,
-        "width": 140,
-        "height": 65,
+        "x": 166,
+        "y": 612,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -89,10 +89,10 @@
       "name": "use button",
       "label": "Use",
       "transform": {
-        "x": 110,
-        "y": 684,
-        "width": 140,
-        "height": 65,
+        "x": 44,
+        "y": 670,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -114,10 +114,10 @@
       "name": "talk button",
       "label": "Talk",
       "transform": {
-        "x": 110,
-        "y": 738,
-        "width": 140,
-        "height": 65,
+        "x": 44,
+        "y": 728,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -139,10 +139,10 @@
       "name": "pickUp button",
       "label": "Pick up",
       "transform": {
-        "x": 245,
-        "y": 684,
-        "width": 140,
-        "height": 65,
+        "x": 166,
+        "y": 670,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -164,10 +164,10 @@
       "name": "give button",
       "label": "Give",
       "transform": {
-        "x": 252,
-        "y": 738,
-        "width": 140,
-        "height": 65,
+        "x": 166,
+        "y": 728,
+        "width": 116,
+        "height": 58,
         "z": 20
       },
       "action": {
@@ -189,21 +189,21 @@
       "name": "Inventory",
       "label": "Inventory",
       "transform": {
-        "x": 406,
-        "y": 666,
-        "width": 614,
-        "height": 134,
+        "x": 306,
+        "y": 648,
+        "width": 700,
+        "height": 136,
         "z": 20
       },
       "inventory": {
         "rows": 2,
-        "columns": 6,
-        "slotWidth": 96,
+        "columns": 7,
+        "slotWidth": 92,
         "slotHeight": 62,
         "direction": "horizontal"
       },
       "style": {
-        "background": "#20242b",
+        "background": "rgba(8,12,20,0.45)",
         "color": "#eee9dc"
       }
     },
@@ -213,10 +213,10 @@
       "name": "Save button",
       "label": "Save",
       "transform": {
-        "x": 1026,
-        "y": 650,
-        "width": 130,
-        "height": 64,
+        "x": 1066,
+        "y": 626,
+        "width": 140,
+        "height": 70,
         "z": 20
       },
       "action": {
@@ -238,10 +238,10 @@
       "name": "Load button",
       "label": "Load",
       "transform": {
-        "x": 1028,
-        "y": 703,
-        "width": 130,
-        "height": 65,
+        "x": 1066,
+        "y": 704,
+        "width": 140,
+        "height": 70,
         "z": 20
       },
       "action": {
@@ -263,10 +263,10 @@
       "name": "Interaction status",
       "label": "",
       "transform": {
-        "x": 412,
-        "y": 631,
-        "width": 606,
-        "height": 36,
+        "x": 306,
+        "y": 616,
+        "width": 700,
+        "height": 30,
         "z": 21
       },
       "style": {

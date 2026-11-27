@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "never-was-exit",
+  "name": "The Never Was",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1090,
+    "y": 160,
+    "width": 560,
+    "height": 270,
+    "z": 13,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "The Never Was",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1180,
+    "y": 880,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene0",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "r-s7-exit-available",
+    "hiddenUntilAvailable": true,
+    "blockedMessage": ""
+  },
+  "notes": "End of the lighthouse chapter: appears once the beacon reveals The Never Was. Leads back to the title screen until the next chapter exists."
+}
