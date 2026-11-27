@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene2",
+  "name": "Gannet’s End Harbor",
+  "notes": "Rebuilt harbor logic from the approved cross-scene puzzle structure. Brine introduces her three-question quiz only after the Mechanical Gull conversation and rewards exactly one significant sardine. The Long Rubber Glove is found in a Dock Supply Crate. Nib gives an Blank Department Slip, Brine cannot stamp it, and Mara must return to Scene 1 to sneak it into Pindle's stamping queue. The Department-stamped slip is then accepted by Nib. Hat and foghorn branches remain independently completable.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-09T20:40:00-04:00",
+  "updatedAt": "2026-08-16T22:57:39.409Z",
+  "sceneType": "gameplay"
+}

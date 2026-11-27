@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "records-room-exit",
+  "name": "Records & Shipping",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1058,
+    "y": 431,
+    "width": 242,
+    "height": 249,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Records & Shipping",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.207,
+      "y": 0,
+      "width": 0.793,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1194,
+    "y": 707,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene6",
+    "spawnPointId": "fromEntryHall",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": ""
+  },
+  "notes": "Right-side access to the records and shipping room."
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "maintenance-desk",
+  "name": "Maintenance Desk",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 323,
+    "y": 649,
+    "width": 187,
+    "height": 151,
+    "z": 26,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Maintenance Desk",
+    "actions": {
+      "look": {
+        "textResponse": "Tools, fresh pencil shavings and just enough maintenance to make 'abandoned' feel like a technicality."
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 486,
+    "y": 829,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Tool and paperwork station under the left wall lamps."
+}

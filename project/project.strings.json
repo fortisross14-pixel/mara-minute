@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-project-strings",
+  "defaultLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "entries": {}
+}

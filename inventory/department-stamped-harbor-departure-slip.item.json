@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "department-stamped-harbor-departure-slip",
+  "name": "Department-Stamped Harbor Departure Slip",
+  "description": "A Harbor Departure Slip carrying a completely irrelevant Department of Lost Causes seal.",
+  "pickupMessage": "You recovered a Department-Stamped Harbor Departure Slip.",
+  "asset": "ChatGPT-Image-Aug-13-2026-09_05_31-PM.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 2",
+  "sourceSceneId": ""
+}

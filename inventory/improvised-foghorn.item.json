@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "improvised-foghorn",
+  "name": "Improvised Foghorn",
+  "description": "A ridiculous but very loud duck-call, glove and funnel contraption.",
+  "pickupMessage": "You made an Improvised Foghorn.",
+  "asset": "ChatGPT-Image-Aug-11-2026-12_06_22-AM-9-.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 2",
+  "sourceSceneId": ""
+}

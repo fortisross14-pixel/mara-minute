@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene7",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "beacon-room-intro",
+  "nodes": [
+    {
+      "id": "beacon-room-intro",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s7-b001",
+          "speakerId": "mara",
+          "text": "Well."
+        },
+        {
+          "id": "s7-b002",
+          "speakerId": "mara",
+          "text": "That is a very large and extremely dramatic lighthouse beacon."
+        },
+        {
+          "id": "s7-b003",
+          "speakerId": "mara",
+          "text": "And somebody has kept it in working order."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s7-c001",
+          "text": "Inspect the machinery.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "scene7IntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "never-was-reveal",
+      "x": 760,
+      "y": 740,
+      "beats": [
+        {
+          "id": "s7-reveal-001",
+          "speakerId": "mara",
+          "text": "The whole lighthouse just woke up."
+        },
+        {
+          "id": "s7-reveal-002",
+          "speakerId": "mara",
+          "text": "Four. One. Seven."
+        },
+        {
+          "id": "s7-reveal-003",
+          "speakerId": "mara",
+          "text": "That was there the whole time?"
+        },
+        {
+          "id": "s7-reveal-004",
+          "speakerId": "mara",
+          "text": "Right. Of course the invisible cruise ship is real."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s7-reveal-close",
+          "text": "Continue.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

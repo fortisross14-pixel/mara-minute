@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene6",
+  "id": "vellum-beacon-instructions",
+  "name": "Vellum Beacon Instructions",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 838,
+    "y": 356,
+    "width": 69,
+    "height": 98,
+    "z": 25,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Vellum Beacon Instructions",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 878,
+    "y": 663,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Pinned/desk-side beacon transfer instructions. Reading reveals 46° N / 38° E and H. Vellum authorization."
+}

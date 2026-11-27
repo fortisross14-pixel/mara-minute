@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-cutscenes",
+  "sceneId": "scene1",
+  "cutscenes": [
+    {
+      "id": "cutscene-67j9hy",
+      "name": "New Cutscene",
+      "video": "Initial-cutscene.mp4",
+      "trigger": "enter",
+      "once": true,
+      "skippable": true,
+      "muted": false,
+      "fit": "contain",
+      "conditions": [],
+      "subtitles": [
+        {
+          "id": "subtitle-1786851038732",
+          "start": 0,
+          "end": 4,
+          "text": "Then, one perfectly ordinary morning, something ordinary appears."
+        },
+        {
+          "id": "subtitle-1786851187050",
+          "start": 4,
+          "end": 8,
+          "text": "Something that will change her day for the good"
+        },
+        {
+          "id": "subtitle-1786851230302",
+          "start": 8,
+          "end": 12,
+          "text": "\"Package pickup notice\""
+        },
+        {
+          "id": "subtitle-1786851270193",
+          "start": 12,
+          "end": 15,
+          "text": "\"Oh\""
+        }
+      ],
+      "beforeText": [
+        {
+          "id": "cutscene-text-1786851048239-in1ft",
+          "speakerId": "narrator",
+          "text": "This is Mara Quibble"
+        },
+        {
+          "id": "cutscene-text-1786851055904-aagye",
+          "speakerId": "narrator",
+          "text": "Young, bright, curious... and currently employed as a clerk at the Department of Lost Causes."
+        },
+        {
+          "id": "cutscene-text-1786851069143-nt2em",
+          "speakerId": "narrator",
+          "text": "Every day, Mara sorts through abandoned inventions, unfinished plans, unsent letters, cancelled journeys, and enough paperwork to make a lesser person reconsider the benefits of literacy"
+        },
+        {
+          "id": "cutscene-text-1786851121668-qsg1m",
+          "speakerId": "narrator",
+          "text": "She has always suspected there might be something more interesting waiting for her out there."
+        },
+        {
+          "id": "cutscene-text-1786851139984-efvpn",
+          "speakerId": "narrator",
+          "text": "So far, “out there” has mostly meant the other side of the filing cabinet."
+        }
+      ],
+      "afterText": [
+        {
+          "id": "cutscene-text-1786851297109-gijho",
+          "speakerId": "mara",
+          "text": "I need to see Mr. Pindle. Just when I thought the day could not get more boring"
+        }
+      ]
+    }
+  ]
+}

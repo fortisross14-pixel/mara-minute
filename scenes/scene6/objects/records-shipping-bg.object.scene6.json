@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene6",
+  "id": "records-shipping-bg",
+  "name": "Records & Shipping Background",
+  "type": "scenery",
+  "asset": {
+    "path": "Scene-6-background.png",
+    "state": "default",
+    "states": {
+      "default": "Scene-6-background.png"
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "width": 1900,
+    "height": 1060,
+    "z": 5,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": false,
+    "label": "Records & Shipping Background",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 950,
+    "y": 1030,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Full painted records/shipping room background."
+}

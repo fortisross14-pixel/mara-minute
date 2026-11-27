@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "ferry-departure-sign",
+  "name": "Ferry Departure Sign",
+  "type": "prop",
+  "asset": {
+    "path": "departure_post.png",
+    "state": "default",
+    "states": {
+      "default": "departure_post.png"
+    }
+  },
+  "transform": {
+    "x": 271,
+    "y": 410,
+    "width": 277,
+    "height": 250,
+    "z": 18,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Ferry Departure Sign",
+    "actions": {
+      "use": {
+        "textResponse": "I would need something to use it with."
+      },
+      "pickUp": {
+        "textResponse": "Eh... Nope."
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0.07416267942583732,
+      "y": 0.03508771929824561,
+      "width": 0.8668261562998405,
+      "height": 0.9649122807017544
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 442,
+    "y": 718,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Clue: FERRY DEPARTS WHEN READY (WHICH ISN’T NOW)."
+}

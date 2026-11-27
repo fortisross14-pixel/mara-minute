@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene4",
+  "id": "blocking-department-crate",
+  "name": "Blocking Department Crate",
+  "type": "prop",
+  "asset": {
+    "path": "",
+    "state": "blocking-obscured",
+    "states": {
+      "blocking-obscured": "",
+      "blocking-visible": "",
+      "hooked": "",
+      "moved-evidence": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1290,
+    "y": 326,
+    "width": 105,
+    "height": 72,
+    "z": 21,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Blocking Department Crate",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1235,
+    "y": 520,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Inside lighthouse cargo area, seen through service opening. Final state exposes Department/Vellum markings."
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene5",
+  "canvas": {
+    "width": 1800,
+    "height": 1013,
+    "backgroundColor": "#3b3f47"
+  },
+  "background": {
+    "path": "",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 1,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1800,
+      "bottom": 1013
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 387,
+      "y": 735
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 387,
+    "y": 735
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Entry Hall",
+      "x": 387,
+      "y": 735,
+      "facing": "right"
+    },
+    {
+      "id": "fromExterior",
+      "name": "From Lighthouse Exterior",
+      "x": 290,
+      "y": 845,
+      "facing": "right"
+    },
+    {
+      "id": "fromRecords",
+      "name": "From Records Room",
+      "x": 1450,
+      "y": 860,
+      "facing": "left"
+    },
+    {
+      "id": "fromBeacon",
+      "name": "From Beacon Room",
+      "x": 880,
+      "y": 760,
+      "facing": "down"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "entry-hall-floor",
+      "name": "Entry hall floor",
+      "enabled": true,
+      "points": [
+        {
+          "x": 268,
+          "y": 705
+        },
+        {
+          "x": 329,
+          "y": 686
+        },
+        {
+          "x": 394,
+          "y": 701
+        },
+        {
+          "x": 772,
+          "y": 709
+        },
+        {
+          "x": 967,
+          "y": 714
+        },
+        {
+          "x": 1092,
+          "y": 708
+        },
+        {
+          "x": 1211,
+          "y": 689
+        },
+        {
+          "x": 1264,
+          "y": 722
+        },
+        {
+          "x": 1339,
+          "y": 755
+        },
+        {
+          "x": 1476,
+          "y": 820
+        },
+        {
+          "x": 1729,
+          "y": 956
+        },
+        {
+          "x": 256,
+          "y": 953
+        },
+        {
+          "x": 233,
+          "y": 800
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "s5-depth-back",
+      "name": "Rear floor / base of walls",
+      "enabled": true,
+      "z": 26,
+      "points": [
+        {
+          "x": 140,
+          "y": 595
+        },
+        {
+          "x": 1715,
+          "y": 595
+        },
+        {
+          "x": 1715,
+          "y": 720
+        },
+        {
+          "x": 140,
+          "y": 720
+        }
+      ]
+    },
+    {
+      "id": "s5-depth-mid",
+      "name": "Middle walk band",
+      "enabled": true,
+      "z": 38,
+      "points": [
+        {
+          "x": 125,
+          "y": 720
+        },
+        {
+          "x": 1750,
+          "y": 720
+        },
+        {
+          "x": 1750,
+          "y": 850
+        },
+        {
+          "x": 125,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "s5-depth-front",
+      "name": "Foreground floor",
+      "enabled": true,
+      "z": 52,
+      "points": [
+        {
+          "x": 110,
+          "y": 850
+        },
+        {
+          "x": 1765,
+          "y": 850
+        },
+        {
+          "x": 1765,
+          "y": 1000
+        },
+        {
+          "x": 110,
+          "y": 1000
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "entry-hall-bg",
+    "mara",
+    "exterior-door-exit",
+    "beacon-stair-exit",
+    "records-room-exit",
+    "keeper-desk",
+    "notice-board",
+    "service-plaque",
+    "cargo-scuff-marks",
+    "wall-hooks",
+    "hanging-coat",
+    "coat-pocket"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "dock-supply-crate",
+  "name": "Dock Supply Crate",
+  "type": "prop",
+  "asset": {
+    "path": "dock-supply_closed.png",
+    "state": "closed",
+    "states": {
+      "closed": "dock-supply_closed.png",
+      "open": "dock-supply.png",
+      "empty": "",
+      "default": "dock-supply_closed.png"
+    }
+  },
+  "transform": {
+    "x": 718,
+    "y": 520,
+    "width": 206,
+    "height": 173,
+    "z": 31,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Dock Supply Crate",
+    "actions": {
+      "pickUp": {
+        "textResponse": "The entire box? That is too heavy!"
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 752,
+    "y": 701,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Specific interactable crate within the left-side dock clutter. Contains the Long Rubber Glove."
+}

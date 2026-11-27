@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "sardines-display",
+  "name": "Sardines",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 2183,
+    "y": 545,
+    "width": 68,
+    "height": 62,
+    "z": 32,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Sardines",
+    "actions": {
+      "look": {
+        "textResponse": "They look fresh."
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 2055,
+    "y": 735,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Display sardines at Brine's stall. The quiz reward is handed directly by Brine; this display cannot be freely looted."
+}

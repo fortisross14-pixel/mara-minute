@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "new-prop-4",
+  "name": "radiator",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 476,
+    "y": 429,
+    "width": 84,
+    "height": 84,
+    "z": 10,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "radiator",
+    "actions": {
+      "use": {
+        "textResponse": "It is already too hot in here"
+      },
+      "pickUp": {
+        "textResponse": "How am I supposed to put that on my pocket?"
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 506,
+    "y": 552,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": null,
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

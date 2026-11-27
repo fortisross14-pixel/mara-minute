@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene6",
+  "name": "Lighthouse Records / Shipping Room",
+  "notes": "Records / Shipping critical-path rebuild. Clues are read in place rather than collected as inventory. Shipping Ledger -> Transfer 417 -> Manifest Archive -> Special Transfer Manifest 417 establishes The Never Was, the beacon's purpose and code 4-1-7. Vellum Beacon Instructions independently establish 46° N / 38° E and Vellum authorization.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-13T00:30:00-04:00",
+  "updatedAt": "2026-08-16T19:42:01.143Z",
+  "sceneType": "gameplay"
+}

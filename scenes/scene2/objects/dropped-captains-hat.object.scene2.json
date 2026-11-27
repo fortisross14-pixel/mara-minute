@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "dropped-captains-hat",
+  "name": "Dropped Captain’s Hat",
+  "type": "prop",
+  "asset": {
+    "path": "",
+    "state": "dropped",
+    "states": {
+      "dropped": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 625,
+    "y": 585,
+    "width": 130,
+    "height": 80,
+    "z": 36,
+    "opacity": 1,
+    "visible": false,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Dropped Captain’s Hat",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 690,
+    "y": 720,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Shown after the gull is distracted."
+}

@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "mara",
+  "name": "mara",
+  "playable": true,
+  "walkSpeed": 400,
+  "defaultFacing": "right",
+  "notes": "",
+  "assets": {
+    "portrait": "",
+    "idle": "mara.png",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "Mara-idle.png",
+      "columns": 7,
+      "rows": 7,
+      "frames": 49,
+      "fps": 15,
+      "loop": true,
+      "loopDelaySeconds": 2,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.376953125,
+        "y": 0.166015625,
+        "width": 0.220703125,
+        "height": 0.68359375
+      },
+      "contentBounds": {
+        "x": 0.376953125,
+        "y": 0.166015625,
+        "width": 0.220703125,
+        "height": 0.68359375
+      },
+      "contentPixelWidth": 113,
+      "contentPixelHeight": 350,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 3584,
+      "sourceSheetPixelHeight": 3584,
+      "croppedSheetPixelWidth": 3584,
+      "croppedSheetPixelHeight": 3584,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": ""
+    },
+    "talk": {
+      "name": "talk",
+      "src": "Mara-talk-v1.png",
+      "columns": 7,
+      "rows": 7,
+      "frames": 49,
+      "fps": 15,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.376953125,
+        "y": 0.154296875,
+        "width": 0.33203125,
+        "height": 0.70703125
+      },
+      "contentBounds": {
+        "x": 0.376953125,
+        "y": 0.154296875,
+        "width": 0.33203125,
+        "height": 0.70703125
+      },
+      "contentPixelWidth": 170,
+      "contentPixelHeight": 362,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 3584,
+      "sourceSheetPixelHeight": 3584,
+      "croppedSheetPixelWidth": 3584,
+      "croppedSheetPixelHeight": 3584,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "right"
+    },
+    "pickup": {
+      "name": "pickup",
+      "src": "Mara-pickup-v1.png",
+      "columns": 7,
+      "rows": 7,
+      "frames": 49,
+      "fps": 15,
+      "loop": false,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.369140625,
+        "y": 0.158203125,
+        "width": 0.375,
+        "height": 0.697265625
+      },
+      "contentBounds": {
+        "x": 0.369140625,
+        "y": 0.158203125,
+        "width": 0.375,
+        "height": 0.697265625
+      },
+      "contentPixelWidth": 192,
+      "contentPixelHeight": 357,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 3584,
+      "sourceSheetPixelHeight": 3584,
+      "croppedSheetPixelWidth": 3584,
+      "croppedSheetPixelHeight": 3584,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "right"
+    },
+    "walk": {
+      "name": "walk",
+      "src": "Mara_walk_detailpng.png",
+      "columns": 7,
+      "rows": 7,
+      "frames": 49,
+      "fps": 16,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.3203125,
+        "y": 0.16015625,
+        "width": 0.37890625,
+        "height": 0.68359375
+      },
+      "contentBounds": {
+        "x": 0.3203125,
+        "y": 0.16015625,
+        "width": 0.37890625,
+        "height": 0.68359375
+      },
+      "contentPixelWidth": 194,
+      "contentPixelHeight": 350,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 3584,
+      "sourceSheetPixelHeight": 3584,
+      "croppedSheetPixelWidth": 3584,
+      "croppedSheetPixelHeight": 3584,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "right"
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": [],
+  "textColor": "#ff75d6"
+}

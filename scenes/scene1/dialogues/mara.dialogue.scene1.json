@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene1",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "intro",
+  "nodes": [
+    {
+      "id": "intro",
+      "x": 100,
+      "y": 100,
+      "beats": [
+        {
+          "id": "beat-001",
+          "speakerId": "mara",
+          "text": "Here I am again. Me and Mr. Pindle. Gives me the chills."
+        },
+        {
+          "id": "beat-m3g3wq",
+          "speakerId": "mara",
+          "text": "I hope I can get my package quickly and disappear. "
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-001",
+          "text": "Find the package.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "introSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "package-picked-up",
+      "x": 360,
+      "y": 100,
+      "beats": [
+        {
+          "id": "beat-002",
+          "speakerId": "mara",
+          "text": "Finally. The impossible package, now merely suspicious."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-002",
+          "text": "Put it in inventory.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "package-reveal",
+      "x": 620,
+      "y": 100,
+      "beats": [
+        {
+          "id": "beat-003",
+          "speakerId": "mara",
+          "text": "The handwriting is mine."
+        },
+        {
+          "id": "beat-004",
+          "speakerId": "mara",
+          "text": "“Go to Gannet’s End Harbor. Find Captain Nib. Take the lighthouse key.”"
+        },
+        {
+          "id": "beat-005",
+          "speakerId": "mara",
+          "text": "“Vellum is involved. Do not let him start the Clock.”"
+        },
+        {
+          "id": "beat-006",
+          "speakerId": "mara",
+          "text": "“And whatever happens at 4:17, don’t trust the schedule. —Mara.”"
+        },
+        {
+          "id": "beat-007",
+          "speakerId": "mara",
+          "text": "A note from myself, a broken watch, a passenger card for The Never Was, a lighthouse key, and a photograph of Vellum. Fine. Harbor first. Existential crisis later."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-003",
+          "text": "Put the contents away.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "removeItem",
+              "targetId": "impossible-package",
+              "value": ""
+            },
+            {
+              "type": "giveItem",
+              "targetId": "future-mara-letter",
+              "value": ""
+            },
+            {
+              "type": "giveItem",
+              "targetId": "cracked-pocket-watch",
+              "value": ""
+            },
+            {
+              "type": "giveItem",
+              "targetId": "never-was-passenger-card",
+              "value": ""
+            },
+            {
+              "type": "giveItem",
+              "targetId": "lighthouse-service-key",
+              "value": ""
+            },
+            {
+              "type": "giveItem",
+              "targetId": "vellum-photograph",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "packageOpened",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "watch_check",
+              "value": "true"
+            },
+            {
+              "type": "say",
+              "targetId": "",
+              "value": "New objective: Ask Mr. Pindle about the broken watch."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

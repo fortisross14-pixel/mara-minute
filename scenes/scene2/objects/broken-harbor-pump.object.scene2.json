@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "broken-harbor-pump",
+  "name": "Broken Harbor Pump",
+  "type": "prop",
+  "asset": {
+    "path": "broken_pump.png",
+    "state": "funnel-attached",
+    "states": {
+      "funnel-attached": "broken_pump.png",
+      "funnel-removed": "broken_pump_without.png",
+      "default": "broken_pump.png"
+    }
+  },
+  "transform": {
+    "x": 1580,
+    "y": 459,
+    "width": 180,
+    "height": 195,
+    "z": 13,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Broken Harbor Pump",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1675,
+    "y": 668,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Brass funnel begins attached."
+}

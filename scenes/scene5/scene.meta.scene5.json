@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene5",
+  "name": "Lighthouse Entry Hall",
+  "notes": "Lighthouse Entry Hall critical-path rebuild. The existing background, walk areas, depth bands and exits are preserved. A hanging coat/pocket investigation yields the Beacon Control Key; Scene 6 and Scene 7 remain freely reachable. Only stateful interactions use logic rules; obsolete desk/notice tracking flags were removed.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-13T00:30:00-04:00",
+  "updatedAt": "2026-08-16T19:43:18.984Z",
+  "sceneType": "gameplay"
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene4",
+  "id": "lighthouse-interior-exit",
+  "name": "Enter Lighthouse",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1575,
+    "y": 265,
+    "width": 125,
+    "height": 205,
+    "z": 23,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Enter Lighthouse",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1515,
+    "y": 510,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene5",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "r-s4-exit-available",
+    "hiddenUntilAvailable": true,
+    "blockedMessage": "Mara: The entrance is not open yet."
+  },
+  "notes": "Hidden until lighthouseDoorOpened; then transitions to Scene 5."
+}

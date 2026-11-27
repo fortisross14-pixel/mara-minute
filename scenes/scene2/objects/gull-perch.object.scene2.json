@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "gull-perch",
+  "name": "Gull Perch / Dock Post",
+  "type": "prop",
+  "asset": {
+    "path": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.png",
+    "state": "default",
+    "states": {
+      "default": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.png"
+    }
+  },
+  "transform": {
+    "x": 471,
+    "y": 336,
+    "width": 300,
+    "height": 315,
+    "z": 18,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Gull Perch / Dock Post",
+    "actions": {
+      "pickUp": {
+        "textResponse": "That is too heavy."
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0.240234375,
+      "y": 0.010416666666666666,
+      "width": 0.5068359375,
+      "height": 0.970703125
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 637,
+    "y": 710,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Decorative perch supporting the Mechanical Gull."
+}

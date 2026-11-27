@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene4",
+  "id": "lighthouse-door",
+  "name": "Lighthouse Entrance",
+  "type": "prop",
+  "asset": {
+    "path": "",
+    "state": "locked-blocked",
+    "states": {
+      "locked-blocked": "",
+      "unlocked-blocked": "",
+      "locked-clear": "",
+      "unlocked-clear": "",
+      "open": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1570,
+    "y": 258,
+    "width": 135,
+    "height": 220,
+    "z": 22,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Lighthouse Entrance",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1515,
+    "y": 510,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "The Lighthouse Service Key genuinely unlocks it; crate must also be moved before it opens. Separate interior exit activates after open."
+}

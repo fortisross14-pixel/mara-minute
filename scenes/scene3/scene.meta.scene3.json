@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene3",
+  "name": "Ferry Crossing",
+  "notes": "Placeholder-visual gameplay package for the short Misty Minnow crossing. Reuses global Mara and Captain Nib. No prior Scene 2 puzzle item is required. Fog is triggered deterministically by forward exploration or the optional Nib conversation; no timer dependency.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-11T23:55:00-04:00",
+  "updatedAt": "2026-08-16T04:40:32.418Z",
+  "sceneType": "gameplay"
+}

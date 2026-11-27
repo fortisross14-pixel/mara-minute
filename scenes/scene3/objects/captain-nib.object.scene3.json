@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene3",
+  "id": "captain-nib",
+  "name": "Captain Barnaby Nib",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "with-hat",
+    "states": {
+      "with-hat": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 894.5054644808744,
+    "y": 451,
+    "width": 122.98907103825137,
+    "height": 317,
+    "z": 38,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0.3879781420765027
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Captain Barnaby Nib",
+    "actions": {
+      "look": {
+        "textResponse": "The man. The myth. "
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 840,
+    "y": 786,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "captain-nib",
+    "displayName": "Captain Barnaby Nib",
+    "role": "npc",
+    "walkSpeed": 160
+  },
+  "exit": null,
+  "notes": "Existing Nib, ideally in hat state after Scene 2.",
+  "speechAnchor": {
+    "x": -0.125,
+    "y": -0.225
+  }
+}

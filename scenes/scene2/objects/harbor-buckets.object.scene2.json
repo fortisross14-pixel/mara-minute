@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "harbor-buckets",
+  "name": "Buckets and Dock Clutter",
+  "type": "prop",
+  "asset": {
+    "path": "dock_clutter.png",
+    "state": "default",
+    "states": {
+      "default": "dock_clutter.png"
+    }
+  },
+  "transform": {
+    "x": 1181,
+    "y": 523,
+    "width": 221,
+    "height": 156,
+    "z": 28,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Buckets and Dock Clutter",
+    "actions": {
+      "pickUp": {
+        "ruleId": "",
+        "textResponse": "I still consider I have some decency. I will not touch that pile of trash."
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1263,
+    "y": 681,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Decorative harbor clutter."
+}

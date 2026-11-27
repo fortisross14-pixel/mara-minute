@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene6",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "records-room-intro",
+  "nodes": [
+    {
+      "id": "records-room-intro",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s6-b001",
+          "speakerId": "mara",
+          "text": "This is less ‘abandoned lighthouse’ and more ‘smug filing system with sea access.’"
+        },
+        {
+          "id": "s6-b002",
+          "speakerId": "mara",
+          "text": "If the Department has been moving things through here, the paperwork should be too self-important to hide properly."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s6-c001",
+          "text": "Search the room.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "scene6IntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shipping-ledger-discovery",
+      "x": 450,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s6-b010",
+          "speakerId": "mara",
+          "text": "Most of this is ancient maintenance paperwork… but these transfers are recent."
+        },
+        {
+          "id": "s6-b011",
+          "speakerId": "mara",
+          "text": "Transfer 417. That one keeps appearing."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s6-c010",
+          "text": "Remember 417.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "manifest-archive-found",
+      "x": 780,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s6-b020",
+          "speakerId": "mara",
+          "text": "Transfer 417. Let’s see…"
+        },
+        {
+          "id": "s6-b021",
+          "speakerId": "mara",
+          "text": "There. Special Transfer 417."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s6-c020",
+          "text": "Read the manifest.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "manifest-417-read",
+      "x": 1110,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s6-b030",
+          "speakerId": "mara",
+          "text": "‘SPECIAL TRANSFER 417. Transfer Point: Lighthouse Station. Carrier: THE NEVER WAS. Signal Code: 4 - 1 - 7.’"
+        },
+        {
+          "id": "s6-b031",
+          "speakerId": "mara",
+          "text": "The Never Was. So that’s the ship."
+        },
+        {
+          "id": "s6-b032",
+          "speakerId": "mara",
+          "text": "And the lighthouse isn’t just marking the coast. They’ve been using it to signal the ship."
+        },
+        {
+          "id": "s6-b033",
+          "speakerId": "mara",
+          "text": "Signal code: four-one-seven."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s6-c030",
+          "text": "Put the manifest back.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "vellum-instructions-read",
+      "x": 1440,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s6-b040",
+          "speakerId": "mara",
+          "text": "‘BEACON TRANSFER ALIGNMENT. Primary Bearing: 46° N. Secondary Bearing: 38° E.’"
+        },
+        {
+          "id": "s6-b041",
+          "speakerId": "mara",
+          "text": "Forty-six north. Thirty-eight east."
+        },
+        {
+          "id": "s6-b042",
+          "speakerId": "mara",
+          "text": "‘Director Authorization: H. VELLUM.’"
+        },
+        {
+          "id": "s6-b043",
+          "speakerId": "mara",
+          "text": "Signed by Vellum. So much for this being some forgotten lighthouse."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s6-c040",
+          "text": "Remember the alignment.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

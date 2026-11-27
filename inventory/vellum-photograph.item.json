@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "vellum-photograph",
+  "name": "Vellum Photograph",
+  "description": "A photograph of Director Vellum aboard The Never Was.",
+  "pickupMessage": "You found a photograph of Director Vellum.",
+  "asset": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-4-.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 1",
+  "sourceSceneId": ""
+}

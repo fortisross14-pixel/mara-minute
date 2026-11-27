@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "department-return-exit",
+  "name": "Back to the Department",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 525,
+    "width": 115,
+    "height": 285,
+    "z": 24,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Back to the Department",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 135,
+    "y": 720,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene1",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "r-return-department-available",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": "Mara: I should talk to Captain Nib before heading back."
+  },
+  "notes": "Cross-scene puzzle route back to Scene 1. Becomes available after Nib gives Mara the unstamped departure slip."
+}

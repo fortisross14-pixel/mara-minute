@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "impossible-package-scene",
+  "name": "Impossible Package",
+  "type": "prop",
+  "asset": {
+    "path": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png",
+    "state": "accessible",
+    "states": {
+      "accessible": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png",
+      "default": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png"
+    }
+  },
+  "transform": {
+    "x": 1190,
+    "y": 485,
+    "width": 90,
+    "height": 65,
+    "z": 35,
+    "opacity": 1,
+    "visible": false,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Impossible Package",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.04,
+      "y": 0.04,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1125,
+    "y": 625,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Hidden until the dispenser releases it; hidden again after pickup."
+}

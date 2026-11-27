@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "mara",
+  "name": "Mara Quibble",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 165,
+    "y": 439,
+    "width": 113.64571428571428,
+    "height": 352,
+    "z": 40,
+    "opacity": 1,
+    "visible": true,
+    "flipX": true,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "custom",
+    "anchorX": 0.531,
+    "anchorY": 0.949,
+    "aspectRatio": 0.32285714285714284
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Mara Quibble",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 225,
+    "y": 776,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "mara",
+    "displayName": "Mara Quibble",
+    "role": "playable",
+    "walkSpeed": 400
+  },
+  "exit": null,
+  "notes": "Playable character instance."
+}

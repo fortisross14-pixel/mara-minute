@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "madame-brine",
+  "name": "Madame Brine",
+  "type": "character",
+  "asset": {
+    "path": "madame.png",
+    "state": "default",
+    "states": {
+      "default": "madame.png"
+    }
+  },
+  "transform": {
+    "x": 1806,
+    "y": 386,
+    "width": 248,
+    "height": 331,
+    "z": 38,
+    "opacity": 1,
+    "visible": true,
+    "flipX": true,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0.75
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Madame Brine",
+    "actions": {
+      "talk": {
+        "dialogueId": "madame-brine",
+        "ruleId": ""
+      },
+      "look": {
+        "textResponse": "What a woman."
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1809,
+    "y": 719,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "madame-brine",
+    "displayName": "Madame Brine",
+    "role": "npc",
+    "walkSpeed": 150
+  },
+  "exit": null,
+  "notes": "Behind/beside the fish stall."
+}

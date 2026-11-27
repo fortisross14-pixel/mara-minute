@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "ruler-holder",
+  "name": "Lost-property vase",
+  "type": "prop",
+  "asset": {
+    "path": "vase_rulers.png",
+    "state": "rulers-present",
+    "states": {
+      "rulers-present": "vase_rulers.png",
+      "rulers-removed": "vase_empty.png",
+      "default": "ruler-holder-with-rulers.png"
+    }
+  },
+  "transform": {
+    "x": 1791,
+    "y": 265,
+    "width": 70,
+    "height": 103,
+    "z": 10,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Lost-property vase",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.04,
+      "y": 0.04,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1784,
+    "y": 633,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "One pickup gives both Short Ruler and Long Ruler. Positioned immediately left of the lost-items cabinet."
+}

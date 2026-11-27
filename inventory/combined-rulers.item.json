@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "combined-rulers",
+  "name": "Combined Rulers",
+  "description": "Two rulers joined into one long, not-yet-grabby tool.",
+  "pickupMessage": "You made Combined Rulers.",
+  "asset": "combined_rulers.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 1",
+  "sourceSceneId": ""
+}

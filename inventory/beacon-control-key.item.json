@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "beacon-control-key",
+  "name": "Beacon Control Key",
+  "description": "An old brass lighthouse control key. Surprisingly specific.",
+  "pickupMessage": "You found the Beacon Control Key.",
+  "asset": "",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": false,
+    "pickUp": false,
+    "give": false,
+    "open": false,
+    "close": false,
+    "push": false,
+    "pull": false
+  },
+  "folder": "Scene 5",
+  "sourceSceneId": "scene5"
+}

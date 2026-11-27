@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene3",
+  "canvas": {
+    "width": 1630,
+    "height": 1000,
+    "backgroundColor": "#34464b"
+  },
+  "background": {
+    "path": "",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 0.85,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1630,
+      "bottom": 1000
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 554,
+      "y": 821
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 554,
+    "y": 821
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Aboard the Misty Minnow",
+      "x": 554,
+      "y": 821,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "ferry-deck-walk",
+      "name": "Misty Minnow passenger deck",
+      "enabled": true,
+      "points": [
+        {
+          "x": 365,
+          "y": 654
+        },
+        {
+          "x": 684,
+          "y": 604
+        },
+        {
+          "x": 769,
+          "y": 616
+        },
+        {
+          "x": 895,
+          "y": 670
+        },
+        {
+          "x": 890,
+          "y": 782
+        },
+        {
+          "x": 1089,
+          "y": 778
+        },
+        {
+          "x": 1389,
+          "y": 819
+        },
+        {
+          "x": 1475,
+          "y": 859
+        },
+        {
+          "x": 1487,
+          "y": 955
+        },
+        {
+          "x": 268,
+          "y": 955
+        },
+        {
+          "x": 247,
+          "y": 884
+        },
+        {
+          "x": 259,
+          "y": 768
+        },
+        {
+          "x": 303,
+          "y": 692
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "s3-depth-rear",
+      "name": "Rear / rail-side deck",
+      "enabled": true,
+      "z": 28,
+      "points": [
+        {
+          "x": 245,
+          "y": 570
+        },
+        {
+          "x": 1120,
+          "y": 570
+        },
+        {
+          "x": 1120,
+          "y": 700
+        },
+        {
+          "x": 245,
+          "y": 700
+        }
+      ]
+    },
+    {
+      "id": "s3-depth-mid",
+      "name": "Middle deck",
+      "enabled": true,
+      "z": 40,
+      "points": [
+        {
+          "x": 235,
+          "y": 700
+        },
+        {
+          "x": 1585,
+          "y": 700
+        },
+        {
+          "x": 1585,
+          "y": 820
+        },
+        {
+          "x": 235,
+          "y": 820
+        }
+      ]
+    },
+    {
+      "id": "s3-depth-front",
+      "name": "Foreground deck",
+      "enabled": true,
+      "z": 54,
+      "points": [
+        {
+          "x": 235,
+          "y": 820
+        },
+        {
+          "x": 1615,
+          "y": 820
+        },
+        {
+          "x": 1615,
+          "y": 965
+        },
+        {
+          "x": 235,
+          "y": 965
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "misty-minnow-deck",
+    "mara",
+    "captain-nib",
+    "signal-lamp",
+    "dirty-rag-prop",
+    "maintenance-box",
+    "fog-bank",
+    "forward-view",
+    "lighthouse-silhouette",
+    "dock-exit"
+  ]
+}

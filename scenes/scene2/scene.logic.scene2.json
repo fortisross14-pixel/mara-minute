@@ -1,0 +1,1503 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene2",
+  "variables": [
+    {
+      "id": "nibPassageRequested",
+      "name": "nibPassageRequested",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "departureSlipReceived",
+      "name": "departureSlipReceived",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "brineInterviewStarted",
+      "name": "brineInterviewStarted",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "brineInterviewMistake",
+      "name": "brineInterviewMistake",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "brineInterviewPassed",
+      "name": "brineInterviewPassed",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "sardineReceived",
+      "name": "sardineReceived",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "gullDistracted",
+      "name": "gullDistracted",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "hatDropped",
+      "name": "hatDropped",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "hatTaken",
+      "name": "hatTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "duckCallFound",
+      "name": "duckCallFound",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "hatReturned",
+      "name": "hatReturned",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "funnelInspected",
+      "name": "funnelInspected",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "funnelTaken",
+      "name": "funnelTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "rubberGloveReceived",
+      "name": "rubberGloveReceived",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "amplifiedDuckCallMade",
+      "name": "amplifiedDuckCallMade",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "foghornMade",
+      "name": "foghornMade",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "foghornDelivered",
+      "name": "foghornDelivered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "departureSlipStamped",
+      "name": "departureSlipStamped",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "departureSlipDelivered",
+      "name": "departureSlipDelivered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "nibReadyToSail",
+      "name": "nibReadyToSail",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "harborComplete",
+      "name": "harborComplete",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "brineQuizUnlocked",
+      "name": "brineQuizUnlocked",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "dockSupplyCrateOpened",
+      "name": "dockSupplyCrateOpened",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-nib-talk-initial",
+      "name": "Talk to Nib before passage request",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "nibPassageRequested",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "initial"
+        }
+      ]
+    },
+    {
+      "id": "r-nib-talk-topics",
+      "name": "Talk to Nib after passage request",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "nibPassageRequested",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "topics"
+        }
+      ]
+    },
+    {
+      "id": "r-look-gull",
+      "name": "Look at Mechanical Gull",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "mechanical-gull",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nib’s hat is up there, guarded by a mechanical seagull with the moral authority of a parking meter."
+        }
+      ]
+    },
+    {
+      "id": "r-talk-gull",
+      "name": "Talk to Mechanical Gull",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mechanical-gull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mechanical clicking and metallic squawking. Mara: Excellent. A bird with customer-service training."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-gull",
+      "name": "Try to pick up Mechanical Gull",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "mechanical-gull",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It’s mechanical, angry, and above my pay grade. Literally."
+        }
+      ]
+    },
+    {
+      "id": "r-look-high-hat",
+      "name": "Look at inaccessible Captain’s Hat",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "captains-hat-on-gull",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Captain Nib’s hat. Currently under hostile mechanical occupation."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-high-hat",
+      "name": "Try to pick up inaccessible Captain’s Hat",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "captains-hat-on-gull",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Unless I’ve suddenly become twelve feet tall, that’s not happening."
+        }
+      ]
+    },
+    {
+      "id": "r-gull-sardine-use",
+      "name": "Use Sardine on Mechanical Gull",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "mechanical-gull",
+        "verb": "use",
+        "itemId": "sardine",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatDropped",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "sardine",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "mechanical-gull",
+          "value": "perched-without-hat"
+        },
+        {
+          "type": "hideObject",
+          "targetId": "captains-hat-on-gull",
+          "value": ""
+        },
+        {
+          "type": "showObject",
+          "targetId": "dropped-captains-hat",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "gullDistracted",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hatDropped",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain’s Hat drops to the dock."
+        }
+      ]
+    },
+    {
+      "id": "r-gull-sardine-give",
+      "name": "Give Sardine on Mechanical Gull",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "mechanical-gull",
+        "verb": "give",
+        "itemId": "sardine",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatDropped",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "sardine",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "mechanical-gull",
+          "value": "perched-without-hat"
+        },
+        {
+          "type": "hideObject",
+          "targetId": "captains-hat-on-gull",
+          "value": ""
+        },
+        {
+          "type": "showObject",
+          "targetId": "dropped-captains-hat",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "gullDistracted",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hatDropped",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The gull dives for the sardine with the precision of a tax auditor. The Captain’s Hat drops to the dock."
+        }
+      ]
+    },
+    {
+      "id": "r-look-pump-attached",
+      "name": "Look at broken pump with funnel",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The pump is dead, but that brass funnel looks very much alive."
+        },
+        {
+          "type": "setVariable",
+          "targetId": "funnelInspected",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-look-pump-removed",
+      "name": "Look at pump after funnel removed",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-removed"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A dead pump, now slightly less accessorized."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-pump",
+      "name": "Try to pick up funnel directly",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It’s still attached."
+        }
+      ]
+    },
+    {
+      "id": "r-pump-use-early",
+      "name": "Use pump before inspecting funnel",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        },
+        {
+          "left": "variable",
+          "key": "funnelInspected",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I’m stealing."
+        }
+      ]
+    },
+    {
+      "id": "r-pump-use-take",
+      "name": "Remove Brass Funnel by use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        },
+        {
+          "left": "variable",
+          "key": "funnelInspected",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "brass-funnel",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "broken-harbor-pump",
+          "value": "funnel-removed"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "funnelTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Harbor maintenance loses a funnel. Maritime engineering gains a possibility."
+        }
+      ]
+    },
+    {
+      "id": "r-pump-pull-early",
+      "name": "Pull pump before inspecting funnel",
+      "event": {
+        "type": "onPull",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "pull",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        },
+        {
+          "left": "variable",
+          "key": "funnelInspected",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Before I start dismantling municipal equipment, I should at least look at what I’m stealing."
+        }
+      ]
+    },
+    {
+      "id": "r-pump-pull-take",
+      "name": "Remove Brass Funnel by pull",
+      "event": {
+        "type": "onPull",
+        "targetType": "object",
+        "targetId": "broken-harbor-pump",
+        "verb": "pull",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "broken-harbor-pump",
+          "op": "equals",
+          "value": "funnel-attached"
+        },
+        {
+          "left": "variable",
+          "key": "funnelInspected",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "brass-funnel",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "broken-harbor-pump",
+          "value": "funnel-removed"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "funnelTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Harbor maintenance loses a funnel. Maritime engineering gains a possibility."
+        }
+      ]
+    },
+    {
+      "id": "r-look-stall",
+      "name": "Look at Brine’s fish stall",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "brines-fish-stall",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Fish, knives, paperwork, and exactly one expression of disapproval. The full retail experience."
+        }
+      ]
+    },
+    {
+      "id": "r-look-ferry-sign",
+      "name": "Read ferry departure sign",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "ferry-departure-sign",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: ‘FERRY DEPARTS WHEN READY.’ Which apparently counts as a timetable here."
+        }
+      ]
+    },
+    {
+      "id": "r-look-lighthouse",
+      "name": "Look at distant lighthouse",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "distant-lighthouse",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That’s where Vellum’s trail leads. Assuming Captain Maritime Regulation ever leaves the dock."
+        }
+      ]
+    },
+    {
+      "id": "r-look-minnow",
+      "name": "Look at Misty Minnow",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "misty-minnow",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The Misty Minnow. Small ferry, large name, questionable relationship with maintenance."
+        }
+      ]
+    },
+    {
+      "id": "r-use-minnow-blocked",
+      "name": "Try to board before Nib is ready",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "misty-minnow",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "nibReadyToSail",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "boat-blocked"
+        }
+      ]
+    },
+    {
+      "id": "r-use-minnow-ready",
+      "name": "Use ferry when ready",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "misty-minnow",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "nibReadyToSail",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "ready-prompt"
+        }
+      ]
+    },
+    {
+      "id": "r-give-foghorn-nib",
+      "name": "Give Improvised Foghorn to Nib",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "give",
+        "itemId": "improvised-foghorn",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "foghornDelivered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "improvised-foghorn",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "foghornDelivered",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "foghorn-delivered"
+        }
+      ]
+    },
+    {
+      "id": "r-craft-amplified-duck-call",
+      "name": "Craft Amplified Duck Call",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "brass-funnel",
+        "verb": "",
+        "itemId": "duck-call",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "duck-call",
+          "value": ""
+        },
+        {
+          "type": "removeItem",
+          "targetId": "brass-funnel",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "amplified-duck-call",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "amplifiedDuckCallMade",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A duck call with amplification. The harbor can’t say I didn’t warn it."
+        }
+      ]
+    },
+    {
+      "id": "r-craft-improvised-foghorn",
+      "name": "Craft Improvised Foghorn",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "long-rubber-glove",
+        "verb": "",
+        "itemId": "amplified-duck-call",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "amplified-duck-call",
+          "value": ""
+        },
+        {
+          "type": "removeItem",
+          "targetId": "long-rubber-glove",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "improvised-foghorn",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "foghornMade",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Maritime engineering has officially lowered its standards."
+        }
+      ]
+    },
+    {
+      "id": "r-invalid-glove-funnel",
+      "name": "Try Rubber Glove + Brass Funnel",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "brass-funnel",
+        "verb": "",
+        "itemId": "long-rubber-glove",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Looks nautical. Doesn’t make a sound."
+        }
+      ]
+    },
+    {
+      "id": "r-invalid-duck-glove",
+      "name": "Try Duck Call + Rubber Glove",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "duck-call",
+        "verb": "",
+        "itemId": "long-rubber-glove",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Now it sounds like an asthmatic duck."
+        }
+      ]
+    },
+    {
+      "id": "r-check-nib-ready",
+      "name": "Set Nib ready when all three requirements are delivered",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatReturned",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "foghornDelivered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "departureSlipDelivered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "nibReadyToSail",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "nibReadyToSail",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-dropped-hat",
+      "name": "Pick up dropped Captain’s Hat",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "dropped-captains-hat",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "captains-hat",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "dropped-captains-hat",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hatTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Got it. Something is rattling around inside."
+        }
+      ]
+    },
+    {
+      "id": "r-open-captains-hat",
+      "name": "Open Captain’s Hat and find Duck Call",
+      "event": {
+        "type": "onOpen",
+        "targetType": "inventory",
+        "targetId": "captains-hat",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "duckCallFound",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "duck-call",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "duckCallFound",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A duck call. Either Nib keeps emergency equipment in his hat, or he is nesting."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-sardines-display",
+      "name": "Try to take sardines from Brine’s display",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "sardines-display",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "sardineReceived",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "madame-brine",
+          "value": "sardine-stop"
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-sardines-after-prize",
+      "name": "Try to take another sardine after winning quiz",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "sardines-display",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "sardineReceived",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I already have the significant sardine. Apparently significance is rationed."
+        }
+      ]
+    },
+    {
+      "id": "r-look-dock-supply-crate-closed",
+      "name": "Look at closed Dock Supply Crate",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "dock-supply-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dockSupplyCrateOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Harbor supplies. Mostly rope, rust and things nobody wanted to inventory."
+        }
+      ]
+    },
+    {
+      "id": "r-open-dock-supply-crate",
+      "name": "Open Dock Supply Crate",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "dock-supply-crate",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dockSupplyCrateOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "long-rubber-glove",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "dockSupplyCrateOpened",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "rubberGloveReceived",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "dock-supply-crate",
+          "value": "open"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A very long rubber glove. Either somebody has very long arms or very strong feelings about fish."
+        }
+      ]
+    },
+    {
+      "id": "r-use-dock-supply-crate",
+      "name": "Use Dock Supply Crate to open it",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "dock-supply-crate",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dockSupplyCrateOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "long-rubber-glove",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "dockSupplyCrateOpened",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "rubberGloveReceived",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "dock-supply-crate",
+          "value": "open"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A very long rubber glove. Either somebody has very long arms or very strong feelings about fish."
+        }
+      ]
+    },
+    {
+      "id": "r-look-dock-supply-crate-open",
+      "name": "Look at opened Dock Supply Crate",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "dock-supply-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dockSupplyCrateOpened",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Rope, rust, and a glove-shaped absence."
+        }
+      ]
+    },
+    {
+      "id": "r-return-department-available",
+      "name": "Return to Department after receiving departure slip",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "departureSlipReceived",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    },
+    {
+      "id": "r-give-unstamped-slip-nib",
+      "name": "Give unstamped Departure Slip to Nib",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "give",
+        "itemId": "blank-harbor-departure-slip",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "blank-slip-rejected"
+        }
+      ]
+    },
+    {
+      "id": "r-give-department-stamped-slip-nib",
+      "name": "Give Department-stamped Departure Slip to Nib",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "give",
+        "itemId": "stamped-harbor-departure-slip",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "departureSlipDelivered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "stamped-harbor-departure-slip",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "departureSlipStamped",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "departureSlipDelivered",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "slip-delivered"
+        }
+      ]
+    },
+    {
+      "id": "r-give-hat-nib-with-duck-call-found",
+      "name": "Return Captain’s Hat to Nib after finding Duck Call",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "give",
+        "itemId": "captains-hat",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatReturned",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "duckCallFound",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "captains-hat",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "captain-nib",
+          "value": "with-hat"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hatReturned",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "hat-delivered"
+        }
+      ]
+    },
+    {
+      "id": "r-give-hat-nib-softlock-safe",
+      "name": "Return Captain’s Hat before finding Duck Call",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "give",
+        "itemId": "captains-hat",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "hatReturned",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "duckCallFound",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "captains-hat",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "duck-call",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "captain-nib",
+          "value": "with-hat"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hatReturned",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "duckCallFound",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "hat-delivered-duck-return"
+        }
+      ]
+    },
+    {
+      "id": "rule-ql9cpu",
+      "name": "try to pick up not required objects",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "mara",
+          "value": "I don't think I need that"
+        }
+      ]
+    },
+    {
+      "id": "rule-pj7ewn",
+      "name": "open Monologue",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-project",
+  "engine": "SCEMQ",
+  "id": "mara-quibble-and-the-missing-minute",
+  "name": "Mara Quibble and the Missing Minute",
+  "createdAt": "2026-08-09T04:08:00.244Z",
+  "updatedAt": "2026-08-16T23:46:55.738Z",
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "Department of Lost Causes: Main Office",
+      "folder": "scene1",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene2",
+      "name": "Gannet’s End Harbor",
+      "folder": "scene2",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene3",
+      "name": "Ferry Crossing",
+      "folder": "scene3",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene4",
+      "name": "Lighthouse Exterior",
+      "folder": "scene4",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene0",
+      "name": "New Scene",
+      "folder": "scene0",
+      "sceneType": "title"
+    },
+    {
+      "id": "scene5",
+      "name": "Lighthouse Entry Hall",
+      "folder": "scene5",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene6",
+      "name": "Lighthouse Records / Shipping Room",
+      "folder": "scene6",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene7",
+      "name": "Lighthouse Beacon Room",
+      "folder": "scene7",
+      "sceneType": "gameplay"
+    }
+  ]
+}

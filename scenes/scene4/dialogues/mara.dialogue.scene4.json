@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene4",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "exterior-intro",
+  "nodes": [
+    {
+      "id": "exterior-intro",
+      "x": 100,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s4-b001",
+          "speakerId": "captain-nib",
+          "text": "Lighthouse landing achieved."
+        },
+        {
+          "id": "s4-b002",
+          "speakerId": "mara",
+          "text": "You say that like we conquered it."
+        },
+        {
+          "id": "s4-b003",
+          "speakerId": "captain-nib",
+          "text": "We crossed fog and remained generally afloat."
+        },
+        {
+          "id": "s4-b004",
+          "speakerId": "mara",
+          "text": "High standards."
+        },
+        {
+          "id": "s4-b005",
+          "speakerId": "captain-nib",
+          "text": "I shall keep the Minnow here. The lighthouse is your administrative emergency."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c001",
+          "text": "Go investigate.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "lighthouseExteriorIntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

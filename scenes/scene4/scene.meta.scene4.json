@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene4",
+  "name": "Lighthouse Exterior",
+  "notes": "Scene 4 spatial layout readapted to scene4_background-v3.png (1916x821). Puzzle logic, variables, dialogue, dependencies, inventory IDs, object IDs and state transitions are unchanged. The new background already contains the Misty Minnow, lighthouse masonry, service opening and entrance architecture; their scene objects remain as hotspot/state anchors while movable puzzle props occupy the open dock.",
+  "audio": {
+    "music": "",
+    "ambient": ""
+  },
+  "createdAt": "2026-08-11T23:55:00-04:00",
+  "updatedAt": "2026-08-15T04:41:25.371Z",
+  "sceneType": "gameplay"
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "madame-brine",
+  "name": "Madame Brine",
+  "playable": false,
+  "walkSpeed": 150,
+  "defaultFacing": "right",
+  "notes": "Dry fishmonger and maritime clairvoyant; controls the harbor competency interview.",
+  "assets": {
+    "portrait": "",
+    "idle": "",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "brine-idle.png",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 12,
+      "loop": true,
+      "loopDelaySeconds": 1,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.30078125,
+        "y": 0.109375,
+        "width": 0.392578125,
+        "height": 0.775390625
+      },
+      "contentBounds": {
+        "x": 0.30078125,
+        "y": 0.109375,
+        "width": 0.392578125,
+        "height": 0.775390625
+      },
+      "contentPixelWidth": 201,
+      "contentPixelHeight": 397,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": ""
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "walk",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": []
+}

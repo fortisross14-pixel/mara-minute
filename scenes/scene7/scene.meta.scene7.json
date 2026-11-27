@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene7",
+  "name": "Lighthouse Beacon Room",
+  "notes": "SCEMQ v0.8.4 native Close-Up Panel build — interaction binding hardening. Alignment Console and Sweep / Signal Console now have authored onLook/onUse Logic rules whose only action is native openCloseUp. The hotspot response also retains both an explicit ruleId and the direct openCloseUpId. This intentionally provides redundant resolution: if an import/migration step loses the direct response binding, SCEMQ auto-detects the authored rule from targetId + verb; if the rule override is absent, the direct native close-up binding still works.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-13T00:30:00-04:00",
+  "updatedAt": "2026-08-16T23:50:42.303Z",
+  "sceneType": "gameplay"
+}

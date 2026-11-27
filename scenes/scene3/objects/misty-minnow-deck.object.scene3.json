@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene3",
+  "id": "misty-minnow-deck",
+  "name": "Misty Minnow Deck",
+  "type": "scenery",
+  "asset": {
+    "path": "background.png",
+    "state": "underway",
+    "states": {
+      "underway": "background.png",
+      "stopped": "",
+      "approaching": "",
+      "docked": "",
+      "default": "background.png"
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "width": 1630,
+    "height": 1000,
+    "z": 8,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": false,
+    "label": "Misty Minnow Deck",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 815,
+    "y": 900,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Placeholder whole-deck structural layer. Replace with final boat/deck art."
+}

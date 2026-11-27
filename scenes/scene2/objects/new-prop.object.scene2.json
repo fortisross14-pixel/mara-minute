@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "new-prop",
+  "name": "dock light",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 242,
+    "y": 129,
+    "width": 79,
+    "height": 176,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "dock light",
+    "actions": {
+      "pickUp": {
+        "ruleId": "",
+        "textResponse": "I don't think I need that lamp"
+      },
+      "use": {
+        "textResponse": "Why would I need to use that? "
+      },
+      "look": {
+        "textResponse": "It's getting dark. Thankfully we have that bright light. "
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 371,
+    "y": 727,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": null,
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

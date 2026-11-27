@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene1",
+  "characterId": "gus",
+  "displayName": "Gus",
+  "entryNodeId": "first-words",
+  "nodes": [
+    {
+      "id": "first-words",
+      "x": 100,
+      "y": 100,
+      "beats": [
+        {
+          "id": "beat-g01",
+          "speakerId": "gus",
+          "text": "Finally."
+        },
+        {
+          "id": "beat-g02",
+          "speakerId": "mara",
+          "text": "You talk."
+        },
+        {
+          "id": "beat-g03",
+          "speakerId": "gus",
+          "text": "And you observe. We’ll make an adequate team."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-g01",
+          "text": "Take Gus.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "gus-umbrella",
+              "value": ""
+            },
+            {
+              "type": "hideObject",
+              "targetId": "gus",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "gusTaken",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

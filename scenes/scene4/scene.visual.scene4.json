@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene4",
+  "canvas": {
+    "width": 1916,
+    "height": 821,
+    "backgroundColor": "#39464a"
+  },
+  "background": {
+    "path": "scene4_background-v3.png",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 1,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1916,
+      "bottom": 821
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 765,
+      "y": 595
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 765,
+    "y": 595
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Lighthouse dock arrival",
+      "x": 765,
+      "y": 595,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "lighthouse-dock-main",
+      "name": "Dock and lighthouse approach",
+      "enabled": true,
+      "points": [
+        {
+          "x": 405,
+          "y": 505
+        },
+        {
+          "x": 505,
+          "y": 478
+        },
+        {
+          "x": 650,
+          "y": 472
+        },
+        {
+          "x": 820,
+          "y": 468
+        },
+        {
+          "x": 995,
+          "y": 455
+        },
+        {
+          "x": 1165,
+          "y": 452
+        },
+        {
+          "x": 1325,
+          "y": 468
+        },
+        {
+          "x": 1495,
+          "y": 480
+        },
+        {
+          "x": 1660,
+          "y": 492
+        },
+        {
+          "x": 1810,
+          "y": 510
+        },
+        {
+          "x": 1900,
+          "y": 530
+        },
+        {
+          "x": 1900,
+          "y": 625
+        },
+        {
+          "x": 1810,
+          "y": 646
+        },
+        {
+          "x": 1660,
+          "y": 670
+        },
+        {
+          "x": 1490,
+          "y": 692
+        },
+        {
+          "x": 1300,
+          "y": 706
+        },
+        {
+          "x": 1120,
+          "y": 704
+        },
+        {
+          "x": 930,
+          "y": 684
+        },
+        {
+          "x": 770,
+          "y": 650
+        },
+        {
+          "x": 630,
+          "y": 610
+        },
+        {
+          "x": 505,
+          "y": 570
+        },
+        {
+          "x": 430,
+          "y": 545
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "s4-depth-rear",
+      "name": "Rear dock / sea wall",
+      "enabled": true,
+      "z": 24,
+      "points": [
+        {
+          "x": 395,
+          "y": 445
+        },
+        {
+          "x": 1910,
+          "y": 445
+        },
+        {
+          "x": 1910,
+          "y": 555
+        },
+        {
+          "x": 395,
+          "y": 555
+        }
+      ]
+    },
+    {
+      "id": "s4-depth-mid",
+      "name": "Middle stone dock",
+      "enabled": true,
+      "z": 40,
+      "points": [
+        {
+          "x": 395,
+          "y": 555
+        },
+        {
+          "x": 1910,
+          "y": 555
+        },
+        {
+          "x": 1910,
+          "y": 640
+        },
+        {
+          "x": 395,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "id": "s4-depth-front",
+      "name": "Front dock lip",
+      "enabled": true,
+      "z": 56,
+      "points": [
+        {
+          "x": 395,
+          "y": 640
+        },
+        {
+          "x": 1910,
+          "y": 640
+        },
+        {
+          "x": 1910,
+          "y": 720
+        },
+        {
+          "x": 395,
+          "y": 720
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "misty-minnow",
+    "mara",
+    "captain-nib",
+    "dock-bollard",
+    "nib-mooring-handle",
+    "tangled-dock-rope",
+    "rusty-marlinspike-prop",
+    "dock-clutter",
+    "cargo-winch",
+    "hoist-hook",
+    "service-opening",
+    "blocking-department-crate",
+    "lighthouse-door",
+    "maintenance-sign",
+    "lighthouse-interior-exit"
+  ]
+}

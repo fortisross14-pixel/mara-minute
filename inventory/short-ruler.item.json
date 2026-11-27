@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "short-ruler",
+  "name": "Short Ruler",
+  "description": "One of two rulers from the lost-property shelf.",
+  "pickupMessage": "You picked up a Short Ruler.",
+  "asset": "small_ruler.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 1",
+  "sourceSceneId": ""
+}

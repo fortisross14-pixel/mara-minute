@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "captain-nib",
+  "name": "Captain Barnaby Nib",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 2320,
+    "y": 432,
+    "width": 134,
+    "height": 345,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": true,
+    "locked": false,
+    "lockAspect": true,
+    "aspectRatio": 0.3879781420765027,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Captain Barnaby Nib",
+    "actions": {
+      "look": {
+        "textResponse": "I am not sure if this man is a genius or totally crazy. Probably both"
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 2270,
+    "y": 774,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": {
+    "x": 0.975,
+    "y": -0.028
+  },
+  "character": {
+    "characterId": "captain-nib",
+    "displayName": "Captain Barnaby Nib",
+    "role": "npc",
+    "walkSpeed": 160
+  },
+  "exit": null,
+  "notes": ""
+}

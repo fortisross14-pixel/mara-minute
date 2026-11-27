@@ -1,0 +1,861 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene1",
+  "characterId": "mr-pindle",
+  "displayName": "Mr. Pindle",
+  "entryNodeId": "initial-request",
+  "nodes": [
+    {
+      "id": "initial-request",
+      "x": 100,
+      "y": 80,
+      "beats": [
+        {
+          "id": "beat-009",
+          "speakerId": "mara",
+          "text": "I’m here for my package."
+        },
+        {
+          "id": "beat-010",
+          "speakerId": "mr-pindle",
+          "text": "Pickup form."
+        },
+        {
+          "id": "beat-011",
+          "speakerId": "mara",
+          "text": "Good morning to you too."
+        },
+        {
+          "id": "beat-012",
+          "speakerId": "mr-pindle",
+          "text": "The form may contain greetings. I don’t read ahead."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-004",
+          "text": "Fine.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "rolled-form-rejected",
+      "x": 100,
+      "y": 300,
+      "beats": [
+        {
+          "id": "beat-013",
+          "speakerId": "mara",
+          "text": "Here. Pickup form."
+        },
+        {
+          "id": "beat-014",
+          "speakerId": "mr-pindle",
+          "text": "Open it first."
+        },
+        {
+          "id": "beat-015",
+          "speakerId": "mara",
+          "text": "You could open it."
+        },
+        {
+          "id": "beat-016",
+          "speakerId": "mr-pindle",
+          "text": "Carpal tunnel."
+        },
+        {
+          "id": "beat-017",
+          "speakerId": "mara",
+          "text": "You’re stamping forms."
+        },
+        {
+          "id": "beat-018",
+          "speakerId": "mr-pindle",
+          "text": "Different tunnel."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-005",
+          "text": "I’ll open it.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "form-accepted",
+      "x": 100,
+      "y": 540,
+      "beats": [
+        {
+          "id": "beat-019",
+          "speakerId": "mr-pindle",
+          "text": "Excellent. A document in its natural, defenseless state."
+        },
+        {
+          "id": "beat-020",
+          "speakerId": "mr-pindle",
+          "text": "I’ll call the package."
+        },
+        {
+          "id": "beat-021",
+          "speakerId": "mara",
+          "text": "“Call” the package?"
+        },
+        {
+          "id": "beat-022",
+          "speakerId": "mr-pindle",
+          "text": "Pneumatic systems respond badly to shouting."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-006",
+          "text": "Watch the machine.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "after-form",
+      "x": 400,
+      "y": 540,
+      "beats": [
+        {
+          "id": "beat-023",
+          "speakerId": "mr-pindle",
+          "text": "There. It has arrived in the machine."
+        },
+        {
+          "id": "beat-024",
+          "speakerId": "mara",
+          "text": "Can I have it?"
+        },
+        {
+          "id": "beat-025",
+          "speakerId": "mr-pindle",
+          "text": "That question is now between you and the machine."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-007",
+          "text": "Inspect the dispenser.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "date-topics",
+      "x": 440,
+      "y": 80,
+      "beats": [
+        {
+          "id": "beat-026",
+          "speakerId": "mr-pindle",
+          "text": "Yes?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-008",
+          "text": "Why won’t it give me the package?",
+          "targetNodeId": "why-locked",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-009",
+          "text": "Why is it dated tomorrow?",
+          "targetNodeId": "why-tomorrow",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-010",
+          "text": "How does the official date work?",
+          "targetNodeId": "official-date",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-011",
+          "text": "Is there any way I can get the package today?",
+          "targetNodeId": "help-1",
+          "condition": {
+            "left": "variable",
+            "key": "pindlePackageHelpCount",
+            "op": "equals",
+            "value": "0"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-012",
+          "text": "Is there any way I can get the package today?",
+          "targetNodeId": "help-2",
+          "condition": {
+            "left": "variable",
+            "key": "pindlePackageHelpCount",
+            "op": "equals",
+            "value": "1"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-013",
+          "text": "Is there any way I can get the package today?",
+          "targetNodeId": "help-3",
+          "condition": {
+            "left": "variable",
+            "key": "pindlePackageHelpCount",
+            "op": "equals",
+            "value": "2"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-014",
+          "text": "There really isn’t another way?",
+          "targetNodeId": "help-4",
+          "condition": {
+            "left": "variable",
+            "key": "pindlePackageHelpCount",
+            "op": "equals",
+            "value": "3"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-015",
+          "text": "Remind me how emergency continuity works.",
+          "targetNodeId": "help-summary",
+          "condition": {
+            "left": "variable",
+            "key": "emergencyDateClueKnown",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-016",
+          "text": "Never mind.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "why-locked",
+      "x": 760,
+      "y": 40,
+      "beats": [
+        {
+          "id": "beat-027",
+          "speakerId": "mara",
+          "text": "Why won’t it give me the package?"
+        },
+        {
+          "id": "beat-028",
+          "speakerId": "mr-pindle",
+          "text": "It is dated tomorrow."
+        },
+        {
+          "id": "beat-029",
+          "speakerId": "mara",
+          "text": "But it’s physically here."
+        },
+        {
+          "id": "beat-030",
+          "speakerId": "mr-pindle",
+          "text": "Physically. Administratively, it remains in the future."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-017",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "why-tomorrow",
+      "x": 760,
+      "y": 210,
+      "beats": [
+        {
+          "id": "beat-031",
+          "speakerId": "mara",
+          "text": "Why is it dated tomorrow?"
+        },
+        {
+          "id": "beat-032",
+          "speakerId": "mr-pindle",
+          "text": "Presumably whoever sent it tomorrow was very organized."
+        },
+        {
+          "id": "beat-033",
+          "speakerId": "mara",
+          "text": "That sentence has too many problems."
+        },
+        {
+          "id": "beat-034",
+          "speakerId": "mr-pindle",
+          "text": "The form for reporting them is on my desk."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-018",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "official-date",
+      "x": 760,
+      "y": 380,
+      "beats": [
+        {
+          "id": "beat-035",
+          "speakerId": "mara",
+          "text": "How does the official date work?"
+        },
+        {
+          "id": "beat-036",
+          "speakerId": "mr-pindle",
+          "text": "The Department recognizes the date displayed by the continuity system."
+        },
+        {
+          "id": "beat-037",
+          "speakerId": "mara",
+          "text": "Not, say, the date outside?"
+        },
+        {
+          "id": "beat-038",
+          "speakerId": "mr-pindle",
+          "text": "Outside is not a Department jurisdiction. "
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-019",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "help-1",
+      "x": 1080,
+      "y": 40,
+      "beats": [
+        {
+          "id": "beat-039",
+          "speakerId": "mara",
+          "text": "Is there any way I can get the package today?"
+        },
+        {
+          "id": "beat-040",
+          "speakerId": "mr-pindle",
+          "text": "Wait twenty-four hours."
+        },
+        {
+          "id": "beat-041",
+          "speakerId": "mara",
+          "text": "That’s your solution?"
+        },
+        {
+          "id": "beat-042",
+          "speakerId": "mr-pindle",
+          "text": "Time is very reliable."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-020",
+          "text": "Ask something else.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "pindlePackageHelpCount",
+              "value": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help-2",
+      "x": 1080,
+      "y": 200,
+      "beats": [
+        {
+          "id": "beat-043",
+          "speakerId": "mara",
+          "text": "Anything faster than waiting twenty-four hours?"
+        },
+        {
+          "id": "beat-044",
+          "speakerId": "mr-pindle",
+          "text": "Twenty-four hours. Ideally somewhere else."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-021",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "pindlePackageHelpCount",
+              "value": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help-3",
+      "x": 1118,
+      "y": 346,
+      "beats": [
+        {
+          "id": "beat-045",
+          "speakerId": "mara",
+          "text": "There has to be another way."
+        },
+        {
+          "id": "beat-046",
+          "speakerId": "mr-pindle",
+          "text": "Come back tomorrow, Mara. I’m busy."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-022",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "pindlePackageHelpCount",
+              "value": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help-4",
+      "x": 1080,
+      "y": 520,
+      "beats": [
+        {
+          "id": "beat-047",
+          "speakerId": "mara",
+          "text": "There really isn’t another way?"
+        },
+        {
+          "id": "beat-048",
+          "speakerId": "mr-pindle",
+          "text": "Well… emergency continuity advances the official date."
+        },
+        {
+          "id": "beat-049",
+          "speakerId": "mara",
+          "text": "Emergency continuity?"
+        },
+        {
+          "id": "beat-050",
+          "speakerId": "mr-pindle",
+          "text": "Active fire alarm. Calendar rolls forward. We continue operations under tomorrow’s date."
+        },
+        {
+          "id": "beat-051",
+          "speakerId": "mara",
+          "text": "You could have mentioned that three questions ago."
+        },
+        {
+          "id": "beat-052",
+          "speakerId": "mr-pindle",
+          "text": "You didn’t ask four times."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-023",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "pindlePackageHelpCount",
+              "value": "4"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "emergencyDateClueKnown",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help-summary",
+      "x": 1420,
+      "y": 520,
+      "beats": [
+        {
+          "id": "beat-055",
+          "speakerId": "mr-pindle",
+          "text": "Fire alarm. Emergency continuity. Tomorrow."
+        },
+        {
+          "id": "beat-056",
+          "speakerId": "mara",
+          "text": "Concise. Suspiciously so."
+        },
+        {
+          "id": "beat-057",
+          "speakerId": "mr-pindle",
+          "text": "I’ve already exceeded my explanation quota."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-024",
+          "text": "Back.",
+          "targetNodeId": "date-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "emergency-reaction",
+      "x": 1420,
+      "y": 80,
+      "beats": [
+        {
+          "id": "beat-058",
+          "speakerId": "mr-pindle",
+          "text": "Emergency continuity."
+        },
+        {
+          "id": "beat-059",
+          "speakerId": "mara",
+          "text": "There’s no emergency."
+        },
+        {
+          "id": "beat-060",
+          "speakerId": "mr-pindle",
+          "text": "There is now."
+        },
+        {
+          "id": "beat-061",
+          "speakerId": "mara",
+          "text": "And the calendar just changed."
+        },
+        {
+          "id": "beat-062",
+          "speakerId": "mr-pindle",
+          "text": "Welcome to tomorrow."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-025",
+          "text": "Go check the package.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "after-drill",
+      "x": 1420,
+      "y": 260,
+      "beats": [
+        {
+          "id": "beat-063",
+          "speakerId": "mr-pindle",
+          "text": "Officially, it is tomorrow."
+        },
+        {
+          "id": "beat-064",
+          "speakerId": "mara",
+          "text": "Unofficially?"
+        },
+        {
+          "id": "beat-065",
+          "speakerId": "mr-pindle",
+          "text": "Unofficially is not a Department function."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-026",
+          "text": "I’ll get the package.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "post-package",
+      "x": 1420,
+      "y": 420,
+      "beats": [
+        {
+          "id": "beat-066",
+          "speakerId": "mr-pindle",
+          "text": "You have your package. I assume this concludes today’s chronological grievance."
+        },
+        {
+          "id": "beat-067",
+          "speakerId": "mara",
+          "text": "Apparently I sent it to myself from the future."
+        },
+        {
+          "id": "beat-068",
+          "speakerId": "mr-pindle",
+          "text": "Then I recommend filing a conflict-of-interest disclosure with yourself."
+        },
+        {
+          "id": "beat-069",
+          "speakerId": "mara",
+          "text": "Do you know anything about Gannet’s End Harbor, Captain Nib, or the lighthouse?"
+        },
+        {
+          "id": "beat-070",
+          "speakerId": "mr-pindle",
+          "text": "I know all three exist. That is already more institutional knowledge than I am paid to retain."
+        },
+        {
+          "id": "beat-071",
+          "speakerId": "mara",
+          "text": "And Vellum?"
+        },
+        {
+          "id": "beat-072",
+          "speakerId": "mr-pindle",
+          "text": "Director Vellum has never appreciated being discussed in rooms he is not currently controlling."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-027",
+          "text": "That is somehow useful.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "node-dcfiou",
+      "x": 180,
+      "y": 699,
+      "beats": [
+        {
+          "id": "beat-3g95du",
+          "speakerId": "mara",
+          "text": "Hey, my watch is broken. Your package delivery system broke it."
+        },
+        {
+          "id": "beat-w9br7i",
+          "speakerId": "mr-pindle",
+          "text": "I don't think so. Most watches like that one broke when the minute went missing."
+        },
+        {
+          "id": "beat-tgx3u5",
+          "speakerId": "mara",
+          "text": "Excuse me?"
+        },
+        {
+          "id": "beat-kwkize",
+          "speakerId": "mr-pindle",
+          "text": "Haven't you noticed? Of course not. The day lost a minute."
+        },
+        {
+          "id": "beat-jy8g22",
+          "speakerId": "mara",
+          "text": "Care to explain?"
+        },
+        {
+          "id": "beat-l9s1y3",
+          "speakerId": "mr-pindle",
+          "text": "It just happened. Check your watch. I mean, one that works. From 4:17 p.m. we move into 4:19 every day. 4:18 p.m. doesn't exist anymore."
+        },
+        {
+          "id": "beat-ds4c8w",
+          "speakerId": "mara",
+          "text": "That doesn't make any sense."
+        },
+        {
+          "id": "beat-lge6mv",
+          "speakerId": "mr-pindle",
+          "text": "Because everything else does."
+        },
+        {
+          "id": "beat-xzg0xl",
+          "speakerId": "mara",
+          "text": "Fair point."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-watch-understood",
+          "text": "So 4:18 is just... gone.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "talk_watch",
+              "value": "true"
+            },
+            {
+              "type": "say",
+              "targetId": "",
+              "value": "New objective: Gannet’s End Harbor — find Captain Nib."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harbor-slip-direct",
+      "x": 180,
+      "y": 900,
+      "beats": [
+        {
+          "id": "beat-hs-direct-1",
+          "speakerId": "mara",
+          "text": "Could you stamp this departure slip?"
+        },
+        {
+          "id": "beat-hs-direct-2",
+          "speakerId": "mr-pindle",
+          "text": "I do not stamp documents handed to me informally."
+        },
+        {
+          "id": "beat-hs-direct-3",
+          "speakerId": "mara",
+          "text": "You are stamping documents right now."
+        },
+        {
+          "id": "beat-hs-direct-4",
+          "speakerId": "mr-pindle",
+          "text": "Those are in the stamping queue."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-hs-direct",
+          "text": "Of course they are.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "harbor-slip-stamp",
+      "x": 520,
+      "y": 900,
+      "beats": [
+        {
+          "id": "beat-hs-1",
+          "speakerId": "mara",
+          "text": "Just another form in the pile..."
+        },
+        {
+          "id": "beat-hs-2",
+          "speakerId": "mr-pindle",
+          "text": "Stamp. Stamp. Stamp."
+        },
+        {
+          "id": "beat-hs-3",
+          "speakerId": "mr-pindle",
+          "text": "What's this?"
+        },
+        {
+          "id": "beat-hs-4",
+          "speakerId": "mara",
+          "text": "Mine. Sorry."
+        },
+        {
+          "id": "beat-hs-5",
+          "speakerId": "mr-pindle",
+          "text": "Well, now it has a completely useless Department seal on it."
+        },
+        {
+          "id": "beat-hs-6",
+          "speakerId": "mara",
+          "text": "I'll try to live with the shame."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-hs-take",
+          "text": "Take the stamped slip.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "stamped-harbor-departure-slip",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "harborSlipStampedByPindle",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "harborSlipPlacedForStamp",
+              "value": "false"
+            },
+            {
+              "type": "setVisualState",
+              "targetId": "pindle-stamp-stack",
+              "value": "waiting"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

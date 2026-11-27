@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene5",
+  "variables": [
+    {
+      "id": "scene5IntroSeen",
+      "name": "scene5IntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "coatPocketDiscovered",
+      "name": "coatPocketDiscovered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconControlKeyTaken",
+      "name": "beaconControlKeyTaken",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s5-intro",
+      "name": "Entry hall opening",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "scene5IntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "entry-hall-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s5-restore-pocket",
+      "name": "Restore discovered coat pocket on scene entry",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "coatPocketDiscovered",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "showObject",
+          "targetId": "coat-pocket",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s5-discover-pocket",
+      "name": "Inspect hanging coat and notice pocket",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "hanging-coat",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "coatPocketDiscovered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "coatPocketDiscovered",
+          "value": "true"
+        },
+        {
+          "type": "showObject",
+          "targetId": "coat-pocket",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Old keeper’s coat. There’s something bulky in the pocket."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-pocket-full",
+      "name": "Look at coat pocket before taking key",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "coat-pocket",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "coatPocketDiscovered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconControlKeyTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Definitely something in there."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-search-pocket-use",
+      "name": "Search coat pocket and take Beacon Control Key",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "coat-pocket",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "coatPocketDiscovered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconControlKeyTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "beacon-control-key",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconControlKeyTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: An old brass lighthouse control key. Surprisingly specific."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-search-pocket-pickup",
+      "name": "Search coat pocket and take Beacon Control Key",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "coat-pocket",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "coatPocketDiscovered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconControlKeyTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "beacon-control-key",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconControlKeyTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: An old brass lighthouse control key. Surprisingly specific."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-pocket-empty-look",
+      "name": "Coat pocket is empty after key taken",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "coat-pocket",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconControlKeyTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Empty now."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-desk",
+      "name": "Look at keeper desk",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "keeper-desk",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Old keeper’s desk. The dust is old; the scuffs around it aren’t."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-board",
+      "name": "Look at notice board",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "notice-board",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Faded maintenance notices… and a few much newer sheets. Somebody has definitely been using this hall."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-scuffs",
+      "name": "Look at cargo scuff marks",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "cargo-scuff-marks",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Fresh scrape marks. Crates have been dragged through here recently."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-plaque",
+      "name": "Look at service plaque",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "service-plaque",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Lighthouse Service. Very official. Very old. Considerably less dead than advertised."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-hooks",
+      "name": "Look at wall hooks",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "wall-hooks",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hooks, rope and damp maritime optimism."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-stairs",
+      "name": "Look at beacon stairs",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "beacon-stair-exit",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Up goes to the beacon level. That seems either useful or terrible."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-look-records",
+      "name": "Look at Records & Shipping access",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "records-room-exit",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Records and Shipping. Suspicion with shelves."
+        }
+      ]
+    }
+  ]
+}

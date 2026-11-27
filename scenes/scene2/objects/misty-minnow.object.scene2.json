@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "misty-minnow",
+  "name": "Misty Minnow",
+  "type": "prop",
+  "asset": {
+    "path": "boat_docked.png",
+    "state": "docked",
+    "states": {
+      "docked": "boat_docked.png",
+      "departing": "",
+      "default": "boat_docked.png"
+    }
+  },
+  "transform": {
+    "x": 762,
+    "y": 260,
+    "width": 700,
+    "height": 350,
+    "z": 14,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Misty Minnow",
+    "actions": {
+      "walk": {
+        "textResponse": "I would probaby need a captain before getting in there. Or learn how to sail."
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0.19,
+      "y": 0.051,
+      "width": 0.621,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1318,
+    "y": 627,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Major ferry prop. Boarding is handled through Nib dialogue."
+}

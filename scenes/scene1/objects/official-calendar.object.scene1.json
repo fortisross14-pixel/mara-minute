@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "official-calendar",
+  "name": "Official Date Display",
+  "type": "prop",
+  "asset": {
+    "path": "date_09.png",
+    "state": "today",
+    "states": {
+      "today": "date_09.png",
+      "tomorrow": "date_10.png",
+      "default": "calendar-state-1.png"
+    }
+  },
+  "transform": {
+    "x": 547,
+    "y": 217,
+    "width": 100,
+    "height": 145,
+    "z": 16,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Official Date Display",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.04,
+      "y": 0.04,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 512,
+    "y": 564,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Placed over the blank wall frame left of the counter."
+}

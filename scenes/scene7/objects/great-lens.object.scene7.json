@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "great-lens",
+  "name": "Great Lens",
+  "type": "prop",
+  "asset": {
+    "path": "",
+    "state": "dormant",
+    "states": {
+      "dormant": "",
+      "standby": "",
+      "aligned": "",
+      "revealing": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 760,
+    "y": 123,
+    "width": 325,
+    "height": 400,
+    "z": 28,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Beacon Lens",
+    "actions": {
+      "look": {
+        "textResponse": "The beacon lens. Beautiful, enormous, and much too expensive to be quietly abandoned."
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 718,
+    "y": 893,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Central beacon assembly with multiple visual states for the reveal sequence."
+}

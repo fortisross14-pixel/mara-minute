@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "fishbowl",
+  "name": "Fishbowl",
+  "type": "prop",
+  "asset": {
+    "path": "fishbowl_handle.png",
+    "state": "with-handle",
+    "states": {
+      "with-handle": "fishbowl_handle.png",
+      "without-handle": "fishbowl_no_handle.png",
+      "default": "fishbowl-with-handle.png"
+    }
+  },
+  "transform": {
+    "x": 1200,
+    "y": 563,
+    "width": 160,
+    "height": 157,
+    "z": 80,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Fishbowl / Brass Handle",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.03,
+      "y": 0.03,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 995,
+    "y": 640,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "The missing brass alarm handle is visible until retrieved with improvised tongs."
+}

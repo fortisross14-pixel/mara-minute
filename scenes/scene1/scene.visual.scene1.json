@@ -1,0 +1,263 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene1",
+  "canvas": {
+    "width": 1916,
+    "height": 821,
+    "backgroundColor": "#3f2f47"
+  },
+  "background": {
+    "path": "Scene-1-background.png",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 0.8,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1916,
+      "bottom": 821
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 215,
+      "y": 537
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 215,
+    "y": 537
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Main Office Start",
+      "x": 215,
+      "y": 537,
+      "facing": "right"
+    },
+    {
+      "id": "from-harbor",
+      "name": "Return from Harbor",
+      "x": 230,
+      "y": 650,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "office-main-floor",
+      "name": "Main office floor",
+      "enabled": true,
+      "points": [
+        {
+          "x": 25,
+          "y": 505
+        },
+        {
+          "x": 337,
+          "y": 573
+        },
+        {
+          "x": 510,
+          "y": 520
+        },
+        {
+          "x": 610,
+          "y": 555
+        },
+        {
+          "x": 1010,
+          "y": 555
+        },
+        {
+          "x": 1160,
+          "y": 520
+        },
+        {
+          "x": 1310,
+          "y": 510
+        },
+        {
+          "x": 1462,
+          "y": 563
+        },
+        {
+          "x": 1671,
+          "y": 600
+        },
+        {
+          "x": 1909,
+          "y": 652
+        },
+        {
+          "x": 1905,
+          "y": 815
+        },
+        {
+          "x": 1374,
+          "y": 817
+        },
+        {
+          "x": 1362,
+          "y": 644
+        },
+        {
+          "x": 1163,
+          "y": 653
+        },
+        {
+          "x": 1162,
+          "y": 773
+        },
+        {
+          "x": 18,
+          "y": 810
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "depth-rear",
+      "name": "Rear floor",
+      "enabled": true,
+      "z": 24,
+      "points": [
+        {
+          "x": 0,
+          "y": 500
+        },
+        {
+          "x": 1916,
+          "y": 500
+        },
+        {
+          "x": 1916,
+          "y": 585
+        },
+        {
+          "x": 0,
+          "y": 585
+        }
+      ]
+    },
+    {
+      "id": "depth-mid",
+      "name": "Middle floor",
+      "enabled": true,
+      "z": 38,
+      "points": [
+        {
+          "x": 0,
+          "y": 585
+        },
+        {
+          "x": 1916,
+          "y": 585
+        },
+        {
+          "x": 1916,
+          "y": 700
+        },
+        {
+          "x": 0,
+          "y": 700
+        }
+      ]
+    },
+    {
+      "id": "depth-front",
+      "name": "Front floor",
+      "enabled": true,
+      "z": 58,
+      "points": [
+        {
+          "x": 0,
+          "y": 700
+        },
+        {
+          "x": 1916,
+          "y": 700
+        },
+        {
+          "x": 1916,
+          "y": 821
+        },
+        {
+          "x": 0,
+          "y": 821
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "mara",
+    "mr-pindle",
+    "pindle-stamp-stack",
+    "official-calendar",
+    "fire-alarm",
+    "fishbowl-table",
+    "fishbowl",
+    "ruler-holder",
+    "package-dispenser",
+    "impossible-package-scene",
+    "office-exit",
+    "new-prop-2",
+    "new-prop",
+    "new-prop-3",
+    "new-prop-4",
+    "gus",
+    "new-prop-5"
+  ]
+}

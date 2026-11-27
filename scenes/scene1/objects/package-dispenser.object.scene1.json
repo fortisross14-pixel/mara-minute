@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "package-dispenser",
+  "name": "Pneumatic Package Dispenser",
+  "type": "prop",
+  "asset": {
+    "path": "packaging_closed.png",
+    "state": "idle",
+    "states": {
+      "idle": "packaging_closed.png",
+      "package-locked": "package-dispenser-locked.png",
+      "package-released": "packaging_open.png",
+      "empty": "package-dispenser-empty.png",
+      "default": "package-dispenser-idle.png"
+    }
+  },
+  "transform": {
+    "x": 1095,
+    "y": 225,
+    "width": 150,
+    "height": 170,
+    "z": 10,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Package Dispenser",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.04,
+      "y": 0.04,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1251,
+    "y": 527,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Stateful package machine placed in the open center-right zone between counter and staff arch."
+}

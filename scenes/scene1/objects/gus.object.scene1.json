@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "gus",
+  "name": "Gus",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 82,
+    "y": 547,
+    "width": 41.61038961038961,
+    "height": 180,
+    "z": 78,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "aspectRatio": 0.23116883116883116,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Gus",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 200,
+    "y": 693,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": {
+    "x": 0.5,
+    "y": -0.04
+  },
+  "character": {
+    "characterId": "gus",
+    "displayName": "Gus",
+    "role": "npc",
+    "walkSpeed": 1
+  },
+  "exit": null,
+  "notes": ""
+}

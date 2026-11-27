@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "mr-pindle",
+  "name": "Mr. Pindle",
+  "playable": false,
+  "walkSpeed": 180,
+  "defaultFacing": "right",
+  "notes": "",
+  "assets": {
+    "portrait": "",
+    "idle": "Mr_Pindle.png",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "Pindle-stamping.png",
+      "columns": 7,
+      "rows": 7,
+      "frames": 49,
+      "fps": 9,
+      "loop": true,
+      "loopDelaySeconds": 1.2,
+      "frameWidth": 135,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0,
+        "y": 0.033203125,
+        "width": 0.994140625,
+        "height": 0.966796875
+      },
+      "contentBounds": {
+        "x": 0,
+        "y": 0.033203125,
+        "width": 0.994140625,
+        "height": 0.966796875
+      },
+      "contentPixelWidth": 509,
+      "contentPixelHeight": 495,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 3584,
+      "sourceSheetPixelHeight": 3584,
+      "croppedSheetPixelWidth": 3584,
+      "croppedSheetPixelHeight": 3584,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": ""
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "walk",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": [],
+  "textColor": "#f5c447"
+}

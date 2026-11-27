@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "new-prop",
+  "name": "private door",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1349,
+    "y": 278,
+    "width": 96,
+    "height": 219,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "private door",
+    "actions": {
+      "open": {
+        "textResponse": "Seems locked"
+      },
+      "walk": {
+        "textResponse": "It says staff only."
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1342,
+    "y": 530,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": null,
+  "character": null,
+  "exit": {
+    "destinationSceneId": "",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": "You cannot go there yet."
+  },
+  "notes": ""
+}

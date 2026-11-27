@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-cutscenes",
+  "sceneId": "scene7",
+  "cutscenes": [
+    {
+      "id": "beacon-activation-exterior",
+      "name": "Beacon Activation / Never Was Reveal",
+      "video": "",
+      "trigger": "condition",
+      "once": true,
+      "skippable": true,
+      "muted": false,
+      "fit": "cover",
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "beforeText": [],
+      "subtitles": [],
+      "afterText": []
+    }
+  ]
+}

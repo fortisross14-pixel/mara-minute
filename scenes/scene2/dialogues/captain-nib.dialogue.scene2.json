@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene2",
+  "characterId": "captain-nib",
+  "displayName": "Captain Barnaby Nib",
+  "entryNodeId": "initial",
+  "nodes": [
+    {
+      "id": "initial",
+      "x": 100,
+      "y": 80,
+      "beats": [
+        {
+          "id": "beat-001",
+          "speakerId": "mara",
+          "text": "Captain Nib? I need passage to the lighthouse."
+        },
+        {
+          "id": "beat-002",
+          "speakerId": "captain-nib",
+          "text": "And I would be honored to provide it, Miss Quibble. Tragically, the Misty Minnow is neither legally, ceremonially, nor spiritually seaworthy."
+        },
+        {
+          "id": "beat-003",
+          "speakerId": "mara",
+          "text": "What is she missing?"
+        },
+        {
+          "id": "beat-004",
+          "speakerId": "captain-nib",
+          "text": "My Captain’s Hat. A functioning foghorn. And an officially stamped Harbor Departure Slip. Without all three, we are merely a boat-shaped suggestion."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-001",
+          "text": "Give me the departure slip.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "blank-harbor-departure-slip",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "nibPassageRequested",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "departureSlipReceived",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topics",
+      "x": 100,
+      "y": 420,
+      "beats": [
+        {
+          "id": "beat-005",
+          "speakerId": "captain-nib",
+          "text": "Well? The sea remains where I left it."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-002",
+          "text": "The Captain’s Hat",
+          "targetNodeId": "hat-missing",
+          "condition": {
+            "left": "variable",
+            "key": "hatReturned",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-003",
+          "text": "The Captain’s Hat",
+          "targetNodeId": "hat-done",
+          "condition": {
+            "left": "variable",
+            "key": "hatReturned",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-004",
+          "text": "The Foghorn",
+          "targetNodeId": "horn-missing",
+          "condition": {
+            "left": "variable",
+            "key": "foghornDelivered",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-005",
+          "text": "The Foghorn",
+          "targetNodeId": "horn-done",
+          "condition": {
+            "left": "variable",
+            "key": "foghornDelivered",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-006",
+          "text": "The Departure Slip",
+          "targetNodeId": "slip-missing",
+          "condition": {
+            "left": "variable",
+            "key": "departureSlipDelivered",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-007",
+          "text": "The Departure Slip",
+          "targetNodeId": "slip-done",
+          "condition": {
+            "left": "variable",
+            "key": "departureSlipDelivered",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-008",
+          "text": "What’s still missing?",
+          "targetNodeId": "status-hat-check",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-009",
+          "text": "The Lighthouse",
+          "targetNodeId": "lighthouse",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-010",
+          "text": "The Misty Minnow",
+          "targetNodeId": "misty",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-011",
+          "text": "Why are you still here?",
+          "targetNodeId": "why-here",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "choice-012",
+          "text": "Let’s go to the lighthouse.",
+          "targetNodeId": "departure",
+          "condition": {
+            "left": "variable",
+            "key": "nibReadyToSail",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-013",
+          "text": "That’s all for now.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "hat-missing",
+      "x": 520,
+      "y": 40,
+      "beats": [
+        {
+          "id": "beat-006",
+          "speakerId": "mara",
+          "text": "About your hat."
+        },
+        {
+          "id": "beat-007",
+          "speakerId": "captain-nib",
+          "text": "Ceremonial command headwear. Currently held hostage by a metallic criminal with wings."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-014",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "hat-done",
+      "x": 520,
+      "y": 180,
+      "beats": [
+        {
+          "id": "beat-008",
+          "speakerId": "mara",
+          "text": "How’s the hat?"
+        },
+        {
+          "id": "beat-009",
+          "speakerId": "captain-nib",
+          "text": "Splendid. Authority has returned to my forehead."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-015",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "horn-missing",
+      "x": 520,
+      "y": 320,
+      "beats": [
+        {
+          "id": "beat-010",
+          "speakerId": "mara",
+          "text": "And the foghorn?"
+        },
+        {
+          "id": "beat-011",
+          "speakerId": "captain-nib",
+          "text": "Silent. A maritime vessel without a foghorn is simply furniture with ambitions."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-016",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "horn-done",
+      "x": 520,
+      "y": 460,
+      "beats": [
+        {
+          "id": "beat-012",
+          "speakerId": "mara",
+          "text": "The foghorn situation?"
+        },
+        {
+          "id": "beat-013",
+          "speakerId": "captain-nib",
+          "text": "Disgraceful but audible. A surprisingly common maritime standard."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-017",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "slip-missing",
+      "x": 520,
+      "y": 600,
+      "beats": [
+        {
+          "id": "beat-slip-m1",
+          "speakerId": "mara",
+          "text": "Who is supposed to stamp the departure slip?"
+        },
+        {
+          "id": "beat-slip-m2",
+          "speakerId": "captain-nib",
+          "text": "An authority."
+        },
+        {
+          "id": "beat-slip-m3",
+          "speakerId": "mara",
+          "text": "Which authority?"
+        },
+        {
+          "id": "beat-slip-m4",
+          "speakerId": "captain-nib",
+          "text": "Preferably one with a stamp."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-018",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "slip-done",
+      "x": 520,
+      "y": 740,
+      "beats": [
+        {
+          "id": "beat-slip-d1",
+          "speakerId": "mara",
+          "text": "Paperwork?"
+        },
+        {
+          "id": "beat-slip-d2",
+          "speakerId": "captain-nib",
+          "text": "Stamped. Official-looking. Magnificent."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-019",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "x": 980,
+      "y": 60,
+      "beats": [
+        {
+          "id": "beat-018",
+          "speakerId": "mara",
+          "text": "What do you know about the lighthouse?"
+        },
+        {
+          "id": "beat-019",
+          "speakerId": "captain-nib",
+          "text": "Enough to avoid it in fog, daylight, and most emotionally complicated Tuesdays."
+        },
+        {
+          "id": "beat-020",
+          "speakerId": "captain-nib",
+          "text": "But I can get you there. Once the Misty Minnow is properly herself again."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-020",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "misty",
+      "x": 980,
+      "y": 230,
+      "beats": [
+        {
+          "id": "beat-021",
+          "speakerId": "mara",
+          "text": "Is the Misty Minnow actually seaworthy?"
+        },
+        {
+          "id": "beat-022",
+          "speakerId": "captain-nib",
+          "text": "Madam, she has floated for years."
+        },
+        {
+          "id": "beat-023",
+          "speakerId": "mara",
+          "text": "That wasn’t my question."
+        },
+        {
+          "id": "beat-024",
+          "speakerId": "captain-nib",
+          "text": "It was my answer."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-021",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "why-here",
+      "x": 980,
+      "y": 410,
+      "beats": [
+        {
+          "id": "beat-025",
+          "speakerId": "mara",
+          "text": "Why are you still standing here?"
+        },
+        {
+          "id": "beat-026",
+          "speakerId": "captain-nib",
+          "text": "Because leadership requires presence."
+        },
+        {
+          "id": "beat-027",
+          "speakerId": "mara",
+          "text": "And the boat?"
+        },
+        {
+          "id": "beat-028",
+          "speakerId": "captain-nib",
+          "text": "The boat requires paperwork."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-022",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "blank-slip-rejected",
+      "x": 980,
+      "y": 590,
+      "beats": [
+        {
+          "id": "beat-blank-new-1",
+          "speakerId": "captain-nib",
+          "text": "This has no stamp."
+        },
+        {
+          "id": "beat-blank-new-2",
+          "speakerId": "mara",
+          "text": "Who stamps it?"
+        },
+        {
+          "id": "beat-blank-new-3",
+          "speakerId": "captain-nib",
+          "text": "An authority."
+        },
+        {
+          "id": "beat-blank-new-4",
+          "speakerId": "mara",
+          "text": "Which one?"
+        },
+        {
+          "id": "beat-blank-new-5",
+          "speakerId": "captain-nib",
+          "text": "Miss Quibble, if I knew that I would be an administrator."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-023",
+          "text": "Fine.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "hat-delivered",
+      "x": 1380,
+      "y": 40,
+      "beats": [
+        {
+          "id": "beat-032",
+          "speakerId": "captain-nib",
+          "text": "My hat! At last, the command structure of this harbor has been restored."
+        },
+        {
+          "id": "beat-033",
+          "speakerId": "mara",
+          "text": "Mostly from a dock."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-024",
+          "text": "You’re welcome.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "foghorn-delivered",
+      "x": 1380,
+      "y": 210,
+      "beats": [
+        {
+          "id": "beat-034",
+          "speakerId": "captain-nib",
+          "text": "Hideous."
+        },
+        {
+          "id": "beat-035",
+          "speakerId": "mara",
+          "text": "But loud."
+        },
+        {
+          "id": "beat-036",
+          "speakerId": "captain-nib",
+          "text": "...Coast Guard approved."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-025",
+          "text": "Naturally.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "slip-delivered",
+      "x": 1380,
+      "y": 380,
+      "beats": [
+        {
+          "id": "beat-slip-g1",
+          "speakerId": "captain-nib",
+          "text": "Stamped."
+        },
+        {
+          "id": "beat-slip-g2",
+          "speakerId": "mara",
+          "text": "Yes."
+        },
+        {
+          "id": "beat-slip-g3",
+          "speakerId": "captain-nib",
+          "text": "Official-looking."
+        },
+        {
+          "id": "beat-slip-g4",
+          "speakerId": "mara",
+          "text": "Very."
+        },
+        {
+          "id": "beat-slip-g5",
+          "speakerId": "captain-nib",
+          "text": "Excellent."
+        },
+        {
+          "id": "beat-slip-g6",
+          "speakerId": "mara",
+          "text": "You're not going to check what the stamp says?"
+        },
+        {
+          "id": "beat-slip-g7",
+          "speakerId": "captain-nib",
+          "text": "Miss Quibble, I am a captain. Not a reader of stamps."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-026",
+          "text": "One less maritime crisis.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "boat-blocked",
+      "x": 1380,
+      "y": 530,
+      "beats": [
+        {
+          "id": "beat-038",
+          "speakerId": "mara",
+          "text": "Can I board?"
+        },
+        {
+          "id": "beat-039",
+          "speakerId": "captain-nib",
+          "text": "Absolutely not. Hat, horn, paperwork. In that order—or any order, but all of them."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-027",
+          "text": "Right.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "ready-prompt",
+      "x": 1380,
+      "y": 680,
+      "beats": [
+        {
+          "id": "beat-040",
+          "speakerId": "captain-nib",
+          "text": "Everything is in order. Disturbingly so."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-028",
+          "text": "Let’s go to the lighthouse.",
+          "targetNodeId": "departure",
+          "condition": {
+            "left": "variable",
+            "key": "nibReadyToSail",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-029",
+          "text": "Not yet.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-hat-check",
+      "x": 1780,
+      "y": 40,
+      "beats": [
+        {
+          "id": "beat-041",
+          "speakerId": "mara",
+          "text": "What’s still missing?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-030",
+          "text": "Continue",
+          "targetNodeId": "status-hat-yes",
+          "condition": {
+            "left": "variable",
+            "key": "hatReturned",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-031",
+          "text": "Continue",
+          "targetNodeId": "status-hat-no",
+          "condition": {
+            "left": "variable",
+            "key": "hatReturned",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-hat-yes",
+      "x": 1780,
+      "y": 160,
+      "beats": [
+        {
+          "id": "beat-042",
+          "speakerId": "captain-nib",
+          "text": "Hat: splendid."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-032",
+          "text": "And the horn?",
+          "targetNodeId": "status-horn-check",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-hat-no",
+      "x": 1780,
+      "y": 260,
+      "beats": [
+        {
+          "id": "beat-043",
+          "speakerId": "captain-nib",
+          "text": "Hat: absent."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-033",
+          "text": "And the horn?",
+          "targetNodeId": "status-horn-check",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-horn-check",
+      "x": 1780,
+      "y": 380,
+      "beats": [
+        {
+          "id": "beat-044",
+          "speakerId": "captain-nib",
+          "text": "As for the horn..."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-034",
+          "text": "Continue",
+          "targetNodeId": "status-horn-yes",
+          "condition": {
+            "left": "variable",
+            "key": "foghornDelivered",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-035",
+          "text": "Continue",
+          "targetNodeId": "status-horn-no",
+          "condition": {
+            "left": "variable",
+            "key": "foghornDelivered",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-horn-yes",
+      "x": 1780,
+      "y": 500,
+      "beats": [
+        {
+          "id": "beat-045",
+          "speakerId": "captain-nib",
+          "text": "Horn: disgraceful but audible."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-036",
+          "text": "And the paperwork?",
+          "targetNodeId": "status-slip-check",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-horn-no",
+      "x": 1780,
+      "y": 600,
+      "beats": [
+        {
+          "id": "beat-046",
+          "speakerId": "captain-nib",
+          "text": "Horn: silent."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-037",
+          "text": "And the paperwork?",
+          "targetNodeId": "status-slip-check",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-slip-check",
+      "x": 1780,
+      "y": 720,
+      "beats": [
+        {
+          "id": "beat-047",
+          "speakerId": "captain-nib",
+          "text": "And the paperwork..."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-038",
+          "text": "Continue",
+          "targetNodeId": "status-slip-yes",
+          "condition": {
+            "left": "variable",
+            "key": "departureSlipDelivered",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "choice-039",
+          "text": "Continue",
+          "targetNodeId": "status-slip-no",
+          "condition": {
+            "left": "variable",
+            "key": "departureSlipDelivered",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-slip-yes",
+      "x": 2180,
+      "y": 610,
+      "beats": [
+        {
+          "id": "beat-status-slip-new",
+          "speakerId": "captain-nib",
+          "text": "Paperwork: magnificently stamped."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-040",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "status-slip-no",
+      "x": 2180,
+      "y": 730,
+      "beats": [
+        {
+          "id": "beat-status-slip-no-new",
+          "speakerId": "captain-nib",
+          "text": "Paperwork: still distressingly unstamped."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-041",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "departure",
+      "x": 2180,
+      "y": 120,
+      "beats": [
+        {
+          "id": "beat-050",
+          "speakerId": "mara",
+          "text": "Let’s go to the lighthouse."
+        },
+        {
+          "id": "beat-051",
+          "speakerId": "captain-nib",
+          "text": "At last! Hat secure. Paperwork stamped. Foghorn... technically a sound-producing object."
+        },
+        {
+          "id": "beat-052",
+          "speakerId": "captain-nib",
+          "text": "Prepare for departure!"
+        },
+        {
+          "id": "beat-053",
+          "speakerId": "mara",
+          "text": "The gull just imitated the foghorn. Badly."
+        },
+        {
+          "id": "beat-054",
+          "speakerId": "madame-brine",
+          "text": "If the lighthouse is dark, come back."
+        },
+        {
+          "id": "beat-055",
+          "speakerId": "mara",
+          "text": "And if it’s lit?"
+        },
+        {
+          "id": "beat-056",
+          "speakerId": "madame-brine",
+          "text": "Come back faster."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-042",
+          "text": "Board the Misty Minnow.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "harborComplete",
+              "value": "true"
+            },
+            {
+              "type": "setVisualState",
+              "targetId": "misty-minnow",
+              "value": "departing"
+            },
+            {
+              "type": "changeScene",
+              "targetId": "default",
+              "value": "scene3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hat-delivered-duck-return",
+      "x": 1380,
+      "y": 120,
+      "beats": [
+        {
+          "id": "beat-hat-soft-1",
+          "speakerId": "captain-nib",
+          "text": "My hat! At last, the command structure of this harbor has been restored."
+        },
+        {
+          "id": "beat-hat-soft-2",
+          "speakerId": "captain-nib",
+          "text": "Hm. There appears to be a duck call inside it."
+        },
+        {
+          "id": "beat-hat-soft-3",
+          "speakerId": "mara",
+          "text": "Naturally."
+        },
+        {
+          "id": "beat-hat-soft-4",
+          "speakerId": "captain-nib",
+          "text": "You should take it. A captain cannot be expected to carry every species of horn personally."
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice-hat-soft",
+          "text": "Take the Duck Call.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

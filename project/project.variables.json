@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-project-variables",
+  "variables": [
+    {
+      "id": "beaconControlKeyTaken",
+      "name": "beaconControlKeyTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "neverWasKnown",
+      "name": "neverWasKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconPurposeKnown",
+      "name": "beaconPurposeKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconCodeKnown",
+      "name": "beaconCodeKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconCoordinatesKnown",
+      "name": "beaconCoordinatesKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "vellumBeaconLinkKnown",
+      "name": "vellumBeaconLinkKnown",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ]
+}

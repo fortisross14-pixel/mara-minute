@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "beacon-room-bg",
+  "name": "Beacon Room Background",
+  "type": "scenery",
+  "asset": {
+    "path": "Scene-7-background.png",
+    "state": "default",
+    "states": {
+      "default": "Scene-7-background.png"
+    }
+  },
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "width": 1800,
+    "height": 1013,
+    "z": 5,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": false,
+    "label": "Beacon Room Background",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 900,
+    "y": 995,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Full painted beacon room environment."
+}

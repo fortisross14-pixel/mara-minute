@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "office-exit",
+  "name": "Office Exit",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 63,
+    "y": 226,
+    "width": 148,
+    "height": 290,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Exit",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 154,
+    "y": 548,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene2",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "r-office-exit-available",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": "Mara: I want to put a claim about my broken watch."
+  },
+  "notes": "Main office exit to Scene 2. Blocked until Mara discusses the broken watch and Missing Minute with Mr. Pindle."
+}

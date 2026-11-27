@@ -1,0 +1,1807 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene4",
+  "variables": [
+    {
+      "id": "lighthouseExteriorIntroSeen",
+      "name": "lighthouseExteriorIntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "lighthouseDoorUnlocked",
+      "name": "lighthouseDoorUnlocked",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "blockingCrateSeen",
+      "name": "blockingCrateSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "winchInspected",
+      "name": "winchInspected",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "winchHandleNeeded",
+      "name": "winchHandleNeeded",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "nibHandleDiscovered",
+      "name": "nibHandleDiscovered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "marlinspikeTaken",
+      "name": "marlinspikeTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "mooringRopeFreed",
+      "name": "mooringRopeFreed",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "mistyMinnowSecured",
+      "name": "mistyMinnowSecured",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "winchHandleObtained",
+      "name": "winchHandleObtained",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "winchRepaired",
+      "name": "winchRepaired",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "crateHooked",
+      "name": "crateHooked",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "blockingCrateMoved",
+      "name": "blockingCrateMoved",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "departmentCrateEvidenceSeen",
+      "name": "departmentCrateEvidenceSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "lighthouseDoorOpened",
+      "name": "lighthouseDoorOpened",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "lighthouseExteriorComplete",
+      "name": "lighthouseExteriorComplete",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s4-intro",
+      "name": "Lighthouse exterior arrival",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseExteriorIntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "exterior-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-look-locked",
+      "name": "Look at locked lighthouse door",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Main entrance. Locked, old, and more maintained than an abandoned lighthouse ought to be."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-key-blocked",
+      "name": "Use Lighthouse Service Key while crate still blocks door",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "lighthouse-service-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "unlocked-blocked"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseDoorUnlocked",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The key turns cleanly. Mara: The key works. The door apparently has objections."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-key-clear",
+      "name": "Use Lighthouse Service Key after crate moved",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "lighthouse-service-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "unlocked-clear"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseDoorUnlocked",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The Lighthouse Service Key turns. Whatever blocked the door is gone now."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-key-already",
+      "name": "Use Lighthouse Service Key after unlocking",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "lighthouse-service-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Already unlocked. Miracles do have limits."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-open-locked",
+      "name": "Try to open locked door",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Locked."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-use-locked",
+      "name": "Use locked door without key",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Locked."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-open-blocked",
+      "name": "Try open unlocked but blocked door",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Unlocked. Still blocked from the inside."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-use-blocked",
+      "name": "Use unlocked but blocked door",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Unlocked. Still blocked from the inside."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-open-ready",
+      "name": "Open cleared and unlocked door",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "open"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseDoorOpened",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Abandoned lighthouse. Secret Department shipments. Letter from future me. This is going extremely normally."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-door-use-ready",
+      "name": "Use cleared and unlocked door",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lighthouse-door",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "open"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseDoorOpened",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara opens the lighthouse door. Abandoned lighthouse. Secret Department shipments. Letter from future me. Extremely normal."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-service-look-before",
+      "name": "Inspect service opening and discover blocking crate",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "service-opening",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "blockingCrateSeen",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "blocking-department-crate",
+          "value": "blocking-visible"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: There’s a Department shipping crate jammed directly behind the door. Heavy enough to make bureaucracy structural."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-service-look-after",
+      "name": "Inspect service opening after crate identified",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "service-opening",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Crate behind the door. Metal cargo ring on top. Too heavy to shift by hand from out here."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-service-enter",
+      "name": "Try to enter service opening",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-opening",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateHooked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’d need substantially less skeleton."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-winch-look",
+      "name": "Inspect rusty cargo winch",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "winchInspected",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "winchHandleNeeded",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Old cargo winch. Chain, pulley, cable... and no handle. It’s missing the one part specifically designed to make it move."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-winch-use-missing",
+      "name": "Try winch without handle",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "winchInspected",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "winchHandleNeeded",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It’s missing the one part specifically designed to make it move."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-nib-handle-before-clue",
+      "name": "Inspect Nib mooring before winch clue",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "nib-mooring-handle",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleNeeded",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nib has secured the boat with rope, hardware and an object that seems far too substantial for this job."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-nib-handle-after-clue",
+      "name": "Recognize missing winch handle in Nib's mooring",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "nib-mooring-handle",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleNeeded",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "winchHandleObtained",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "nibHandleDiscovered",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That’s the missing winch handle. Nib is using lighthouse machinery as a mooring accessory."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-talk-nib-general",
+      "name": "Talk to Nib before discovering need for handle",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleNeeded",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "general"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-talk-nib-refusal",
+      "name": "Ask Nib for handle before boat is secured",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleNeeded",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "mistyMinnowSecured",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "winchHandleObtained",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "nibHandleDiscovered",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "handle-refusal"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-talk-nib-give-handle",
+      "name": "Nib gives handle after proper mooring",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mistyMinnowSecured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "winchHandleObtained",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "handle-give"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-talk-nib-post-handle",
+      "name": "Talk to Nib after obtaining handle before evidence",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleObtained",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "departmentCrateEvidenceSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "post-handle"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-talk-nib-evidence",
+      "name": "Tell Nib about Department evidence",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "departmentCrateEvidenceSeen",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-rope-tangled",
+      "name": "Inspect tangled dock rope",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "tangled-dock-rope",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Proper mooring rope, buried under a knot that has achieved tenure."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-pull-rope-tangled",
+      "name": "Pull tangled rope by hand",
+      "event": {
+        "type": "onPull",
+        "targetType": "object",
+        "targetId": "tangled-dock-rope",
+        "verb": "pull",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That knot has achieved tenure."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-use-rope-tangled",
+      "name": "Use tangled rope by hand",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "tangled-dock-rope",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Fingers are not getting promoted to crowbar today."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-pickup-marlinspike",
+      "name": "Pick up Rusty Marlinspike",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "rusty-marlinspike-prop",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "marlinspikeTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "rusty-marlinspike",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "rusty-marlinspike-prop",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "marlinspikeTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A marlinspike. Finally, a tool with a name that sounds more dangerous than paperwork."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-free-rope",
+      "name": "Use Rusty Marlinspike on Tangled Dock Rope",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "tangled-dock-rope",
+        "verb": "use",
+        "itemId": "rusty-marlinspike",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "tangled-dock-rope",
+          "value": "freed"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "mooringRopeFreed",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The marlinspike worries the knot loose. Mara: Tenure revoked."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-secure-at-bollard",
+      "name": "Secure Misty Minnow using freed rope at bollard",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "dock-bollard",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "mistyMinnowSecured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "tangled-dock-rope",
+          "value": "secured"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow",
+          "value": "secured"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "mistyMinnowSecured",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara loops the freed rope properly around the bollard and secures the Misty Minnow."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Captain Nib: Acceptable. Disturbingly competent, even."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-secure-at-boat",
+      "name": "Secure Misty Minnow by interacting with boat",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "misty-minnow",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "mistyMinnowSecured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "tangled-dock-rope",
+          "value": "secured"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow",
+          "value": "secured"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "mistyMinnowSecured",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara loops the freed rope properly around the bollard and secures the Misty Minnow."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Captain Nib: Acceptable. Disturbingly competent, even."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-bollard-before-rope",
+      "name": "Use bollard before freeing rope",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "dock-bollard",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Excellent bollard. Tragically lacking a usable rope."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-install-handle",
+      "name": "Install Winch Handle",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "use",
+        "itemId": "winch-handle",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchHandleObtained",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "winch-handle",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "cargo-winch",
+          "value": "working"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "nib-mooring-handle",
+          "value": "removed"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "winchRepaired",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara slots the handle into the winch. Mara: Lighthouse machinery restored to its original, less nautical purpose."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-hook-from-hook",
+      "name": "Guide hoist hook through service opening",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "hoist-hook",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "crateHooked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "hoist-hook",
+          "value": "through-opening"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "blocking-department-crate",
+          "value": "hooked"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "crateHooked",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara feeds the hoist hook through the service opening and catches the crate’s metal cargo ring."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-hook-needs-crate-clue",
+      "name": "Try hook before inspecting service opening",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "hoist-hook",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The hook reaches the cargo opening, but I need to know what I’m trying to catch."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-winch-functional-nothing",
+      "name": "Use working winch before crate is hooked",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "crateHooked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Functional, but currently accomplishing nothing."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-operate-winch-locked-door",
+      "name": "Move crate while door remains locked",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "crateHooked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "cargo-winch",
+          "value": "operated"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "hoist-hook",
+          "value": "loaded"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "blocking-department-crate",
+          "value": "moved-evidence"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "locked-clear"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "blockingCrateMoved",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The cable snaps taut. Something scrapes thunderously inside the lighthouse. The crate drags clear of the door."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Subtle. Nobody will ever know I was here."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-operate-winch-unlocked-door",
+      "name": "Move crate after door has been unlocked",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-winch",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "crateHooked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "lighthouseDoorUnlocked",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "cargo-winch",
+          "value": "operated"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "hoist-hook",
+          "value": "loaded"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "blocking-department-crate",
+          "value": "moved-evidence"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-door",
+          "value": "unlocked-clear"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "blockingCrateMoved",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The cable snaps taut. Something scrapes thunderously inside the lighthouse. The crate drags clear of the door."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Subtle. Nobody will ever know I was here."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-crate-before-move",
+      "name": "Inspect blocking crate through opening",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "blocking-department-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Heavy Department crate. The useful part is the cargo ring; the suspicious part is everything else."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-crate-evidence",
+      "name": "Inspect exposed Department/Vellum markings",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "blocking-department-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateMoved",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "departmentCrateEvidenceSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "departmentCrateEvidenceSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: DEPARTMENT OF LOST CAUSES — SPECIAL TRANSFER — DIRECTOR H. VELLUM. So much for abandoned."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-crate-evidence-again",
+      "name": "Reinspect Department markings",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "blocking-department-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "departmentCrateEvidenceSeen",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Department of Lost Causes. Special Transfer. Director H. Vellum. Recent enough that the stencil still looks smug."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-crate-obscured",
+      "name": "Discover blocking crate by inspecting the shadow through opening",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "blocking-department-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "blockingCrateSeen",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "blocking-department-crate",
+          "value": "blocking-visible"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Through the service opening I can make out a Department crate wedged against the main door."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-secure-from-rope",
+      "name": "Use freed mooring rope to secure Misty Minnow",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "tangled-dock-rope",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "mooringRopeFreed",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "mistyMinnowSecured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "tangled-dock-rope",
+          "value": "secured"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow",
+          "value": "secured"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "mistyMinnowSecured",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara loops the freed rope properly around the bollard and secures the Misty Minnow."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Captain Nib: Acceptable. Disturbingly competent, even."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-hook-before-repair",
+      "name": "Try hoist hook before repairing winch",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "hoist-hook",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "blockingCrateSeen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "winchRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The hook could reach the crate, but the cable is useless until the winch has a handle."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-look-maintenance-sign",
+      "name": "Read lighthouse maintenance signage",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "maintenance-sign",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: LIGHTHOUSE SERVICE / CARGO ACCESS. Below it, someone has scratched out ABANDONED and written APPARENTLY."
+        }
+      ]
+    },
+    {
+      "id": "r-s4-exit-available",
+      "name": "Lighthouse interior exit available",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    },
+    {
+      "id": "r-s4-complete-on-leave",
+      "name": "Mark lighthouse exterior complete",
+      "event": {
+        "type": "onLeaveScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseDoorOpened",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseExteriorComplete",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}

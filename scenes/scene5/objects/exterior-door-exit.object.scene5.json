@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "exterior-door-exit",
+  "name": "Main Entrance",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 257,
+    "y": 313,
+    "width": 203,
+    "height": 415,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Lighthouse Entrance",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 338,
+    "y": 710,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene4",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": ""
+  },
+  "notes": "Returns from the entry hall back to the lighthouse exterior."
+}

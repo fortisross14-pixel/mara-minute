@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene2",
+  "canvas": {
+    "width": 2600,
+    "height": 900,
+    "backgroundColor": "#31434a"
+  },
+  "background": {
+    "path": "background.png",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 0.65,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 2600,
+      "bottom": 900
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 225,
+      "y": 773
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 225,
+    "y": 773
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "City-side entrance",
+      "x": 225,
+      "y": 773,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "dock-main",
+      "name": "Main dock walk area",
+      "enabled": true,
+      "points": [
+        {
+          "x": 85,
+          "y": 666
+        },
+        {
+          "x": 340,
+          "y": 708
+        },
+        {
+          "x": 583,
+          "y": 710
+        },
+        {
+          "x": 1089,
+          "y": 678
+        },
+        {
+          "x": 1208,
+          "y": 664
+        },
+        {
+          "x": 1800,
+          "y": 673
+        },
+        {
+          "x": 1937,
+          "y": 754
+        },
+        {
+          "x": 2182,
+          "y": 699
+        },
+        {
+          "x": 2465,
+          "y": 837
+        },
+        {
+          "x": 107,
+          "y": 808
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "depth-rear",
+      "name": "Rear dock",
+      "enabled": true,
+      "z": 24,
+      "points": [
+        {
+          "x": 80,
+          "y": 590
+        },
+        {
+          "x": 2520,
+          "y": 590
+        },
+        {
+          "x": 2520,
+          "y": 680
+        },
+        {
+          "x": 80,
+          "y": 680
+        }
+      ]
+    },
+    {
+      "id": "depth-mid",
+      "name": "Middle dock",
+      "enabled": true,
+      "z": 38,
+      "points": [
+        {
+          "x": 80,
+          "y": 680
+        },
+        {
+          "x": 2520,
+          "y": 680
+        },
+        {
+          "x": 2520,
+          "y": 760
+        },
+        {
+          "x": 80,
+          "y": 760
+        }
+      ]
+    },
+    {
+      "id": "depth-front",
+      "name": "Front dock",
+      "enabled": true,
+      "z": 55,
+      "points": [
+        {
+          "x": 80,
+          "y": 760
+        },
+        {
+          "x": 2520,
+          "y": 760
+        },
+        {
+          "x": 2520,
+          "y": 850
+        },
+        {
+          "x": 80,
+          "y": 850
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "mara",
+    "madame-brine",
+    "misty-minnow",
+    "mechanical-gull",
+    "captains-hat-on-gull",
+    "dropped-captains-hat",
+    "gull-perch",
+    "broken-harbor-pump",
+    "brines-fish-stall",
+    "sardines-display",
+    "ferry-departure-sign",
+    "distant-lighthouse",
+    "harbor-crates",
+    "harbor-buckets",
+    "dock-supply-crate",
+    "department-return-exit",
+    "captain-nib",
+    "new-prop"
+  ]
+}

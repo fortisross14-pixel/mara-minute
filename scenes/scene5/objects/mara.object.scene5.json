@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "mara",
+  "name": "Mara Quibble",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 340.99285714285713,
+    "y": 450,
+    "width": 92.0142857142857,
+    "height": 285,
+    "z": 38,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0.32285714285714284
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Mara Quibble",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 425,
+    "y": 738,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "mara",
+    "displayName": "Mara Quibble",
+    "role": "playable",
+    "walkSpeed": 390
+  },
+  "exit": null,
+  "notes": "Playable character in the lighthouse entry hall."
+}

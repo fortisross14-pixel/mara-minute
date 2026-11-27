@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "pindle-stamp-stack",
+  "name": "Stack of Forms to be Stamped",
+  "type": "prop",
+  "asset": {
+    "path": "ChatGPT-Image-Aug-14-2026-09_06_07-PM.png",
+    "state": "waiting",
+    "states": {
+      "waiting": "ChatGPT-Image-Aug-14-2026-09_06_07-PM.png",
+      "with-slip": "ChatGPT-Image-Aug-14-2026-09_06_07-PM.png",
+      "stamped": "ChatGPT-Image-Aug-14-2026-09_06_07-PM.png",
+      "default": "ChatGPT-Image-Aug-14-2026-09_06_07-PM.png"
+    }
+  },
+  "transform": {
+    "x": 853,
+    "y": 385,
+    "width": 120,
+    "height": 62,
+    "z": 8,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Stack of Forms to be Stamped",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.157,
+      "y": 0.23,
+      "width": 0.843,
+      "height": 0.77
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 897,
+    "y": 556,
+    "facingMode": "auto",
+    "facing": "up"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Pindle continuously works through this stack in the background. Later, Mara can slip Nib's Harbor Departure Slip into it so Pindle stamps it automatically."
+}

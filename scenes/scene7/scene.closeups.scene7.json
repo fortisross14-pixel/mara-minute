@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-closeups",
+  "sceneId": "scene7",
+  "closeUps": [
+    {
+      "modal": true,
+      "dimBackground": true,
+      "closeOnOutsideClick": false,
+      "pauseWorldInput": true,
+      "closeOnEscape": true,
+      "position": "center",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "width": 860,
+        "height": 410
+      },
+      "style": {
+        "background": "#e9e7df",
+        "color": "#171717",
+        "borderColor": "#6a6459",
+        "borderRadius": 12
+      },
+      "elements": [
+        {
+          "id": "alignment-title",
+          "type": "text",
+          "name": "Alignment Title",
+          "label": "DIRECTIONAL ALIGNMENT",
+          "transform": {
+            "x": 40,
+            "y": 22,
+            "width": 780,
+            "height": 44,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 28,
+            "background": "transparent",
+            "color": "#171717"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "alignment-lat-label",
+          "type": "text",
+          "name": "Latitude Label",
+          "label": "FIRST BEARING",
+          "transform": {
+            "x": 82,
+            "y": 86,
+            "width": 260,
+            "height": 30,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 17,
+            "background": "transparent",
+            "color": "#403c35"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "alignment-latitude",
+          "type": "numberStepper",
+          "name": "First Bearing",
+          "label": "",
+          "transform": {
+            "x": 90,
+            "y": 120,
+            "width": 180,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconCoord1",
+          "number": {
+            "min": 0,
+            "max": 90,
+            "step": 1,
+            "wrap": false,
+            "pad": 2
+          }
+        },
+        {
+          "id": "alignment-ns",
+          "type": "toggle",
+          "name": "North South",
+          "label": "N / S",
+          "transform": {
+            "x": 292,
+            "y": 175,
+            "width": 150,
+            "height": 74,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 28,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconDir1",
+          "toggle": {
+            "values": [
+              "N",
+              "S"
+            ],
+            "segmented": true
+          }
+        },
+        {
+          "id": "alignment-lon-label",
+          "type": "text",
+          "name": "Longitude Label",
+          "label": "SECOND BEARING",
+          "transform": {
+            "x": 505,
+            "y": 86,
+            "width": 260,
+            "height": 30,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 17,
+            "background": "transparent",
+            "color": "#403c35"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "alignment-longitude",
+          "type": "numberStepper",
+          "name": "Second Bearing",
+          "label": "",
+          "transform": {
+            "x": 510,
+            "y": 120,
+            "width": 180,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconCoord2",
+          "number": {
+            "min": 0,
+            "max": 90,
+            "step": 1,
+            "wrap": false,
+            "pad": 2
+          }
+        },
+        {
+          "id": "alignment-ew",
+          "type": "toggle",
+          "name": "East West",
+          "label": "E / W",
+          "transform": {
+            "x": 710,
+            "y": 175,
+            "width": 120,
+            "height": 74,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 28,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconDir2",
+          "toggle": {
+            "values": [
+              "E",
+              "W"
+            ],
+            "segmented": true
+          }
+        },
+        {
+          "id": "alignment-help",
+          "type": "text",
+          "name": "Alignment Help",
+          "label": "Use the arrows to set each bearing. Settings remain in place when the panel is closed.",
+          "transform": {
+            "x": 80,
+            "y": 320,
+            "width": 620,
+            "height": 48,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 16,
+            "background": "transparent",
+            "color": "#514c43"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "alignment-close",
+          "type": "closeButton",
+          "name": "Close Alignment",
+          "label": "CLOSE",
+          "transform": {
+            "x": 705,
+            "y": 326,
+            "width": 120,
+            "height": 48,
+            "z": 30
+          },
+          "style": {
+            "fontSize": 18,
+            "background": "#292d35",
+            "color": "#f4f0e4"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "",
+          "action": {
+            "type": "closeCloseUp",
+            "targetId": "",
+            "value": ""
+          }
+        }
+      ],
+      "id": "alignment-controller-popup",
+      "name": "Directional Alignment Controls"
+    },
+    {
+      "modal": true,
+      "dimBackground": true,
+      "closeOnOutsideClick": false,
+      "pauseWorldInput": true,
+      "closeOnEscape": true,
+      "position": "center",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "width": 570,
+        "height": 390
+      },
+      "style": {
+        "background": "#e9e7df",
+        "color": "#171717",
+        "borderColor": "#6a6459",
+        "borderRadius": 12
+      },
+      "elements": [
+        {
+          "id": "signal-title",
+          "type": "text",
+          "name": "Signal Title",
+          "label": "SIGNAL SWEEP CODE",
+          "transform": {
+            "x": 42,
+            "y": 22,
+            "width": 485,
+            "height": 44,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 28,
+            "background": "transparent",
+            "color": "#171717"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "signal-digit-1",
+          "type": "numberStepper",
+          "name": "Signal Digit One",
+          "label": "",
+          "transform": {
+            "x": 55,
+            "y": 100,
+            "width": 125,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconDigit1",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "signal-digit-2",
+          "type": "numberStepper",
+          "name": "Signal Digit Two",
+          "label": "",
+          "transform": {
+            "x": 222,
+            "y": 100,
+            "width": 125,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconDigit2",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "signal-digit-3",
+          "type": "numberStepper",
+          "name": "Signal Digit Three",
+          "label": "",
+          "transform": {
+            "x": 389,
+            "y": 100,
+            "width": 125,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "#d8d8d8",
+            "color": "#111111"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "beaconDigit3",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "signal-help",
+          "type": "text",
+          "name": "Signal Help",
+          "label": "Three-wheel Department signal code.",
+          "transform": {
+            "x": 52,
+            "y": 310,
+            "width": 330,
+            "height": 42,
+            "z": 20
+          },
+          "style": {
+            "fontSize": 16,
+            "background": "transparent",
+            "color": "#514c43"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "signal-close",
+          "type": "closeButton",
+          "name": "Close Signal",
+          "label": "CLOSE",
+          "transform": {
+            "x": 408,
+            "y": 306,
+            "width": 120,
+            "height": 48,
+            "z": 30
+          },
+          "style": {
+            "fontSize": 18,
+            "background": "#292d35",
+            "color": "#f4f0e4"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "",
+          "action": {
+            "type": "closeCloseUp",
+            "targetId": "",
+            "value": ""
+          }
+        }
+      ],
+      "id": "signal-code-popup",
+      "name": "Signal Sweep Code"
+    }
+  ]
+}

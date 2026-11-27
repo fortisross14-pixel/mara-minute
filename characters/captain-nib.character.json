@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "captain-nib",
+  "name": "Captain Barnaby Nib",
+  "playable": false,
+  "walkSpeed": 160,
+  "defaultFacing": "right",
+  "notes": "Theatrical ferry captain. Treats preferences as maritime law.",
+  "assets": {
+    "portrait": "",
+    "idle": "",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "ChatGPT-Image-Aug-14-2026-01_20_05-AM.png",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 10,
+      "loop": true,
+      "loopDelaySeconds": 0.9,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.361328125,
+        "y": 0.1484375,
+        "width": 0.27734375,
+        "height": 0.71484375
+      },
+      "contentBounds": {
+        "x": 0.361328125,
+        "y": 0.1484375,
+        "width": 0.27734375,
+        "height": 0.71484375
+      },
+      "contentPixelWidth": 142,
+      "contentPixelHeight": 366,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": ""
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "walk",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": [],
+  "textColor": "#2786ec"
+}

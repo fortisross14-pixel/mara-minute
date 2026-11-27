@@ -1,0 +1,2250 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene1",
+  "variables": [
+    {
+      "id": "introSeen",
+      "name": "introSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "pickupFormOpened",
+      "name": "pickupFormOpened",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "pickupFormGiven",
+      "name": "pickupFormGiven",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "packageCalled",
+      "name": "packageCalled",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "packageDateErrorSeen",
+      "name": "packageDateErrorSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "pindlePackageHelpCount",
+      "name": "pindlePackageHelpCount",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "emergencyDateClueKnown",
+      "name": "emergencyDateClueKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "rulersTaken",
+      "name": "rulersTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "combinedRulersMade",
+      "name": "combinedRulersMade",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "rulerTongsMade",
+      "name": "rulerTongsMade",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "handleTaken",
+      "name": "handleTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "alarmRepaired",
+      "name": "alarmRepaired",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "drillTriggered",
+      "name": "drillTriggered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "officialDateAdvanced",
+      "name": "officialDateAdvanced",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "packageReleased",
+      "name": "packageReleased",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "packageTaken",
+      "name": "packageTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "packageOpened",
+      "name": "packageOpened",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "gusTaken",
+      "name": "gusTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "officeComplete",
+      "name": "officeComplete",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "watch_check",
+      "name": "watch_check",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "talk_watch",
+      "name": "talk_watch",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "harborSlipPlacedForStamp",
+      "name": "harborSlipPlacedForStamp",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "harborSlipStampedByPindle",
+      "name": "harborSlipStampedByPindle",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-scene-intro",
+      "name": "Opening monologue",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "introSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "intro"
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-preform",
+      "name": "Talk to Pindle before paperwork is accepted",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "initial-request"
+        }
+      ]
+    },
+    {
+      "id": "r-machine-before-form-use",
+      "name": "Try package dispenser before paperwork",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "initial-request"
+        }
+      ]
+    },
+    {
+      "id": "r-machine-before-form-pickup",
+      "name": "Try package dispenser before paperwork",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "initial-request"
+        }
+      ]
+    },
+    {
+      "id": "r-machine-before-form-open",
+      "name": "Try package dispenser before paperwork",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "initial-request"
+        }
+      ]
+    },
+    {
+      "id": "r-look-calendar-today",
+      "name": "Look at official calendar today",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "official-calendar",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "official-calendar",
+          "op": "equals",
+          "value": "today"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The official date display agrees with reality. For now."
+        }
+      ]
+    },
+    {
+      "id": "r-look-calendar-tomorrow",
+      "name": "Look at official calendar after continuity",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "official-calendar",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "state",
+          "key": "official-calendar",
+          "op": "equals",
+          "value": "tomorrow"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: According to the Department, it is now tomorrow. Reality has not been consulted."
+        }
+      ]
+    },
+    {
+      "id": "r-look-machine-idle",
+      "name": "Look at idle package dispenser",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The pneumatic dispenser is empty. Pindle has to call the package first."
+        }
+      ]
+    },
+    {
+      "id": "r-look-machine-locked",
+      "name": "Look at locked package dispenser",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: My package is physically here and administratively elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "r-look-machine-released",
+      "name": "Look at released package dispenser",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It has finally decided the package exists in the present tense."
+        }
+      ]
+    },
+    {
+      "id": "r-look-machine-empty",
+      "name": "Look at empty package dispenser",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Empty. The machine and I have achieved closure."
+        }
+      ]
+    },
+    {
+      "id": "r-give-rolled-form",
+      "name": "Give rolled Pickup Form to Pindle",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "give",
+        "itemId": "rolled-pickup-form",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "rolled-form-rejected"
+        }
+      ]
+    },
+    {
+      "id": "r-open-rolled-form",
+      "name": "Open Rolled Pickup Form in inventory",
+      "event": {
+        "type": "onOpen",
+        "targetType": "inventory",
+        "targetId": "rolled-pickup-form",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "rolled-pickup-form",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "item-4",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "rubber-band",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "pickupFormOpened",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Paperwork and office supplies. A treasure chest for accountants."
+        }
+      ]
+    },
+    {
+      "id": "r-give-open-form",
+      "name": "Give Opened Pickup Form to Pindle",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "give",
+        "itemId": "item-4",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "item-4",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "pickupFormGiven",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "packageCalled",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "package-dispenser",
+          "value": "package-locked"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "form-accepted"
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-after-form",
+      "name": "Talk to Pindle after package is called but before error inspected",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "pickupFormGiven",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageDateErrorSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "after-form"
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-date-phase",
+      "name": "Talk to Pindle after date error",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageDateErrorSeen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "date-topics"
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-after-drill",
+      "name": "Talk to Pindle after emergency continuity",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "after-drill"
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-post-package",
+      "name": "Talk to Pindle after the Missing Minute explanation",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "talk_watch",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "post-package"
+        }
+      ]
+    },
+    {
+      "id": "r-machine-date-error-use",
+      "name": "Package dispenser reports tomorrow-date error",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "packageDateErrorSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "MACHINE: ITEM HAS NOT YET BEEN SENT. PLEASE RETURN TOMORROW."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That is impressive even by this office’s standards."
+        }
+      ]
+    },
+    {
+      "id": "r-machine-date-error-open",
+      "name": "Package dispenser reports tomorrow-date error",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "packageDateErrorSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "MACHINE: ITEM HAS NOT YET BEEN SENT. PLEASE RETURN TOMORROW."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That is impressive even by this office’s standards."
+        }
+      ]
+    },
+    {
+      "id": "r-machine-date-error-pickup",
+      "name": "Package dispenser reports tomorrow-date error",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "packageDateErrorSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "MACHINE: ITEM HAS NOT YET BEEN SENT. PLEASE RETURN TOMORROW."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That is impressive even by this office’s standards."
+        }
+      ]
+    },
+    {
+      "id": "r-look-fire-alarm-early",
+      "name": "Look at broken fire alarm before clue",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "emergencyDateClueKnown",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: No handle. Naturally the emergency system itself has an emergency."
+        }
+      ]
+    },
+    {
+      "id": "r-look-fire-alarm-clue",
+      "name": "Look at broken fire alarm after clue",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "emergencyDateClueKnown",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Missing handle. If I repair this, emergency continuity should push the Department into tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "r-use-broken-alarm",
+      "name": "Use broken fire alarm",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hard to pull an alarm that has nothing to pull."
+        }
+      ]
+    },
+    {
+      "id": "r-pull-broken-alarm",
+      "name": "Pull broken fire alarm",
+      "event": {
+        "type": "onPull",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "pull",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hard to pull an alarm that has nothing to pull."
+        }
+      ]
+    },
+    {
+      "id": "r-repair-alarm",
+      "name": "Install Brass Alarm Handle",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "use",
+        "itemId": "brass-alarm-handle",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "brass-alarm-handle",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "fire-alarm",
+          "value": "repaired"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "alarmRepaired",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: There. Fully operational emergency bureaucracy."
+        }
+      ]
+    },
+    {
+      "id": "r-pull-repaired-alarm",
+      "name": "Trigger emergency continuity by pulling alarm",
+      "event": {
+        "type": "onPull",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "pull",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "drillTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "fire-alarm",
+          "value": "active"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "official-calendar",
+          "value": "tomorrow"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "drillTriggered",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "officialDateAdvanced",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "emergency-reaction"
+        }
+      ]
+    },
+    {
+      "id": "r-use-repaired-alarm",
+      "name": "Trigger emergency continuity by using alarm",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "alarmRepaired",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "drillTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "fire-alarm",
+          "value": "active"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "official-calendar",
+          "value": "tomorrow"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "drillTriggered",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "officialDateAdvanced",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "emergency-reaction"
+        }
+      ]
+    },
+    {
+      "id": "r-use-active-alarm",
+      "name": "Use alarm after continuity already triggered",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fire-alarm",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "drillTriggered",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The Department is already officially tomorrow. Further chronology would be showing off."
+        }
+      ]
+    },
+    {
+      "id": "r-look-fishbowl-handle",
+      "name": "Look at fishbowl while handle is inside",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: There’s the alarm handle. In the fishbowl. Of course."
+        }
+      ]
+    },
+    {
+      "id": "r-look-fishbowl-empty",
+      "name": "Look at fishbowl after handle removed",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Just water now. Still not water I’d voluntarily touch."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-handle-barehand",
+      "name": "Try to retrieve handle with bare hand",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’m not putting my hand in that water. It has developed an administrative smell."
+        }
+      ]
+    },
+    {
+      "id": "r-use-fishbowl-barehand",
+      "name": "Use fishbowl without a tool",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I need something that can reach it without requiring a tetanus update."
+        }
+      ]
+    },
+    {
+      "id": "r-use-combined-rulers-on-bowl",
+      "name": "Use Combined Rulers on fishbowl",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "use",
+        "itemId": "combined-rulers",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I can reach it. I can’t grip it."
+        }
+      ]
+    },
+    {
+      "id": "r-use-tongs-on-bowl",
+      "name": "Retrieve alarm handle with improvised tongs",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "fishbowl",
+        "verb": "use",
+        "itemId": "improvised-ruler-tongs",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "handleTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "brass-alarm-handle",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "fishbowl",
+          "value": "without-handle"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "handleTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Got it. I have defeated the fishbowl without touching the fishbowl."
+        }
+      ]
+    },
+    {
+      "id": "r-look-rulers-present",
+      "name": "Look at rulers before pickup",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "ruler-holder",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "rulersTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Two rulers. Lost property has reached the stationery phase."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-rulers",
+      "name": "Pick up both lost-property rulers",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "ruler-holder",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "rulersTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "short-ruler",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "long-ruler",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "ruler-holder",
+          "value": "rulers-removed"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "rulersTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A short ruler and a long ruler. A complete measuring bureaucracy."
+        }
+      ]
+    },
+    {
+      "id": "r-look-rulers-removed",
+      "name": "Look at ruler holder after pickup",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "ruler-holder",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "rulersTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The shelf is now two rulers less lost."
+        }
+      ]
+    },
+    {
+      "id": "r-craft-combined-rulers",
+      "name": "Combine Short Ruler + Long Ruler",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "short-ruler",
+        "verb": "",
+        "itemId": "long-ruler",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "short-ruler",
+          "value": ""
+        },
+        {
+          "type": "removeItem",
+          "targetId": "long-ruler",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "combined-rulers",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "combinedRulersMade",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Longer. Not yet more useful."
+        }
+      ]
+    },
+    {
+      "id": "r-invalid-short-ruler-rubber",
+      "name": "Try Short Ruler + Rubber Band",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "short-ruler",
+        "verb": "",
+        "itemId": "rubber-band",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Flexible. Long-ish. Still not particularly grabby."
+        }
+      ]
+    },
+    {
+      "id": "r-invalid-long-ruler-rubber",
+      "name": "Try Long Ruler + Rubber Band",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "long-ruler",
+        "verb": "",
+        "itemId": "rubber-band",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: One ruler and a rubber band feels like half an idea."
+        }
+      ]
+    },
+    {
+      "id": "r-craft-ruler-tongs",
+      "name": "Combine Combined Rulers + Rubber Band",
+      "event": {
+        "type": "onInventoryCombine",
+        "targetType": "inventory",
+        "targetId": "combined-rulers",
+        "verb": "",
+        "itemId": "rubber-band",
+        "bothWays": true
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "combined-rulers",
+          "value": ""
+        },
+        {
+          "type": "removeItem",
+          "targetId": "rubber-band",
+          "value": ""
+        },
+        {
+          "type": "giveItem",
+          "targetId": "improvised-ruler-tongs",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "rulerTongsMade",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Two rulers and a rubber band. The Department may finally have issued me a career."
+        }
+      ]
+    },
+    {
+      "id": "r-release-package-use",
+      "name": "Unlock package dispenser after date advance",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "package-dispenser",
+          "value": "package-released"
+        },
+        {
+          "type": "showObject",
+          "targetId": "impossible-package-scene",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "packageReleased",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The dispenser clicks. For the first time today—or tomorrow—it agrees the parcel exists."
+        }
+      ]
+    },
+    {
+      "id": "r-release-package-open",
+      "name": "Unlock package dispenser after date advance",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "package-dispenser",
+          "value": "package-released"
+        },
+        {
+          "type": "showObject",
+          "targetId": "impossible-package-scene",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "packageReleased",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The dispenser clicks. For the first time today—or tomorrow—it agrees the parcel exists."
+        }
+      ]
+    },
+    {
+      "id": "r-release-package-pickup",
+      "name": "Unlock package dispenser after date advance",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "package-dispenser",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageCalled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "officialDateAdvanced",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "package-dispenser",
+          "value": "package-released"
+        },
+        {
+          "type": "showObject",
+          "targetId": "impossible-package-scene",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "packageReleased",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The dispenser clicks. For the first time today—or tomorrow—it agrees the parcel exists."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-package",
+      "name": "Pick up Impossible Package",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "impossible-package-scene",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageReleased",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "impossible-package",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "impossible-package-scene",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "package-dispenser",
+          "value": "empty"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "packageTaken",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "package-picked-up"
+        }
+      ]
+    },
+    {
+      "id": "r-open-impossible-package",
+      "name": "Open Impossible Package in inventory",
+      "event": {
+        "type": "onOpen",
+        "targetType": "inventory",
+        "targetId": "impossible-package",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageTaken",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "package-reveal"
+        }
+      ]
+    },
+    {
+      "id": "r-look-gus-before-package",
+      "name": "Look at Gus before package is opened",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "gus",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: An umbrella in lost property. At least somebody here is prepared for weather."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-gus-before-package",
+      "name": "Try to take Gus before package is opened",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "gus",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’m collecting a package, not office furnishings."
+        }
+      ]
+    },
+    {
+      "id": "r-look-gus-after-package",
+      "name": "Look at Gus after package is opened",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "gus",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "gusTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That umbrella is looking at me. Which is a sentence I didn’t expect to think today."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-gus-after-package",
+      "name": "Pick up Gus after package is opened",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "gus",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "gusTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "gus",
+          "value": "first-words"
+        }
+      ]
+    },
+    {
+      "id": "r-auto-gus-on-leave",
+      "name": "Automatically take Gus if Mara leaves without him",
+      "event": {
+        "type": "onLeaveScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "gusTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "gus-umbrella",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "gus",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "gusTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "gus",
+          "value": "Ahem"
+        },
+        {
+          "type": "say",
+          "targetId": "mara",
+          "value": "Right. Talking umbrella",
+          "waitForCompletion": true
+        }
+      ]
+    },
+    {
+      "id": "r-mark-office-complete",
+      "name": "Mark office complete on scene exit",
+      "event": {
+        "type": "onLeaveScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "talk_watch",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "officeComplete",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-exit-watch-claim",
+      "name": "Mara refuses to leave before reporting broken watch",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "office-exit",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "watch_check",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "talk_watch",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I want to submit a claim about my broken watch."
+        }
+      ]
+    },
+    {
+      "id": "r-office-exit-available",
+      "name": "Office exit available after Missing Minute discussion",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "packageOpened",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "watch_check",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "talk_watch",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    },
+    {
+      "id": "r-look-exit",
+      "name": "Look at office exit",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "office-exit",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Freedom is about six feet away and currently subject to paperwork."
+        }
+      ]
+    },
+    {
+      "id": "r-talk-pindle-broken-watch",
+      "name": "Talk to Pindle about the broken watch and Missing Minute",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "watch_check",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "talk_watch",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "node-dcfiou"
+        }
+      ]
+    },
+    {
+      "id": "r-look-pindle-stamp-stack",
+      "name": "Look at Pindle stamp stack",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "pindle-stamp-stack",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Pindle's natural habitat: forms awaiting unnecessary authorization."
+        }
+      ]
+    },
+    {
+      "id": "r-use-pindle-stamp-stack-no-slip",
+      "name": "Use Pindle stamp stack without a document",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "pindle-stamp-stack",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I should leave the paperwork ecosystem undisturbed unless I have something useful to introduce."
+        }
+      ]
+    },
+    {
+      "id": "r-pickup-pindle-stamp-stack",
+      "name": "Try to pick up Pindle stamp stack",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "pindle-stamp-stack",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Pindle: Please do not touch the queue."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The papers have a queue?"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Pindle: They do now."
+        }
+      ]
+    },
+    {
+      "id": "r-use-unstamped-slip-on-pindle-stack",
+      "name": "Hide Harbor Departure Slip in Pindle stamp stack",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "pindle-stamp-stack",
+        "verb": "use",
+        "itemId": "blank-harbor-departure-slip",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "harborSlipStampedByPindle",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "blank-harbor-departure-slip",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "harborSlipPlacedForStamp",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "pindle-stamp-stack",
+          "value": "with-slip"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "harbor-slip-stamp"
+        }
+      ]
+    },
+    {
+      "id": "r-give-unstamped-slip-pindle",
+      "name": "Give unstamped Harbor Departure Slip directly to Pindle",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "mr-pindle",
+        "verb": "give",
+        "itemId": "blank-harbor-departure-slip",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "harborSlipStampedByPindle",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mr-pindle",
+          "value": "harbor-slip-direct"
+        }
+      ]
+    }
+  ]
+}

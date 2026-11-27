@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "new-prop-5",
+  "name": "Umbrella stand",
+  "type": "prop",
+  "asset": {
+    "path": "umbrella-stand-empty.png",
+    "state": "default",
+    "states": {
+      "default": "umbrella-stand-empty.png"
+    }
+  },
+  "transform": {
+    "x": 25,
+    "y": 618,
+    "width": 170,
+    "height": 170,
+    "z": 80,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "aspectRatio": 0,
+    "anchor": "top-left",
+    "anchorX": 0.5,
+    "anchorY": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Umbrella stand",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 208,
+    "y": 719,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "speechAnchor": null,
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

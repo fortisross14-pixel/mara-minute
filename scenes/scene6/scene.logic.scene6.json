@@ -1,0 +1,901 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene6",
+  "variables": [
+    {
+      "id": "scene6IntroSeen",
+      "name": "scene6IntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "transfer417Known",
+      "name": "transfer417Known",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "transferNumber",
+      "name": "transferNumber",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "manifest417Found",
+      "name": "manifest417Found",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "neverWasKnown",
+      "name": "neverWasKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconPurposeKnown",
+      "name": "beaconPurposeKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconCodeKnown",
+      "name": "beaconCodeKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "signalDigit1",
+      "name": "signalDigit1",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "signalDigit2",
+      "name": "signalDigit2",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "signalDigit3",
+      "name": "signalDigit3",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconCoordinatesKnown",
+      "name": "beaconCoordinatesKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "vellumBeaconLinkKnown",
+      "name": "vellumBeaconLinkKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "coordinateA",
+      "name": "coordinateA",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "hemisphereA",
+      "name": "hemisphereA",
+      "type": "string",
+      "initialValue": ""
+    },
+    {
+      "id": "coordinateB",
+      "name": "coordinateB",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "hemisphereB",
+      "name": "hemisphereB",
+      "type": "string",
+      "initialValue": ""
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s6-intro",
+      "name": "Records room intro",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "scene6IntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "records-room-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-restore-manifest",
+      "name": "Restore found Manifest 417 hotspot on scene entry",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "showObject",
+          "targetId": "special-transfer-manifest-417",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s6-ledger-first-look",
+      "name": "Read Shipping Ledger and learn Transfer 417",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "shipping-ledger",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "transfer417Known",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "transferNumber",
+          "value": "417"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "shipping-ledger-discovery"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-ledger-first-use",
+      "name": "Read Shipping Ledger and learn Transfer 417",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "shipping-ledger",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "transfer417Known",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "transferNumber",
+          "value": "417"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "shipping-ledger-discovery"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-ledger-first-open",
+      "name": "Read Shipping Ledger and learn Transfer 417",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "shipping-ledger",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "transfer417Known",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "transferNumber",
+          "value": "417"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "shipping-ledger-discovery"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-before-look",
+      "name": "Search manifest archive before knowing transfer number",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hundreds of shipping records. I could spend the afternoon reading all of them, which feels dangerously close to my actual job."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-before-use",
+      "name": "Search manifest archive before knowing transfer number",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hundreds of shipping records. I could spend the afternoon reading all of them, which feels dangerously close to my actual job."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-before-open",
+      "name": "Search manifest archive before knowing transfer number",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hundreds of shipping records. I could spend the afternoon reading all of them, which feels dangerously close to my actual job."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-find-look",
+      "name": "Find Special Transfer Manifest 417 in archive",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "manifest417Found",
+          "value": "true"
+        },
+        {
+          "type": "showObject",
+          "targetId": "special-transfer-manifest-417",
+          "value": ""
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-archive-found"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-find-use",
+      "name": "Find Special Transfer Manifest 417 in archive",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "manifest417Found",
+          "value": "true"
+        },
+        {
+          "type": "showObject",
+          "targetId": "special-transfer-manifest-417",
+          "value": ""
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-archive-found"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-archive-find-open",
+      "name": "Find Special Transfer Manifest 417 in archive",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "manifest-archive",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "transfer417Known",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "manifest417Found",
+          "value": "true"
+        },
+        {
+          "type": "showObject",
+          "targetId": "special-transfer-manifest-417",
+          "value": ""
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-archive-found"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-manifest-read-look",
+      "name": "Read Special Transfer Manifest 417",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "special-transfer-manifest-417",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "neverWasKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconPurposeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconCodeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit1",
+          "value": "4"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit2",
+          "value": "1"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit3",
+          "value": "7"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-417-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-manifest-read-use",
+      "name": "Read Special Transfer Manifest 417",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "special-transfer-manifest-417",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "neverWasKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconPurposeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconCodeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit1",
+          "value": "4"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit2",
+          "value": "1"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit3",
+          "value": "7"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-417-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-manifest-read-open",
+      "name": "Read Special Transfer Manifest 417",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "special-transfer-manifest-417",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "manifest417Found",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "neverWasKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconPurposeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconCodeKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit1",
+          "value": "4"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit2",
+          "value": "1"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalDigit3",
+          "value": "7"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "manifest-417-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-vellum-read-look",
+      "name": "Read Vellum Beacon Instructions",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "vellum-beacon-instructions",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconCoordinatesKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "vellumBeaconLinkKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateA",
+          "value": "46"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereA",
+          "value": "N"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateB",
+          "value": "38"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereB",
+          "value": "E"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "vellum-instructions-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-vellum-read-use",
+      "name": "Read Vellum Beacon Instructions",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "vellum-beacon-instructions",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconCoordinatesKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "vellumBeaconLinkKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateA",
+          "value": "46"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereA",
+          "value": "N"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateB",
+          "value": "38"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereB",
+          "value": "E"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "vellum-instructions-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-vellum-read-open",
+      "name": "Read Vellum Beacon Instructions",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "vellum-beacon-instructions",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconCoordinatesKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "vellumBeaconLinkKnown",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateA",
+          "value": "46"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereA",
+          "value": "N"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "coordinateB",
+          "value": "38"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "hemisphereB",
+          "value": "E"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "vellum-instructions-read"
+        }
+      ]
+    },
+    {
+      "id": "r-s6-look-shelves",
+      "name": "Look at records shelves",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "records-shelves",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Ledgers, binders, receipt boxes. Someone built an entire conspiracy and then alphabetized it."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-look-map",
+      "name": "Look at shipping routes map",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "shipping-routes-map",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Bay routes and approach markers. Useful geography; not yet an answer."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-look-stamp",
+      "name": "Look at stamp station",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "stamp-station",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Ink, stamps, checklists. Bureaucracy’s natural mating display."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-look-freight",
+      "name": "Look at freight rail",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "freight-rail",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The wear marks are fresh. Somebody has been moving cargo through here recently."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-look-crate",
+      "name": "Look at transfer crate",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "transfer-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Department tags. Recent. Not subtle."
+        }
+      ]
+    }
+  ]
+}

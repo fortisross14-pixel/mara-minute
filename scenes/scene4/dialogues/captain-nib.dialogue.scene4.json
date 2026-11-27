@@ -1,0 +1,288 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene4",
+  "characterId": "captain-nib",
+  "displayName": "Captain Barnaby Nib",
+  "entryNodeId": "general",
+  "nodes": [
+    {
+      "id": "general",
+      "x": 100,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s4-b006",
+          "speakerId": "captain-nib",
+          "text": "I am maintaining the vessel."
+        },
+        {
+          "id": "s4-b007",
+          "speakerId": "mara",
+          "text": "You’re standing next to it."
+        },
+        {
+          "id": "s4-b008",
+          "speakerId": "captain-nib",
+          "text": "Constant vigilance can resemble standing."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c002",
+          "text": "The lighthouse is officially abandoned, right?",
+          "targetNodeId": "general-abandoned",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s4-c003",
+          "text": "You’re staying here?",
+          "targetNodeId": "general-stay",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s4-c004",
+          "text": "Carry on maintaining.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "general-abandoned",
+      "x": 520,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s4-b009",
+          "speakerId": "mara",
+          "text": "Still officially abandoned?"
+        },
+        {
+          "id": "s4-b010",
+          "speakerId": "captain-nib",
+          "text": "Completely. Categorically. Formally."
+        },
+        {
+          "id": "s4-b011",
+          "speakerId": "mara",
+          "text": "There was a moving light."
+        },
+        {
+          "id": "s4-b012",
+          "speakerId": "captain-nib",
+          "text": "Then it was moving unofficially."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c005",
+          "text": "Back.",
+          "targetNodeId": "general",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "general-stay",
+      "x": 520,
+      "y": 260,
+      "beats": [
+        {
+          "id": "s4-b013",
+          "speakerId": "mara",
+          "text": "You’re not coming with me?"
+        },
+        {
+          "id": "s4-b014",
+          "speakerId": "captain-nib",
+          "text": "A captain’s first duty is to her vessel."
+        },
+        {
+          "id": "s4-b015",
+          "speakerId": "mara",
+          "text": "Her?"
+        },
+        {
+          "id": "s4-b016",
+          "speakerId": "captain-nib",
+          "text": "The Minnow has never corrected me."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c006",
+          "text": "Back.",
+          "targetNodeId": "general",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "handle-refusal",
+      "x": 920,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s4-b017",
+          "speakerId": "mara",
+          "text": "That thing in your mooring setup is the lighthouse winch handle."
+        },
+        {
+          "id": "s4-b018",
+          "speakerId": "captain-nib",
+          "text": "Temporarily it is maritime stabilization hardware."
+        },
+        {
+          "id": "s4-b019",
+          "speakerId": "mara",
+          "text": "Can I have it?"
+        },
+        {
+          "id": "s4-b020",
+          "speakerId": "captain-nib",
+          "text": "Remove that and the Minnow becomes technically itinerant."
+        },
+        {
+          "id": "s4-b021",
+          "speakerId": "mara",
+          "text": "It’s a boat."
+        },
+        {
+          "id": "s4-b022",
+          "speakerId": "captain-nib",
+          "text": "Precisely."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c007",
+          "text": "So I secure the boat properly first.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "nibHandleDiscovered",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "handle-give",
+      "x": 920,
+      "y": 340,
+      "beats": [
+        {
+          "id": "s4-b023",
+          "speakerId": "captain-nib",
+          "text": "Very well. The Minnow is secured."
+        },
+        {
+          "id": "s4-b024",
+          "speakerId": "mara",
+          "text": "So I can have the handle?"
+        },
+        {
+          "id": "s4-b025",
+          "speakerId": "captain-nib",
+          "text": "You may borrow this priceless piece of lighthouse machinery I found on the floor."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c008",
+          "text": "Take Winch Handle.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "winch-handle",
+              "value": ""
+            },
+            {
+              "type": "setVisualState",
+              "targetId": "nib-mooring-handle",
+              "value": "removed"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "winchHandleObtained",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post-handle",
+      "x": 1320,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s4-b026",
+          "speakerId": "captain-nib",
+          "text": "Do return the lighthouse to whatever condition counts as abandoned."
+        },
+        {
+          "id": "s4-b027",
+          "speakerId": "mara",
+          "text": "I’ll aim for structurally recognizable."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c009",
+          "text": "Reassuring.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "x": 1320,
+      "y": 300,
+      "beats": [
+        {
+          "id": "s4-b028",
+          "speakerId": "mara",
+          "text": "There are Department crates inside. One is marked Special Transfer. Director H. Vellum."
+        },
+        {
+          "id": "s4-b029",
+          "speakerId": "captain-nib",
+          "text": "Then they arrived nautically without me, which I find personally insulting."
+        },
+        {
+          "id": "s4-b030",
+          "speakerId": "mara",
+          "text": "You didn’t deliver them?"
+        },
+        {
+          "id": "s4-b031",
+          "speakerId": "captain-nib",
+          "text": "Absolutely not. I keep meticulous records of all cargo I deny remembering."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s4-c010",
+          "text": "That clears everything up.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

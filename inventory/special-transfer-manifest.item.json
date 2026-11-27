@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "special-transfer-manifest",
+  "name": "Special Transfer Manifest",
+  "description": "A shipping manifest referencing Department cargo and a destination called The Never Was.",
+  "pickupMessage": "You picked up a Special Transfer Manifest.",
+  "asset": "",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 6",
+  "sourceSceneId": ""
+}

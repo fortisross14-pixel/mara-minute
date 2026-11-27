@@ -1,0 +1,994 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene7",
+  "variables": [
+    {
+      "id": "scene7IntroSeen",
+      "name": "scene7IntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconCoord1",
+      "name": "beaconCoord1",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconDir1",
+      "name": "beaconDir1",
+      "type": "string",
+      "initialValue": "N"
+    },
+    {
+      "id": "beaconCoord2",
+      "name": "beaconCoord2",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconDir2",
+      "name": "beaconDir2",
+      "type": "string",
+      "initialValue": "E"
+    },
+    {
+      "id": "beaconDigit1",
+      "name": "beaconDigit1",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconDigit2",
+      "name": "beaconDigit2",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconDigit3",
+      "name": "beaconDigit3",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "beaconConfigured",
+      "name": "beaconConfigured",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "beaconActivated",
+      "name": "beaconActivated",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "neverWasRevealed",
+      "name": "neverWasRevealed",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "lighthouseChapterComplete",
+      "name": "lighthouseChapterComplete",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s7-open-alignment-look",
+      "name": "LOOK Alignment Console opens close-up",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "alignment-console",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "alignment-controller-popup",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s7-open-alignment-use",
+      "name": "USE Alignment Console opens close-up",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "alignment-console",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "alignment-controller-popup",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s7-open-signal-look",
+      "name": "LOOK Sweep Signal Console opens close-up",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "side-apparatus",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "signal-code-popup",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s7-open-signal-use",
+      "name": "USE Sweep Signal Console opens close-up",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "side-apparatus",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "signal-code-popup",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s7-intro",
+      "name": "Beacon room intro",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "scene7IntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "beacon-room-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-use-lens-before-purpose",
+      "name": "Refuse random beacon operation before learning its purpose",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "great-lens",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I could probably make it do something. I just don't know what I'm trying to tell it."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-look-beam-before",
+      "name": "Inspect beam controls before activation",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The main activation controls. Locked, with a very specific brass key slot."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-use-beam-before",
+      "name": "Use beam controls without the key",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Locked. There's a key slot."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-exact",
+      "name": "Mark exact physical beacon configuration",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconCoord1",
+          "op": "equals",
+          "value": "46"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir1",
+          "op": "equals",
+          "value": "N"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoord2",
+          "op": "equals",
+          "value": "38"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir2",
+          "op": "equals",
+          "value": "E"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit2",
+          "op": "equals",
+          "value": "1"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconCoord1",
+      "name": "Reset configured state when beaconCoord1 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoord1",
+          "op": "notEquals",
+          "value": "46"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconDir1",
+      "name": "Reset configured state when beaconDir1 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir1",
+          "op": "notEquals",
+          "value": "N"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconCoord2",
+      "name": "Reset configured state when beaconCoord2 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoord2",
+          "op": "notEquals",
+          "value": "38"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconDir2",
+      "name": "Reset configured state when beaconDir2 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir2",
+          "op": "notEquals",
+          "value": "E"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconDigit1",
+      "name": "Reset configured state when beaconDigit1 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit1",
+          "op": "notEquals",
+          "value": "4"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconDigit2",
+      "name": "Reset configured state when beaconDigit2 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit2",
+          "op": "notEquals",
+          "value": "1"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-reset-beaconDigit3",
+      "name": "Reset configured state when beaconDigit3 changes away from solution",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit3",
+          "op": "notEquals",
+          "value": "7"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-config-restore",
+      "name": "Restore exact configured state on room entry",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconCoord1",
+          "op": "equals",
+          "value": "46"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir1",
+          "op": "equals",
+          "value": "N"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoord2",
+          "op": "equals",
+          "value": "38"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDir2",
+          "op": "equals",
+          "value": "E"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit2",
+          "op": "equals",
+          "value": "1"
+        },
+        {
+          "left": "variable",
+          "key": "beaconDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "beaconConfigured",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-key-block-purpose",
+      "name": "Block lucky solution before Mara knows beacon purpose",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "beacon-control-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I can turn the key, but I still don't know what I'm supposed to be telling the beacon."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-key-block-coordinates",
+      "name": "Block activation before Mara learns alignment",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "beacon-control-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoordinatesKnown",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I'm not activating this on a lucky guess. I need the actual alignment instructions."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-key-block-code",
+      "name": "Block activation before Mara learns signal code",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "beacon-control-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoordinatesKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCodeKnown",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I still need to know what signal they actually used."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-key-wrong-settings",
+      "name": "Harmless activation attempt with wrong settings",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "beacon-control-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoordinatesKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCodeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That didn't bring anything out of the fog. One of those settings is wrong."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-key-success",
+      "name": "Activate beacon with correct learned configuration",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "beacon-control-key",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "beaconPurposeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCoordinatesKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconCodeKnown",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "beaconConfigured",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "beacon-control-key",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "beaconActivated",
+          "value": "true"
+        },
+        {
+          "type": "playCutscene",
+          "targetId": "beacon-activation-exterior",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "neverWasRevealed",
+          "value": "true"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseChapterComplete",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "great-lens",
+          "value": "revealing"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "sea-windows",
+          "value": "ship-visible"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "never-was-reveal"
+        }
+      ]
+    },
+    {
+      "id": "r-s7-beam-after",
+      "name": "Beam controls after reveal",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "beam-controls",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "beaconActivated",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The beacon has done its job. The enormous formerly-invisible ship is the more pressing issue now."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-look-windows-before",
+      "name": "Look through sea windows before reveal",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "sea-windows",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "neverWasRevealed",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Fog. Sea. More fog. An excellent view of uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-look-windows-after",
+      "name": "Look through sea windows after reveal",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "sea-windows",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "neverWasRevealed",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The Never Was. Enormous, impossible, and apparently waiting for me."
+        }
+      ]
+    },
+    {
+      "id": "r-s7-exit-available",
+      "name": "The Never Was continuation available after reveal",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "never-was-exit",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "neverWasRevealed",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    }
+  ]
+}

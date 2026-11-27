@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene4",
+  "id": "captain-nib",
+  "name": "Captain Barnaby Nib",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "with-hat",
+    "states": {
+      "with-hat": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 449.5,
+    "y": 408,
+    "width": 91,
+    "height": 187,
+    "z": 38,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0.4857142857142857
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Captain Barnaby Nib",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 505,
+    "y": 595,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": {
+    "characterId": "captain-nib",
+    "displayName": "Captain Barnaby Nib",
+    "role": "npc",
+    "walkSpeed": 160
+  },
+  "exit": null,
+  "notes": "Nib stays with the Misty Minnow and never enters the lighthouse."
+}

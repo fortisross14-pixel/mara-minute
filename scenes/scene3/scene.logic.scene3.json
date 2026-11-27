@@ -1,0 +1,657 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene3",
+  "variables": [
+    {
+      "id": "ferryIntroSeen",
+      "name": "ferryIntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "ferryFogTriggered",
+      "name": "ferryFogTriggered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "dirtyRagTaken",
+      "name": "dirtyRagTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "signalLampInspected",
+      "name": "signalLampInspected",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "signalLampClean",
+      "name": "signalLampClean",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "lighthouseActivitySeen",
+      "name": "lighthouseActivitySeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "ferryArrived",
+      "name": "ferryArrived",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "ferryCrossingComplete",
+      "name": "ferryCrossingComplete",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s3-intro",
+      "name": "Ferry crossing opening",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryIntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "ferry-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-talk-nib-before-fog",
+      "name": "Talk to Nib before the fog closes in",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "pre-fog-topics"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-talk-nib-fog",
+      "name": "Talk to Nib while stopped in fog",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "signalLampClean",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "fog-problem"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-talk-nib-arrived",
+      "name": "Talk to Nib after docking",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "captain-nib",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryArrived",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "docked"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-trigger-fog-look",
+      "name": "Looking forward triggers the fog bank",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "forward-view",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "fog-bank",
+          "value": "thick"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow-deck",
+          "value": "stopped"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "ferryFogTriggered",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "fog-event"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-trigger-fog-use",
+      "name": "Using the forward view triggers the fog bank",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "forward-view",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "fog-bank",
+          "value": "thick"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow-deck",
+          "value": "stopped"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "ferryFogTriggered",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "fog-event"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-forward-after-fog",
+      "name": "Look into the fog after stopping",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "forward-view",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "ferryArrived",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The fog has reduced the known world to approximately one boat."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-lamp-pre-fog",
+      "name": "Inspect signal lamp before the fog",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: An old signal lamp. It is glowing, technically."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-lamp-dirty",
+      "name": "Inspect the dirty signal lamp",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "signalLampClean",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "signalLampInspected",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The lamp is lit. The glass is just filthy — salt, grime, spray and possibly history."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-use-lamp-by-hand",
+      "name": "Try to clean signal lamp by hand",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "signalLampClean",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’ve already refused one filthy-water situation today."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-pickup-rag",
+      "name": "Pick up Dirty Rag",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "dirty-rag-prop",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dirtyRagTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "dirty-rag",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "dirty-rag-prop",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "dirtyRagTaken",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Somehow this is both dirty and the cleanest thing on the boat."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-rag",
+      "name": "Look at Dirty Rag before pickup",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "dirty-rag-prop",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "dirtyRagTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A maintenance rag. It has seen things."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-clean-lamp",
+      "name": "Clean signal lamp with Dirty Rag",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "use",
+        "itemId": "dirty-rag",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "signalLampClean",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "dirty-rag",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "signal-lamp",
+          "value": "clean"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "fog-bank",
+          "value": "thinning"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "misty-minnow-deck",
+          "value": "approaching"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "signalLampClean",
+          "value": "true"
+        },
+        {
+          "type": "showObject",
+          "targetId": "lighthouse-silhouette",
+          "value": ""
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "lighthouse-silhouette",
+          "value": "activity-lit"
+        },
+        {
+          "type": "setVariable",
+          "targetId": "lighthouseActivitySeen",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "captain-nib",
+          "value": "lamp-restored"
+        }
+      ]
+    },
+    {
+      "id": "r-s3-rag-too-early",
+      "name": "Use Dirty Rag on lamp before fog",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "use",
+        "itemId": "dirty-rag",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryFogTriggered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I could clean it now, but Nib currently considers this level of visibility luxurious."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-lamp-clean",
+      "name": "Look at clean lamp",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "signal-lamp",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "signalLampClean",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Clean glass. Bright beam. A triumph of advanced cloth technology."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-look-lighthouse",
+      "name": "Inspect lighthouse after the approach reveal",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "lighthouse-silhouette",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "lighthouseActivitySeen",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A light moved behind that window. Abandoned buildings are usually less busy."
+        }
+      ]
+    },
+    {
+      "id": "r-s3-dock-exit-available",
+      "name": "Dock exit available once ferry arrives",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryArrived",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    },
+    {
+      "id": "r-s3-complete-on-leave",
+      "name": "Mark ferry crossing complete on departure",
+      "event": {
+        "type": "onLeaveScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "ferryArrived",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "ferryCrossingComplete",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}

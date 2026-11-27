@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "rolled-pickup-form",
+  "name": "Rolled Pickup Form",
+  "description": "Pickup paperwork rolled and held shut with a rubber band.",
+  "pickupMessage": "You already have the Rolled Pickup Form.",
+  "asset": "rolled_pickup_form.png",
+  "cursorAsset": "",
+  "initiallyOwned": true,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 1",
+  "sourceSceneId": ""
+}

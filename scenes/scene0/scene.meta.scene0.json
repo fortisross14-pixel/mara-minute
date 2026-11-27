@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene0",
+  "name": "New Scene",
+  "sceneType": "title",
+  "notes": "",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-12T04:17:43.093Z",
+  "updatedAt": "2026-08-15T14:24:57.412Z"
+}

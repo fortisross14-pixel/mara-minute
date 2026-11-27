@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "mr-pindle",
+  "name": "Mr. Pindle",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 803.279448153409,
+    "y": 277.42999999999995,
+    "width": 44.46519886363636,
+    "height": 164,
+    "z": 10,
+    "opacity": 1,
+    "visible": true,
+    "flipX": true,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "custom",
+    "anchorX": 0.487,
+    "anchorY": 0.83,
+    "aspectRatio": 0.27112926136363635
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Mr. Pindle",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.006,
+      "y": 0.214,
+      "width": 0.994,
+      "height": 0.272
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 732,
+    "y": 563,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "mr-pindle",
+    "displayName": "Mr. Pindle",
+    "role": "npc",
+    "walkSpeed": 150
+  },
+  "exit": null,
+  "notes": "Behind the central service counter."
+}

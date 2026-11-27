@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "side-apparatus",
+  "name": "Sweep / Signal Console",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1342,
+    "y": 441,
+    "width": 126,
+    "height": 235,
+    "z": 83,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Sweep / Signal Console",
+    "actions": {
+      "look": {
+        "ruleId": "r-s7-open-signal-look",
+        "openCloseUpId": "signal-code-popup"
+      },
+      "use": {
+        "ruleId": "r-s7-open-signal-use",
+        "openCloseUpId": "signal-code-popup"
+      }
+    },
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1328,
+    "y": 893,
+    "facingMode": "manual",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "LOOK or USE opens the native Signal Sweep Code close-up with three 0–9 wheels."
+}

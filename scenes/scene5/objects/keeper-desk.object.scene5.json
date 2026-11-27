@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "keeper-desk",
+  "name": "Keeper's Desk",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1288,
+    "y": 613,
+    "width": 491,
+    "height": 213,
+    "z": 29,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Keeper's Desk",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0.114,
+      "width": 0.965,
+      "height": 0.886
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1450,
+    "y": 860,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Painted keeper's desk hotspot; static environmental flavor only."
+}

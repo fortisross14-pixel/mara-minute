@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene7",
+  "canvas": {
+    "width": 1800,
+    "height": 1013,
+    "backgroundColor": "#2d3f4b"
+  },
+  "background": {
+    "path": "",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 1,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1800,
+      "bottom": 1013
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 270,
+      "y": 841
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 270,
+    "y": 841
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Beacon Room",
+      "x": 270,
+      "y": 841,
+      "facing": "right"
+    },
+    {
+      "id": "fromEntryHall",
+      "name": "From Entry Hall",
+      "x": 300,
+      "y": 890,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "beacon-front-arc",
+      "name": "Front arc around beacon",
+      "enabled": true,
+      "points": [
+        {
+          "x": 200,
+          "y": 830
+        },
+        {
+          "x": 346,
+          "y": 800
+        },
+        {
+          "x": 594,
+          "y": 811
+        },
+        {
+          "x": 765,
+          "y": 904
+        },
+        {
+          "x": 1120,
+          "y": 893
+        },
+        {
+          "x": 1268,
+          "y": 822
+        },
+        {
+          "x": 1613,
+          "y": 1002
+        },
+        {
+          "x": 195,
+          "y": 990
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "s7-depth-back",
+      "name": "Rear floor",
+      "enabled": true,
+      "z": 24,
+      "points": [
+        {
+          "x": 140,
+          "y": 340
+        },
+        {
+          "x": 1715,
+          "y": 340
+        },
+        {
+          "x": 1715,
+          "y": 560
+        },
+        {
+          "x": 140,
+          "y": 560
+        }
+      ]
+    },
+    {
+      "id": "s7-depth-mid",
+      "name": "Side access and inner ring",
+      "enabled": true,
+      "z": 37,
+      "points": [
+        {
+          "x": 140,
+          "y": 560
+        },
+        {
+          "x": 1715,
+          "y": 560
+        },
+        {
+          "x": 1715,
+          "y": 760
+        },
+        {
+          "x": 140,
+          "y": 760
+        }
+      ]
+    },
+    {
+      "id": "s7-depth-front",
+      "name": "Foreground floor",
+      "enabled": true,
+      "z": 50,
+      "points": [
+        {
+          "x": 140,
+          "y": 760
+        },
+        {
+          "x": 1715,
+          "y": 760
+        },
+        {
+          "x": 1715,
+          "y": 995
+        },
+        {
+          "x": 140,
+          "y": 995
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [],
+  "objectRefs": [
+    "beacon-room-bg",
+    "mara",
+    "downstairs-exit",
+    "great-lens",
+    "beam-controls",
+    "alignment-console",
+    "maintenance-desk",
+    "maintenance-stairs",
+    "side-apparatus"
+  ]
+}

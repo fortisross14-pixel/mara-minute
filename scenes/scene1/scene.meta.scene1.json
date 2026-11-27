@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene1",
+  "name": "Department of Lost Causes: Main Office",
+  "notes": "Full authoritative Scene 1 package readapted to the 1916×821 approved lobby background. Preserves the v0.4.2 inventory-open workflow, all tutorial puzzle rules, progressive Pindle clue dialogue, state changes, package reveal, Gus companion behavior, and exit gating. Only spatial/layout configuration and a few nonfunctional support anchors were changed for the new art. Missing Minute gate added: opening the package sets watch_check; Mara must discuss the cracked watch with Pindle, learn that 4:18 p.m. is missing, and set talk_watch before the Scene 2 exit becomes available. Added cross-scene Harbor Departure Slip callback: Pindle continuously stamps a stack of forms, and Mara can hide Nib's unstamped slip in that stack on a later return to receive a useless Department seal.",
+  "audio": {
+    "music": "01_department_of_lost_causes_loop.ogg",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-08-13T14:24:00-04:00",
+  "updatedAt": "2026-08-16T05:03:31.815Z",
+  "sceneType": "gameplay"
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "beacon-stair-exit",
+  "name": "Staircase to Beacon Room",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 595,
+    "y": 404,
+    "width": 248,
+    "height": 282,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Staircase",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 744,
+    "y": 747,
+    "facingMode": "auto",
+    "facing": "up"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene7",
+    "spawnPointId": "fromEntryHall",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": ""
+  },
+  "notes": "Stairs leading up to the lighthouse beacon room. Left always available so the whole chapter can be tested end-to-end."
+}

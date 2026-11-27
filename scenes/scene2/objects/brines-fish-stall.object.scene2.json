@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "brines-fish-stall",
+  "name": "Brine’s Fish Stall",
+  "type": "prop",
+  "asset": {
+    "path": "stand.png",
+    "state": "default",
+    "states": {
+      "default": "stand.png"
+    }
+  },
+  "transform": {
+    "x": 1873,
+    "y": 296,
+    "width": 500,
+    "height": 385,
+    "z": 20,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Brine’s Fish Stall",
+    "actions": {
+      "pickUp": {
+        "textResponse": "Yeah, no. A bit too big. Plus I don't want Madame Brine to get mad at me."
+      }
+    },
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 2107,
+    "y": 697,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Fish stall cluster. Sardines and glove are separate hotspots."
+}

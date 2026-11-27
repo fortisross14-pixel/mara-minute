@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene0",
+  "canvas": {
+    "width": 1280,
+    "height": 900,
+    "backgroundColor": "#20242b"
+  },
+  "background": {
+    "path": "Scene0background.png",
+    "fit": "cover"
+  },
+  "titleScreen": {
+    "title": "Fortis.Ross",
+    "titleTransform": {
+      "x": 1121,
+      "y": 800,
+      "width": 3,
+      "height": 2
+    },
+    "titleStyle": {
+      "fontSize": 25,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 675,
+        "y": 646,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 675,
+        "y": 720,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 1,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1600,
+      "bottom": 900
+    }
+  },
+  "player": {
+    "characterObjectId": "",
+    "start": {
+      "x": 220,
+      "y": 700
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 220,
+    "y": 700
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "Default",
+      "x": 220,
+      "y": 700,
+      "facing": "right"
+    }
+  ],
+  "walkAreas": [],
+  "depthAreas": [],
+  "scaleAreas": [],
+  "objectRefs": []
+}

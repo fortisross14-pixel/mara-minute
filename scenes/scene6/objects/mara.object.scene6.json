@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene6",
+  "id": "mara",
+  "name": "Mara Quibble",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 921.5,
+    "y": 372,
+    "width": 145,
+    "height": 321,
+    "z": 38,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0.4523809523809524
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Mara Quibble",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1062,
+    "y": 731,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "mara",
+    "displayName": "Mara Quibble",
+    "role": "playable",
+    "walkSpeed": 390
+  },
+  "exit": null,
+  "notes": "Playable character in the records/shipping room."
+}

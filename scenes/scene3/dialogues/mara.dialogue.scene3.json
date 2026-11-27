@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene3",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "ferry-intro",
+  "nodes": [
+    {
+      "id": "ferry-intro",
+      "x": 100,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s3-b001",
+          "speakerId": "captain-nib",
+          "text": "Observe, Miss Quibble: the Misty Minnow in her natural element."
+        },
+        {
+          "id": "s3-b002",
+          "speakerId": "captain-nib",
+          "text": "And now — the voice of maritime readiness."
+        },
+        {
+          "id": "s3-b003",
+          "speakerId": "captain-nib",
+          "text": "BWAAAUUUGHHH!"
+        },
+        {
+          "id": "s3-b004",
+          "speakerId": "mara",
+          "text": "It sounds like a goose falling down stairs."
+        },
+        {
+          "id": "s3-b005",
+          "speakerId": "captain-nib",
+          "text": "That is because you lack nautical ears."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c001",
+          "text": "Continue the crossing.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "ferryIntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

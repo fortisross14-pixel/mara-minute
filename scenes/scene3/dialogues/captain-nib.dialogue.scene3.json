@@ -1,0 +1,508 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene3",
+  "characterId": "captain-nib",
+  "displayName": "Captain Barnaby Nib",
+  "entryNodeId": "pre-fog-topics",
+  "nodes": [
+    {
+      "id": "pre-fog-topics",
+      "x": 100,
+      "y": 80,
+      "beats": [
+        {
+          "id": "beat-fl65wy",
+          "speakerId": "captain-nib",
+          "text": "New dialogue."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c002",
+          "text": "The lighthouse.",
+          "targetNodeId": "topic-lighthouse",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c003",
+          "text": "Why was it abandoned?",
+          "targetNodeId": "topic-abandoned",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c004",
+          "text": "Strange things in the fog?",
+          "targetNodeId": "topic-fog",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c005",
+          "text": "The Never Was.",
+          "targetNodeId": "topic-never-was",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c006",
+          "text": "Director Vellum.",
+          "targetNodeId": "topic-vellum",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c007",
+          "text": "Tell me about the Misty Minnow.",
+          "targetNodeId": "topic-minnow",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c008a",
+          "text": "That’s all for now.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "s3-c008",
+          "text": "Let’s continue toward the lighthouse.",
+          "targetNodeId": "trigger-fog",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-lighthouse",
+      "x": 520,
+      "y": 40,
+      "beats": [
+        {
+          "id": "s3-b008",
+          "speakerId": "mara",
+          "text": "What do you know about the lighthouse?"
+        },
+        {
+          "id": "s3-b009",
+          "speakerId": "captain-nib",
+          "text": "Officially? Abandoned. Retired. Decommissioned. Nautically deceased."
+        },
+        {
+          "id": "s3-b010",
+          "speakerId": "mara",
+          "text": "Unofficially?"
+        },
+        {
+          "id": "s3-b011",
+          "speakerId": "captain-nib",
+          "text": "Unofficially is where paperwork goes to become rumors."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c009",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-abandoned",
+      "x": 520,
+      "y": 190,
+      "beats": [
+        {
+          "id": "s3-b012",
+          "speakerId": "mara",
+          "text": "Why was it abandoned?"
+        },
+        {
+          "id": "s3-b013",
+          "speakerId": "captain-nib",
+          "text": "Automation, budgets, committees. The three horsemen of coastal infrastructure."
+        },
+        {
+          "id": "s3-b014",
+          "speakerId": "captain-nib",
+          "text": "No keeper has been assigned there for years."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c010",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-fog",
+      "x": 520,
+      "y": 340,
+      "beats": [
+        {
+          "id": "s3-b015",
+          "speakerId": "mara",
+          "text": "You ever see anything strange out here?"
+        },
+        {
+          "id": "s3-b016",
+          "speakerId": "captain-nib",
+          "text": "Lights where there are no houses. Bells where there are no buoys. Ships where maps insist on water."
+        },
+        {
+          "id": "s3-b017",
+          "speakerId": "mara",
+          "text": "Comforting."
+        },
+        {
+          "id": "s3-b018",
+          "speakerId": "captain-nib",
+          "text": "I charge extra for comfort."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c011",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-never-was",
+      "x": 920,
+      "y": 40,
+      "beats": [
+        {
+          "id": "s3-b019",
+          "speakerId": "mara",
+          "text": "Ever heard of a ship called The Never Was?"
+        },
+        {
+          "id": "s3-b020",
+          "speakerId": "captain-nib",
+          "text": "A name sailors use when they would prefer a story to remain somebody else’s."
+        },
+        {
+          "id": "s3-b021",
+          "speakerId": "mara",
+          "text": "So yes."
+        },
+        {
+          "id": "s3-b022",
+          "speakerId": "captain-nib",
+          "text": "So maritime discretion."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c012",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-vellum",
+      "x": 920,
+      "y": 200,
+      "beats": [
+        {
+          "id": "s3-b023",
+          "speakerId": "mara",
+          "text": "Director Vellum mean anything to you?"
+        },
+        {
+          "id": "s3-b024",
+          "speakerId": "captain-nib",
+          "text": "Department man. Excellent coat. Terrible relationship with timetables."
+        },
+        {
+          "id": "s3-b025",
+          "speakerId": "captain-nib",
+          "text": "I have transported paperwork bearing his name. Never the man himself."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c013",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "topic-minnow",
+      "x": 920,
+      "y": 360,
+      "beats": [
+        {
+          "id": "s3-b026",
+          "speakerId": "mara",
+          "text": "How old is this boat?"
+        },
+        {
+          "id": "s3-b027",
+          "speakerId": "captain-nib",
+          "text": "A captain does not discuss a lady’s age."
+        },
+        {
+          "id": "s3-b028",
+          "speakerId": "mara",
+          "text": "The railing is held together with three kinds of rope."
+        },
+        {
+          "id": "s3-b029",
+          "speakerId": "captain-nib",
+          "text": "And experience."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c014",
+          "text": "Back.",
+          "targetNodeId": "pre-fog-topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "trigger-fog",
+      "x": 1320,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s3-b030",
+          "speakerId": "captain-nib",
+          "text": "Very well. Forward into—"
+        },
+        {
+          "id": "s3-b031",
+          "speakerId": "captain-nib",
+          "text": "...that."
+        },
+        {
+          "id": "s3-b032",
+          "speakerId": "mara",
+          "text": "Was the ocean here a second ago?"
+        },
+        {
+          "id": "s3-b033",
+          "speakerId": "captain-nib",
+          "text": "Still is, statistically."
+        },
+        {
+          "id": "s3-b033a",
+          "speakerId": "captain-nib",
+          "text": "I’m reducing speed. The signal lamp is barely throwing a beam."
+        },
+        {
+          "id": "s3-b033b",
+          "speakerId": "captain-nib",
+          "text": "See what’s wrong with the glass before we discover land by impact."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c015",
+          "text": "I’ll check the lamp.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVisualState",
+              "targetId": "fog-bank",
+              "value": "thick"
+            },
+            {
+              "type": "setVisualState",
+              "targetId": "misty-minnow-deck",
+              "value": "stopped"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "ferryFogTriggered",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fog-event",
+      "x": 1320,
+      "y": 300,
+      "beats": [
+        {
+          "id": "s3-b034",
+          "speakerId": "captain-nib",
+          "text": "Visibility has resigned without notice."
+        },
+        {
+          "id": "s3-b035",
+          "speakerId": "mara",
+          "text": "Can we keep going?"
+        },
+        {
+          "id": "s3-b036",
+          "speakerId": "captain-nib",
+          "text": "Not unless you wish the Minnow to become an archaeological discovery."
+        },
+        {
+          "id": "s3-b037",
+          "speakerId": "captain-nib",
+          "text": "The signal lamp is barely projecting. Check the glass."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c016",
+          "text": "I’ll check it.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "fog-problem",
+      "x": 1320,
+      "y": 500,
+      "beats": [
+        {
+          "id": "s3-b038",
+          "speakerId": "captain-nib",
+          "text": "The lamp, Miss Quibble. Unless you’ve developed radar since we last spoke."
+        },
+        {
+          "id": "s3-b039",
+          "speakerId": "mara",
+          "text": "I’ll take another look."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c017",
+          "text": "Right.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "lamp-restored",
+      "x": 1720,
+      "y": 80,
+      "beats": [
+        {
+          "id": "s3-b041",
+          "speakerId": "captain-nib",
+          "text": "There! Navigation restored."
+        },
+        {
+          "id": "s3-b042",
+          "speakerId": "mara",
+          "text": "I wiped a window."
+        },
+        {
+          "id": "s3-b043",
+          "speakerId": "captain-nib",
+          "text": "Maritime terminology, Miss Quibble."
+        },
+        {
+          "id": "s3-b044",
+          "speakerId": "captain-nib",
+          "text": "Forward!"
+        },
+        {
+          "id": "s3-b045",
+          "speakerId": "mara",
+          "text": "Wait. That window in the lighthouse— a light just moved behind it."
+        },
+        {
+          "id": "s3-b047",
+          "speakerId": "captain-nib",
+          "text": "Impossible. The lighthouse is officially abandoned."
+        },
+        {
+          "id": "s3-b048",
+          "speakerId": "mara",
+          "text": "Maybe the light didn’t get the memo."
+        },
+        {
+          "id": "s3-b049",
+          "speakerId": "captain-nib",
+          "text": "Dock ahead. I shall remain here. Very bravely."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c018",
+          "text": "Dock the Minnow.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVisualState",
+              "targetId": "misty-minnow-deck",
+              "value": "docked"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "ferryArrived",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "docked",
+      "x": 1720,
+      "y": 420,
+      "beats": [
+        {
+          "id": "s3-b052",
+          "speakerId": "captain-nib",
+          "text": "The Minnow and I will maintain a tactically stationary position."
+        },
+        {
+          "id": "s3-b053",
+          "speakerId": "mara",
+          "text": "You mean wait."
+        },
+        {
+          "id": "s3-b054",
+          "speakerId": "captain-nib",
+          "text": "There are no small words at sea."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s3-c019",
+          "text": "Stay tactically stationary.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

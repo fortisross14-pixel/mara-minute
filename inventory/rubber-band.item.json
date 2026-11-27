@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "rubber-band",
+  "name": "Rubber Band",
+  "description": "The rubber band that was holding the pickup form closed.",
+  "pickupMessage": "You removed a Rubber Band from the form.",
+  "asset": "rubber_band.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 1",
+  "sourceSceneId": ""
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "gus",
+  "name": "Gus",
+  "playable": false,
+  "walkSpeed": 1,
+  "defaultFacing": "right",
+  "notes": "Talking umbrella companion. Scene object is initially in the umbrella stand.",
+  "assets": {
+    "portrait": "",
+    "idle": "",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "gus.png",
+      "columns": 1,
+      "rows": 1,
+      "frames": 1,
+      "fps": 8,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.39314194577352474,
+        "y": 0.03827751196172249,
+        "width": 0.21291866028708134,
+        "height": 0.9210526315789473
+      },
+      "contentBounds": {
+        "x": 0.39314194577352474,
+        "y": 0.03827751196172249,
+        "width": 0.21291866028708134,
+        "height": 0.9210526315789473
+      },
+      "contentPixelWidth": 267,
+      "contentPixelHeight": 1155,
+      "framePixelWidth": 1254,
+      "framePixelHeight": 1254,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 1254,
+      "sourceSheetPixelHeight": 1254,
+      "croppedSheetPixelWidth": 1254,
+      "croppedSheetPixelHeight": 1254,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": ""
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "walk",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": []
+}

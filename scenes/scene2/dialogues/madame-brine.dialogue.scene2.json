@@ -1,0 +1,689 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene2",
+  "characterId": "madame-brine",
+  "displayName": "Madame Brine",
+  "entryNodeId": "topics",
+  "nodes": [
+    {
+      "id": "topics",
+      "x": 100,
+      "y": 80,
+      "beats": [
+        {
+          "id": "br-beat-001",
+          "speakerId": "madame-brine",
+          "text": "You’ve got the look of someone who wants either fish or trouble. Trouble costs extra."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-nib",
+          "text": "Captain Nib.",
+          "targetNodeId": "nib",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "br-choice-gull",
+          "text": "That mechanical gull.",
+          "targetNodeId": "gull",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "br-choice-wares",
+          "text": "What exactly do you sell here?",
+          "targetNodeId": "wares",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "br-choice-slip",
+          "text": "Can you stamp this departure slip?",
+          "targetNodeId": "slip-refusal",
+          "condition": {
+            "left": "variable",
+            "key": "departureSlipReceived",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "br-choice-quiz",
+          "text": "Take Madame Brine's Quiz.",
+          "targetNodeId": "quiz-offer",
+          "condition": {
+            "left": "variable",
+            "key": "brineQuizUnlocked",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        },
+        {
+          "id": "br-choice-leave",
+          "text": "Never mind.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "nib",
+      "x": 500,
+      "y": 60,
+      "beats": [
+        {
+          "id": "br-beat-010",
+          "speakerId": "mara",
+          "text": "What's Captain Nib's problem?"
+        },
+        {
+          "id": "br-beat-011",
+          "speakerId": "madame-brine",
+          "text": "Singular? Optimistic."
+        },
+        {
+          "id": "br-beat-012",
+          "speakerId": "madame-brine",
+          "text": "Give him the things he thinks make him a captain and he may remember he owns a boat."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-back-nib",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "gull",
+      "x": 500,
+      "y": 250,
+      "beats": [
+        {
+          "id": "br-beat-020",
+          "speakerId": "mara",
+          "text": "What's with the mechanical gull?"
+        },
+        {
+          "id": "br-beat-021",
+          "speakerId": "madame-brine",
+          "text": "Bad engineering. Worse manners. It steals whatever smells expensive."
+        },
+        {
+          "id": "br-beat-022",
+          "speakerId": "mara",
+          "text": "How do I get it to give something back?"
+        },
+        {
+          "id": "br-beat-023",
+          "speakerId": "madame-brine",
+          "text": "I know exactly how gulls work. I do not distribute trade secrets for free."
+        },
+        {
+          "id": "br-beat-024",
+          "speakerId": "mara",
+          "text": "What do you want?"
+        },
+        {
+          "id": "br-beat-025",
+          "speakerId": "madame-brine",
+          "text": "Nothing."
+        },
+        {
+          "id": "br-beat-026",
+          "speakerId": "mara",
+          "text": "That sounds suspiciously affordable."
+        },
+        {
+          "id": "br-beat-027",
+          "speakerId": "madame-brine",
+          "text": "But I do run a little test. Three questions. Answer them correctly and you win a significant prize."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-what-test",
+          "text": "A significant prize?",
+          "targetNodeId": "quiz-offer",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineQuizUnlocked",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-choice-gull-later",
+          "text": "Maybe later.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineQuizUnlocked",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wares",
+      "x": 500,
+      "y": 470,
+      "beats": [
+        {
+          "id": "br-beat-030",
+          "speakerId": "mara",
+          "text": "What exactly do you sell here?"
+        },
+        {
+          "id": "br-beat-031",
+          "speakerId": "madame-brine",
+          "text": "Fish."
+        },
+        {
+          "id": "br-beat-032",
+          "speakerId": "mara",
+          "text": "Anything else?"
+        },
+        {
+          "id": "br-beat-033",
+          "speakerId": "madame-brine",
+          "text": "Disappointment, if you keep asking."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-back-wares",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "slip-refusal",
+      "x": 500,
+      "y": 650,
+      "beats": [
+        {
+          "id": "br-beat-040",
+          "speakerId": "mara",
+          "text": "Can you stamp this departure slip?"
+        },
+        {
+          "id": "br-beat-041",
+          "speakerId": "madame-brine",
+          "text": "I sell fish."
+        },
+        {
+          "id": "br-beat-042",
+          "speakerId": "mara",
+          "text": "You seem unusually authoritative."
+        },
+        {
+          "id": "br-beat-043",
+          "speakerId": "madame-brine",
+          "text": "Still fish."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-back-slip",
+          "text": "Right.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "quiz-offer",
+      "x": 920,
+      "y": 80,
+      "beats": [
+        {
+          "id": "br-beat-050",
+          "speakerId": "madame-brine",
+          "text": "Three questions. Get all three right in one attempt and you win a significant prize."
+        },
+        {
+          "id": "br-beat-051",
+          "speakerId": "mara",
+          "text": "How significant?"
+        },
+        {
+          "id": "br-beat-052",
+          "speakerId": "madame-brine",
+          "text": "Significant."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-start-quiz",
+          "text": "Ask me the three questions.",
+          "targetNodeId": "interview-q1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewStarted",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "false"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineQuizUnlocked",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-choice-quiz-later",
+          "text": "Maybe later.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "interview-q1",
+      "x": 1320,
+      "y": 40,
+      "beats": [
+        {
+          "id": "br-beat-q1",
+          "speakerId": "madame-brine",
+          "text": "First question. When does the Misty Minnow leave Gannet’s End?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-q1-a",
+          "text": "At the top of every hour.",
+          "targetNodeId": "interview-q2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q1-b",
+          "text": "When the captain says she’s ready.",
+          "targetNodeId": "interview-q2",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "br-q1-c",
+          "text": "Whenever the tide is high.",
+          "targetNodeId": "interview-q2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q1-d",
+          "text": "Tomorrow morning.",
+          "targetNodeId": "interview-q2",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview-q2",
+      "x": 1320,
+      "y": 300,
+      "beats": [
+        {
+          "id": "br-beat-q2",
+          "speakerId": "madame-brine",
+          "text": "Fog swallows the channel. Can’t see ten feet ahead. What do you trust first?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-q2-a",
+          "text": "My eyes.",
+          "targetNodeId": "interview-q3",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q2-b",
+          "text": "The lighthouse.",
+          "targetNodeId": "interview-q3",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q2-c",
+          "text": "The foghorn.",
+          "targetNodeId": "interview-q3",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "br-q2-d",
+          "text": "Optimism.",
+          "targetNodeId": "interview-q3",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview-q3",
+      "x": 1320,
+      "y": 560,
+      "beats": [
+        {
+          "id": "br-beat-q3",
+          "speakerId": "madame-brine",
+          "text": "A harbor gull steals something valuable. What’s the first thing you do?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-q3-a",
+          "text": "Chase it.",
+          "targetNodeId": "interview-fail",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q3-b",
+          "text": "Shout until it feels guilty.",
+          "targetNodeId": "interview-fail",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q3-c",
+          "text": "Throw something at it.",
+          "targetNodeId": "interview-fail",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-q3-d",
+          "text": "Offer it something smellier than what it stole.",
+          "targetNodeId": "interview-success",
+          "condition": {
+            "left": "variable",
+            "key": "brineInterviewMistake",
+            "op": "equals",
+            "value": "false"
+          },
+          "actions": []
+        },
+        {
+          "id": "br-q3-e",
+          "text": "Offer it something smellier than what it stole.",
+          "targetNodeId": "interview-fail",
+          "condition": {
+            "left": "variable",
+            "key": "brineInterviewMistake",
+            "op": "equals",
+            "value": "true"
+          },
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "interview-success",
+      "x": 1760,
+      "y": 80,
+      "beats": [
+        {
+          "id": "br-beat-success-1",
+          "speakerId": "madame-brine",
+          "text": "Congratulations."
+        },
+        {
+          "id": "br-beat-success-2",
+          "speakerId": "mara",
+          "text": "I won?"
+        },
+        {
+          "id": "br-beat-success-3",
+          "speakerId": "madame-brine",
+          "text": "You did."
+        },
+        {
+          "id": "br-beat-success-4",
+          "speakerId": "mara",
+          "text": "Wow! What do I get?"
+        },
+        {
+          "id": "br-beat-success-5",
+          "speakerId": "madame-brine",
+          "text": "Your significant prize."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-prize",
+          "text": "Claim the significant prize.",
+          "targetNodeId": "prize-sardine",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "prize-sardine",
+      "x": 2120,
+      "y": 80,
+      "beats": [
+        {
+          "id": "br-beat-prize-1",
+          "speakerId": "madame-brine",
+          "text": "One sardine."
+        },
+        {
+          "id": "br-beat-prize-2",
+          "speakerId": "mara",
+          "text": "...A sardine."
+        },
+        {
+          "id": "br-beat-prize-3",
+          "speakerId": "madame-brine",
+          "text": "A significant sardine."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-take-sardine",
+          "text": "Take the sardine.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "sardine",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "sardineReceived",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewPassed",
+              "value": "true"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewStarted",
+              "value": "false"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineQuizUnlocked",
+              "value": "false"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interview-fail",
+      "x": 1760,
+      "y": 330,
+      "beats": [
+        {
+          "id": "br-beat-fail-1",
+          "speakerId": "madame-brine",
+          "text": "No."
+        },
+        {
+          "id": "br-beat-fail-2",
+          "speakerId": "mara",
+          "text": "No?"
+        },
+        {
+          "id": "br-beat-fail-3",
+          "speakerId": "madame-brine",
+          "text": "Three questions. You managed to make the sea sound safer than you are."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-retry",
+          "text": "Try again.",
+          "targetNodeId": "interview-q1",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewMistake",
+              "value": "false"
+            },
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewStarted",
+              "value": "true"
+            }
+          ]
+        },
+        {
+          "id": "br-choice-fail-later",
+          "text": "I’ll come back later.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "brineInterviewStarted",
+              "value": "false"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sardine-stop",
+      "x": 2120,
+      "y": 350,
+      "beats": [
+        {
+          "id": "br-beat-stop-1",
+          "speakerId": "madame-brine",
+          "text": "Put that back."
+        },
+        {
+          "id": "br-beat-stop-2",
+          "speakerId": "mara",
+          "text": "I hadn’t technically picked it up yet."
+        },
+        {
+          "id": "br-beat-stop-3",
+          "speakerId": "madame-brine",
+          "text": "Put the thought back."
+        }
+      ],
+      "choices": [
+        {
+          "id": "br-choice-stop",
+          "text": "Right.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

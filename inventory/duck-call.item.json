@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "duck-call",
+  "name": "Duck Call",
+  "description": "An old duck call found rattling inside Nib’s hat.",
+  "pickupMessage": "You found a Duck Call rattling inside the hat.",
+  "asset": "ChatGPT-Image-Aug-11-2026-12_06_21-AM-6-.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [
+    {
+      "withItemId": "brass-funnel",
+      "resultItemId": "amplified-duck-call",
+      "consumeSelf": true,
+      "consumeOther": true,
+      "bidirectional": true
+    }
+  ],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 2",
+  "sourceSceneId": ""
+}

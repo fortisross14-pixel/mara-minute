@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "amplified-duck-call",
+  "name": "Amplified Duck Call",
+  "description": "A duck call attached to a brass funnel. Loudness has improved; dignity has not.",
+  "pickupMessage": "You made an Amplified Duck Call.",
+  "asset": "ChatGPT-Image-Aug-11-2026-12_06_22-AM-8-.png",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [
+    {
+      "withItemId": "long-rubber-glove",
+      "resultItemId": "improvised-foghorn",
+      "consumeSelf": true,
+      "consumeOther": true,
+      "bidirectional": true
+    }
+  ],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": true,
+    "pickUp": true,
+    "give": true,
+    "open": true,
+    "close": true,
+    "push": true,
+    "pull": true
+  },
+  "folder": "Scene 2",
+  "sourceSceneId": ""
+}

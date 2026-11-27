@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene5",
+  "characterId": "mara",
+  "displayName": "mara",
+  "entryNodeId": "entry-hall-intro",
+  "nodes": [
+    {
+      "id": "entry-hall-intro",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "s5-b001",
+          "speakerId": "mara",
+          "text": "Abandoned, apparently."
+        },
+        {
+          "id": "s5-b002",
+          "speakerId": "mara",
+          "text": "Strange, then, that it smells like wet stone, old rope and active bureaucracy."
+        },
+        {
+          "id": "s5-b003",
+          "speakerId": "mara",
+          "text": "Records to the right. Beacon stairs ahead. And somebody has been through here recently."
+        }
+      ],
+      "choices": [
+        {
+          "id": "s5-c001",
+          "text": "Start investigating.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "scene5IntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene1",
+  "id": "fishbowl-table",
+  "name": "Fishbowl Table",
+  "type": "scenery",
+  "asset": {
+    "path": "side_table.png",
+    "state": "default",
+    "states": {
+      "default": "side_table.png"
+    }
+  },
+  "transform": {
+    "x": 1112,
+    "y": 623,
+    "width": 332,
+    "height": 233,
+    "z": 31,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": false,
+    "label": "Fishbowl Table",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0.04,
+      "y": 0.04,
+      "width": 0.92,
+      "height": 0.92
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1118,
+    "y": 761,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Separate support prop for fishbowl; no puzzle logic."
+}

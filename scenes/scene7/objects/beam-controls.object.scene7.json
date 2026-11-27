@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene7",
+  "id": "beam-controls",
+  "name": "Beam Controls",
+  "type": "hotspot",
+  "asset": {
+    "path": "",
+    "state": "locked",
+    "states": {
+      "locked": "",
+      "active": "",
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 307,
+    "y": 416,
+    "width": 217,
+    "height": 227,
+    "z": 82,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Beam Controls",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 458,
+    "y": 831,
+    "facingMode": "manual",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Final activation control. Normal LOOK/USE reports the key slot. Use Beacon Control Key on this object after configuring both close-ups."
+}

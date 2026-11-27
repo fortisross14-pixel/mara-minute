@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-manager",
+  "sceneOrder": [
+    "scene1",
+    "scene2",
+    "scene3",
+    "scene4",
+    "scene0",
+    "scene5",
+    "scene6",
+    "scene7"
+  ],
+  "connections": [],
+  "notes": ""
+}

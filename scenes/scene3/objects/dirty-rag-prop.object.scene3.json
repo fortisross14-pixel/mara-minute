@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene3",
+  "id": "dirty-rag-prop",
+  "name": "Dirty Rag",
+  "type": "prop",
+  "asset": {
+    "path": "ChatGPT-Image-Aug-14-2026-12_55_29-AM-6-.png",
+    "state": "default",
+    "states": {
+      "default": "ChatGPT-Image-Aug-14-2026-12_55_29-AM-6-.png"
+    }
+  },
+  "transform": {
+    "x": 1282,
+    "y": 555,
+    "width": 175,
+    "height": 76,
+    "z": 15,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Dirty Rag",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1347,
+    "y": 837,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Simple pickup near maintenance equipment."
+}

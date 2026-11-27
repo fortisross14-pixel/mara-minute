@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene2",
+  "id": "mechanical-gull",
+  "name": "Mechanical Gull",
+  "type": "prop",
+  "asset": {
+    "path": "seagull_hat_on.png",
+    "state": "default",
+    "states": {
+      "perched-with-hat": "seagull_hat_on.png",
+      "distracted": "",
+      "perched-without-hat": "seagull_hat_off.png",
+      "default": "seagull_hat_on.png"
+    }
+  },
+  "transform": {
+    "x": 561,
+    "y": 238,
+    "width": 150,
+    "height": 120,
+    "z": 42,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Mechanical Gull",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 690,
+    "y": 650,
+    "facingMode": "auto",
+    "facing": "left"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Mechanical gull puzzle object. No conventional dialogue tree."
+}
