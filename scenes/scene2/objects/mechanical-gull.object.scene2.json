@@ -6,13 +6,13 @@
   "name": "Mechanical Gull",
   "type": "prop",
   "asset": {
-    "path": "seagull_hat_on.png",
+    "path": "seagull_hat_on.webp",
     "state": "default",
     "states": {
-      "perched-with-hat": "seagull_hat_on.png",
+      "perched-with-hat": "seagull_hat_on.webp",
       "distracted": "",
-      "perched-without-hat": "seagull_hat_off.png",
-      "default": "seagull_hat_on.png"
+      "perched-without-hat": "seagull_hat_off.webp",
+      "default": "seagull_hat_on.webp"
     }
   },
   "transform": {

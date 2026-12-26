@@ -6,11 +6,11 @@
   "name": "Dropped Captain’s Hat",
   "type": "prop",
   "asset": {
-    "path": "",
+    "path": "dropped_captains_hat.webp",
     "state": "dropped",
     "states": {
-      "dropped": "",
-      "default": ""
+      "dropped": "dropped_captains_hat.webp",
+      "default": "dropped_captains_hat.webp"
     }
   },
   "transform": {

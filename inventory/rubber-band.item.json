@@ -5,7 +5,7 @@
   "name": "Rubber Band",
   "description": "The rubber band that was holding the pickup form closed.",
   "pickupMessage": "You removed a Rubber Band from the form.",
-  "asset": "rubber_band.png",
+  "asset": "rubber_band.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

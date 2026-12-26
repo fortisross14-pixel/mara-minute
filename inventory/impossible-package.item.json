@@ -5,7 +5,7 @@
   "name": "Impossible Package",
   "description": "A Department parcel that appears to have arrived before it was sent.",
   "pickupMessage": "You picked up the Impossible Package.",
-  "asset": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png",
+  "asset": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

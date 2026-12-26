@@ -6,10 +6,10 @@
   "name": "Fishbowl Table",
   "type": "scenery",
   "asset": {
-    "path": "side_table.png",
+    "path": "side_table.webp",
     "state": "default",
     "states": {
-      "default": "side_table.png"
+      "default": "side_table.webp"
     }
   },
   "transform": {
@@ -17,7 +17,7 @@
     "y": 623,
     "width": 332,
     "height": 233,
-    "z": 31,
+    "z": 62,
     "opacity": 1,
     "visible": true,
     "flipX": false,
@@ -42,8 +42,8 @@
     "alphaThreshold": 8
   },
   "interactionPoint": {
-    "x": 1118,
-    "y": 761,
+    "x": 1062,
+    "y": 765,
     "facingMode": "auto",
     "facing": "right"
   },

@@ -6,12 +6,12 @@
   "name": "Official Date Display",
   "type": "prop",
   "asset": {
-    "path": "date_09.png",
+    "path": "date_09.webp",
     "state": "today",
     "states": {
-      "today": "date_09.png",
-      "tomorrow": "date_10.png",
-      "default": "date_09.png"
+      "today": "date_09.webp",
+      "tomorrow": "date_10.webp",
+      "default": "date_09.webp"
     }
   },
   "transform": {

@@ -6,13 +6,13 @@
   "name": "Fire Alarm",
   "type": "prop",
   "asset": {
-    "path": "firealarm_no_handle.png",
+    "path": "firealarm_no_handle.webp",
     "state": "broken",
     "states": {
-      "broken": "firealarm_no_handle.png",
-      "repaired": "firealarm_with_handle.png",
-      "active": "firealarm_with_handle.png",
-      "default": "firealarm_no_handle.png"
+      "broken": "firealarm_no_handle.webp",
+      "repaired": "firealarm_with_handle.webp",
+      "active": "firealarm_with_handle.webp",
+      "default": "firealarm_no_handle.webp"
     }
   },
   "transform": {

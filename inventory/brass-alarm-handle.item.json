@@ -5,7 +5,7 @@
   "name": "Brass Alarm Handle",
   "description": "The missing pull handle from the office fire alarm.",
   "pickupMessage": "You retrieved the Brass Alarm Handle.",
-  "asset": "fire_alarm_handle.png",
+  "asset": "fire_alarm_handle.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

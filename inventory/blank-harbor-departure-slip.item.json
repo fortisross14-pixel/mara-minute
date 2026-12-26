@@ -5,7 +5,7 @@
   "name": "Blank Harbor Departure Slip",
   "description": "Nib’s unsigned departure paperwork. Madame Brine must stamp it.",
   "pickupMessage": "You received a Blank Harbor Departure Slip.",
-  "asset": "ChatGPT-Image-Aug-11-2026-12_06_20-AM-2-.png",
+  "asset": "ChatGPT-Image-Aug-11-2026-12_06_20-AM-2-.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

@@ -6,12 +6,12 @@
   "name": "Lost-property vase",
   "type": "prop",
   "asset": {
-    "path": "vase_rulers.png",
+    "path": "vase_rulers.webp",
     "state": "rulers-present",
     "states": {
-      "rulers-present": "vase_rulers.png",
-      "rulers-removed": "vase_empty.png",
-      "default": "vase_rulers.png"
+      "rulers-present": "vase_rulers.webp",
+      "rulers-removed": "vase_empty.webp",
+      "default": "vase_rulers.webp"
     }
   },
   "transform": {

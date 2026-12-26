@@ -14,12 +14,12 @@
   "floatingSpeech": true,
   "rightClickVerb": "talk",
   "cursorRoles": {
-    "normal": "walk_icon.png",
-    "interactive": "ChatGPT-Image-Aug-15-2026-12_59_01-PM.png",
-    "exit": "exit.png",
-    "gui": "GUI-icon.png"
+    "normal": "walk_icon.webp",
+    "interactive": "ChatGPT-Image-Aug-15-2026-12_59_01-PM.webp",
+    "exit": "exit.webp",
+    "gui": "GUI-icon.webp"
   },
-  "cursorScale": 5,
+  "cursorScale": 25,
   "keyboardShortcuts": true,
   "autosaveOnSceneChange": true,
   "sharedInventory": true,

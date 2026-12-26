@@ -6,14 +6,14 @@
   "name": "Pneumatic Package Dispenser",
   "type": "prop",
   "asset": {
-    "path": "packaging_closed.png",
+    "path": "packaging_closed.webp",
     "state": "idle",
     "states": {
-      "idle": "packaging_closed.png",
-      "package-locked": "packaging_closed.png",
-      "package-released": "packaging_open.png",
-      "empty": "packaging_open.png",
-      "default": "packaging_closed.png"
+      "idle": "packaging_closed.webp",
+      "package-locked": "packaging_closed.webp",
+      "package-released": "packaging_open.webp",
+      "empty": "packaging_open.webp",
+      "default": "packaging_closed.webp"
     }
   },
   "transform": {

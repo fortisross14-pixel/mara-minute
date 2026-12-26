@@ -6,10 +6,10 @@
   "name": "Umbrella stand",
   "type": "prop",
   "asset": {
-    "path": "umbrella-stand-empty.png",
+    "path": "umbrella-stand-empty.webp",
     "state": "default",
     "states": {
-      "default": "umbrella-stand-empty.png"
+      "default": "umbrella-stand-empty.webp"
     }
   },
   "transform": {
@@ -17,7 +17,7 @@
     "y": 618,
     "width": 170,
     "height": 170,
-    "z": 80,
+    "z": 62,
     "opacity": 1,
     "visible": true,
     "flipX": false,

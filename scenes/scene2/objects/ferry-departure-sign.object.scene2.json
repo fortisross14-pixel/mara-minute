@@ -6,10 +6,10 @@
   "name": "Ferry Departure Sign",
   "type": "prop",
   "asset": {
-    "path": "departure_post.png",
+    "path": "departure_post.webp",
     "state": "default",
     "states": {
-      "default": "departure_post.png"
+      "default": "departure_post.webp"
     }
   },
   "transform": {

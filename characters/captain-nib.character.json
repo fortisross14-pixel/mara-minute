@@ -18,7 +18,7 @@
   "animations": {
     "idle": {
       "name": "idle",
-      "src": "ChatGPT-Image-Aug-14-2026-01_20_05-AM.png",
+      "src": "ChatGPT-Image-Aug-14-2026-01_20_05-AM.webp",
       "columns": 5,
       "rows": 5,
       "frames": 25,
@@ -73,5 +73,5 @@
     "talk": "talk"
   },
   "idleVariants": [],
-  "textColor": "#2786ec"
+  "textColor": "#7cbcff"
 }

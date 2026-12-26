@@ -6,12 +6,12 @@
   "name": "Misty Minnow",
   "type": "prop",
   "asset": {
-    "path": "boat_docked.png",
+    "path": "boat_docked.webp",
     "state": "docked",
     "states": {
-      "docked": "boat_docked.png",
+      "docked": "boat_docked.webp",
       "departing": "",
-      "default": "boat_docked.png"
+      "default": "boat_docked.webp"
     }
   },
   "transform": {

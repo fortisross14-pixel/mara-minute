@@ -18,7 +18,7 @@
   "animations": {
     "idle": {
       "name": "idle",
-      "src": "brine-idle.png",
+      "src": "brine-idle.webp",
       "columns": 5,
       "rows": 5,
       "frames": 25,

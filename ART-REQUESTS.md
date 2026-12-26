@@ -1,41 +1,63 @@
 # Art requests: Mara Minute
 
-Missing art in the scenes that exist, most important first. Each prompt can be pasted into an image generator as is. Send the images back in chat (or upload them to an `incoming/` folder on GitHub). I'll crop, clean, size and place them.
+Everything still missing, in the order that helps the game most. Paste each prompt as is.
+Send the results back untouched: I slice the grids, remove the background, resize and place them.
 
-**Style line to add to every prompt:**
-> Painterly storybook point-and-click adventure art, hand-painted texture, warm amber lamplight against stormy blue-teal night, chunky slightly whimsical shapes, matching a cosy-mysterious lighthouse island. Single object, transparent background (PNG), no text, no shadow on the ground, 3/4 front view, slightly high camera.
+**Attach `style-reference.png` to every Nano Banana prompt.** It sets the look better than words do.
 
-Sizes are the minimum. Larger is fine, as long as the shape matches.
+---
 
-## 1. Scene 4: Lighthouse Exterior (needed to play: these are currently invisible)
+## 1. Winch and mooring grid (Lighthouse Exterior, needed)
 
-| # | Object | Prompt (plus style line) | Min size |
-|---|---|---|---|
-| 1 | Rusty Marlinspike | A rusty iron marlinspike (pointed sailor's rope tool), lying slightly tilted, flaking orange rust. | 140×220 |
-| 2 | Rusty Cargo Winch, **broken** | An old cast-iron hand-crank cargo winch bolted to stone, with a drum of thick cable. The crank handle is **missing**, leaving an empty square socket. | 490×380 |
-| 3 | Rusty Cargo Winch, **working** | Same winch, same angle, now **with** a brass crank handle fitted. | 490×380 |
-| 4 | Hoist Hook and Cable | A heavy iron cargo hook hanging from a thin steel cable, swaying slightly. | 190×360 |
-| 5 | Nib's improvised mooring | A boat's mooring line lashed around a brass **winch crank handle** jammed between two dock planks: a bodged sailor's fix. | 270×160 |
-| 6 | Same, handle removed | Same rope knot, the handle gone, the rope looser. | 270×160 |
-| 7 | Blocking crate | A battered wooden shipping crate stencilled with a winged-envelope stamp (the Department's seal), seen in shadow through a low stone opening. | 210×145 |
-| 8 | Dock clutter | A small pile of dock junk: coiled rope, a dented bucket, a toolbox, broken lobster pot. | 440×290 |
+Nano Banana. Attach: `style-reference.png`
 
-## 2. Scenes 5 and 7 (story moments)
+> Create one square image divided into an exact 2x2 grid of equal cells, with no lines or borders between cells. Match the attached reference: hand-painted 1990s point-and-click adventure art, dark outlines, slight pixel texture, dim stormy night light with a warm lamp glow from the right. Fill the whole background with flat solid magenta #FF00FF. Centre one object in each cell with clear space around it. No shadows on the background, no text.
+> Top left: a rusty cast-iron hand-crank cargo winch bolted to a small stone block, drum wound with thick steel cable, seen from a slightly high three-quarter front view. The crank handle is MISSING, leaving an empty square socket.
+> Top right: the SAME winch, identical size, angle and details, now WITH a brass crank handle fitted in the socket.
+> Bottom left: a boat's mooring rope lashed around a brass winch crank handle that is jammed between two dock planks, a clumsy sailor's fix.
+> Bottom right: the SAME planks and rope from the same angle, but the brass handle is gone and the rope hangs looser.
 
-| # | Object | Prompt (plus style line) | Min size |
-|---|---|---|---|
-| 9 | Keeper's coat, **pocket open** | A long oilskin lighthouse-keeper's coat hanging from a hook, one pocket flap lifted, a small brass key glinting inside. | 210×510 |
-| 10 | The Never Was: reveal image | Wide cinematic painting: from inside a lighthouse beacon room, through tall iron-framed windows, a huge impossible ocean liner emerges glowing out of fog, lit by a sweeping lighthouse beam; the ship looks translucent at its edges, like it isn't quite real yet. Not transparent: full image. | 1920×1080 |
-| 11 | Great lens, **awake** | A giant faceted lighthouse Fresnel lens blazing with white-gold light, rays spilling out. | 650×800 |
+## 2. Hook, crate and clutter grid (Lighthouse Exterior, needed)
 
-## 3. Scene 1 and 2 polish (already playable)
+Nano Banana. Attach: `style-reference.png`
 
-| # | Object | Prompt (plus style line) | Min size |
-|---|---|---|---|
-| 12 | Captain Nib **with hat** | Captain Nib (stout, moustached ferry captain in a navy pea coat) standing, now wearing his ceremonial captain's hat. Must match the existing Nib character. Send the existing Nib image along as a reference. | 400×800 |
-| 13 | Fire alarm, **ringing** | The same wall fire-alarm box with its brass handle pulled down, a red bell shaking with little "ring" motion lines. | 230×340 |
+> Create one square image divided into an exact 2x2 grid of equal cells, with no lines or borders between cells. Match the attached reference: hand-painted 1990s point-and-click adventure art, dark outlines, slight pixel texture, dim stormy night light with a warm lamp glow from the right. Fill the whole background with flat solid magenta #FF00FF. Centre one object in each cell with clear space around it. No shadows on the background.
+> Top left: a heavy iron cargo hook hanging straight down from a thin steel cable. The cable runs to the top edge of the cell. Tall, narrow shape.
+> Top right: the SAME hook and cable, now holding a small battered wooden shipping crate by a rope sling.
+> Bottom left: that same battered wooden shipping crate by itself, seen from the front, stencilled with a winged envelope emblem. No letters.
+> Bottom right: a low pile of dock junk: coiled rope, a dented bucket, a toolbox and a broken lobster pot. Wide, low shape.
 
-## 4. Later (nice to have)
+## 3. Beacon Control Key icon (inventory, needed)
 
-- Walk and talk animations for Nib, Pindle, Brine and Gus (they only have one standing pose).
-- Music or ambience for scenes 2–7 (only scene 1 has music).
+Nano Banana. Attach: `style-reference.png`
+
+> One old brass lighthouse control key, large and centred, tilted 45 degrees. The round bow is shaped like a tiny lighthouse lens with rays, and the bit has an unusually complicated shape. Hand-painted 1990s point-and-click adventure inventory icon, dark outline, slight pixel texture, bright enough to read at a very small size. Flat solid magenta #FF00FF background, no shadow, no text.
+
+## 4. Talking animations (biggest visual upgrade)
+
+AutoSprite, one job per character, starting from the pose image. Best result: 512 x 512 px frames, transparent background, looping, feet fixed in place, 25 or 49 frames.
+
+| Character | Upload | Motion prompt |
+|---|---|---|
+| Captain Nib | `nib-pose.png` | Standing in place and talking, proud and theatrical. Mouth moves clearly, moustache twitches, one hand gestures. Feet do not move. |
+| Madame Brine | `brine-pose.png` | Standing in place and talking, blunt and unimpressed. Mouth moves clearly, small head shakes, one hand gestures. Feet do not move. |
+| Mr. Pindle | `pindle-pose.png` | Seated behind a desk and talking, tired and officious. Mouth moves clearly, slight head tilts, hands stay near the desk. |
+
+## 5. Captain Nib with his hat
+
+Nano Banana. Attach: `nib-pose.png`
+
+> Edit this character. Keep his face, moustache, clothes, pose, proportions, size and art style exactly the same. Add a white ferry captain's cap with a black peak and a small gold anchor badge, sitting straight on his head. Flat solid magenta #FF00FF background, no shadow.
+
+Once you like it, use this image in AutoSprite for his hat versions: the same talking prompt as above, plus "standing still, breathing gently, occasional blink".
+
+## 6. The Never Was reveal (ending)
+
+Nano Banana, 16:9, highest resolution. Attach: `style-reference.png`
+
+> Wide cinematic scene in the same hand-painted 1990s adventure style as the reference. From inside a dark lighthouse beacon room, looking out through tall iron-framed windows at a stormy teal sea. An enormous, impossible ocean liner emerges from the fog, lit by a sweeping golden lighthouse beam. Its edges are translucent, as if it is not quite real yet. No people, no text. Keep the bottom fifth simple and dark for dialogue.
+
+## Later
+
+- Walk cycles, only for characters who cross a scene.
+- Music or ambience for scenes 2 to 7.

@@ -6,10 +6,10 @@
   "name": "Brine’s Fish Stall",
   "type": "prop",
   "asset": {
-    "path": "stand.png",
+    "path": "stand.webp",
     "state": "default",
     "states": {
-      "default": "stand.png"
+      "default": "stand.webp"
     }
   },
   "transform": {

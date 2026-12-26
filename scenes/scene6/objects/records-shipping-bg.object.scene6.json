@@ -6,17 +6,17 @@
   "name": "Records & Shipping Background",
   "type": "scenery",
   "asset": {
-    "path": "Scene-6-background.png",
+    "path": "Scene-6-background.webp",
     "state": "default",
     "states": {
-      "default": "Scene-6-background.png"
+      "default": "Scene-6-background.webp"
     }
   },
   "transform": {
     "x": 0,
-    "y": 0,
+    "y": -5,
     "width": 1900,
-    "height": 1060,
+    "height": 1070,
     "z": 5,
     "opacity": 1,
     "visible": true,

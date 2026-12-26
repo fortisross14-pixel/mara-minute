@@ -6,12 +6,12 @@
   "name": "Broken Harbor Pump",
   "type": "prop",
   "asset": {
-    "path": "broken_pump.png",
+    "path": "broken_pump.webp",
     "state": "funnel-attached",
     "states": {
-      "funnel-attached": "broken_pump.png",
-      "funnel-removed": "broken_pump_without.png",
-      "default": "broken_pump.png"
+      "funnel-attached": "broken_pump.webp",
+      "funnel-removed": "broken_pump_without.webp",
+      "default": "broken_pump.webp"
     }
   },
   "transform": {

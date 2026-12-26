@@ -6,10 +6,10 @@
   "name": "Gull Perch / Dock Post",
   "type": "prop",
   "asset": {
-    "path": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.png",
+    "path": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.webp",
     "state": "default",
     "states": {
-      "default": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.png"
+      "default": "ChatGPT-Image-Aug-13-2026-09_06_21-PM.webp"
     }
   },
   "transform": {

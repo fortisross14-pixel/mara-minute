@@ -9,7 +9,7 @@
   "notes": "",
   "assets": {
     "portrait": "",
-    "idle": "Mr_Pindle.png",
+    "idle": "Mr_Pindle.webp",
     "walkLeft": "",
     "walkRight": "",
     "walkUp": "",
@@ -18,7 +18,7 @@
   "animations": {
     "idle": {
       "name": "idle",
-      "src": "Pindle-stamping.png",
+      "src": "Pindle-stamping.webp",
       "columns": 7,
       "rows": 7,
       "frames": 49,

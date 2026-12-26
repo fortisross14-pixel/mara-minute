@@ -44,8 +44,8 @@
     "alphaThreshold": 8
   },
   "interactionPoint": {
-    "x": 465,
-    "y": 575,
+    "x": 595,
+    "y": 560,
     "facingMode": "auto",
     "facing": "left"
   },

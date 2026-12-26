@@ -5,7 +5,7 @@
   "name": "Improvised Ruler Tongs",
   "description": "Two rulers and a rubber band arranged into questionable but functional tongs.",
   "pickupMessage": "You made Improvised Ruler Tongs.",
-  "asset": "improvised_ruler_thongs.png",
+  "asset": "improvised_ruler_thongs.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

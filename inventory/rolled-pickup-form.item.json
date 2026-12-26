@@ -5,7 +5,7 @@
   "name": "Rolled Pickup Form",
   "description": "Pickup paperwork rolled and held shut with a rubber band.",
   "pickupMessage": "You already have the Rolled Pickup Form.",
-  "asset": "rolled_pickup_form.png",
+  "asset": "rolled_pickup_form.webp",
   "cursorAsset": "",
   "initiallyOwned": true,
   "persistent": true,

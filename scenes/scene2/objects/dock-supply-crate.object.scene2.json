@@ -6,13 +6,13 @@
   "name": "Dock Supply Crate",
   "type": "prop",
   "asset": {
-    "path": "dock-supply_closed.png",
+    "path": "dock-supply_closed.webp",
     "state": "closed",
     "states": {
-      "closed": "dock-supply_closed.png",
-      "open": "dock-supply.png",
+      "closed": "dock-supply_closed.webp",
+      "open": "dock-supply.webp",
       "empty": "",
-      "default": "dock-supply_closed.png"
+      "default": "dock-supply_closed.webp"
     }
   },
   "transform": {

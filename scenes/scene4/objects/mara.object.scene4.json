@@ -13,10 +13,10 @@
     }
   },
   "transform": {
-    "x": 714,
-    "y": 367,
-    "width": 101,
-    "height": 228,
+    "x": 713.12,
+    "y": 273.6,
+    "width": 103.76,
+    "height": 321.4,
     "z": 40,
     "opacity": 1,
     "visible": true,
@@ -26,7 +26,7 @@
     "anchor": "bottom-center",
     "anchorX": 0.5,
     "anchorY": 1,
-    "aspectRatio": 0.44285714285714284
+    "aspectRatio": 0.32285714285714284
   },
   "hotspot": {
     "enabled": true,

@@ -5,7 +5,7 @@
   "name": "Opened Pickup Form",
   "description": "The pickup form, finally unfolded into a condition Pindle considers usable.",
   "pickupMessage": "You opened the Pickup Form.",
-  "asset": "open_pick_up_form.png",
+  "asset": "open_pick_up_form.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

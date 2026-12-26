@@ -5,7 +5,7 @@
   "name": "Winch Handle",
   "description": "The removable crank handle from the lighthouse cargo winch, recently demoted to boat-mooring duty.",
   "pickupMessage": "Captain Nib gave you the Winch Handle.",
-  "asset": "ChatGPT-Image-Aug-14-2026-12_55_30-AM-9-.png",
+  "asset": "ChatGPT-Image-Aug-14-2026-12_55_30-AM-9-.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

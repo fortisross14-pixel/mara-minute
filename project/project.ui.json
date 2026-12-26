@@ -5,14 +5,15 @@
     "width": 1280,
     "height": 800,
     "backgroundColor": "#111318",
-    "asset": "gui-panel.png",
+    "asset": "gui-panel.webp",
     "assetFit": "contain",
     "guiBackground": {
       "x": 8,
       "y": 604,
       "width": 1264,
       "height": 192
-    }
+    },
+    "panelAsset": "menu-panel.webp"
   },
   "viewport": {
     "x": 0,
@@ -39,10 +40,10 @@
       "name": "open_button",
       "label": "",
       "transform": {
-        "x": 44,
-        "y": 612,
-        "width": 116,
-        "height": 58,
+        "x": 26,
+        "y": 614,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -55,8 +56,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-3-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-3-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "verb-look",
@@ -64,10 +65,10 @@
       "name": "look button",
       "label": "",
       "transform": {
-        "x": 166,
-        "y": 612,
-        "width": 116,
-        "height": 58,
+        "x": 184,
+        "y": 614,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -80,8 +81,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_25-PM-2-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_25-PM-2-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "verb-use",
@@ -89,10 +90,10 @@
       "name": "use button",
       "label": "Use",
       "transform": {
-        "x": 44,
-        "y": 670,
-        "width": 116,
-        "height": 58,
+        "x": 342,
+        "y": 614,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -105,8 +106,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-6-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-6-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "verb-talk",
@@ -114,10 +115,10 @@
       "name": "talk button",
       "label": "Talk",
       "transform": {
-        "x": 44,
-        "y": 728,
-        "width": 116,
-        "height": 58,
+        "x": 184,
+        "y": 698,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -130,8 +131,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_01_06-PM.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_01_06-PM.webp",
+      "assetFit": "contain"
     },
     {
       "id": "verb-pickUp",
@@ -139,10 +140,10 @@
       "name": "pickUp button",
       "label": "Pick up",
       "transform": {
-        "x": 166,
-        "y": 670,
-        "width": 116,
-        "height": 58,
+        "x": 26,
+        "y": 698,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -155,8 +156,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-5-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-5-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "verb-give",
@@ -164,10 +165,10 @@
       "name": "give button",
       "label": "Give",
       "transform": {
-        "x": 166,
-        "y": 728,
-        "width": 116,
-        "height": 58,
+        "x": 342,
+        "y": 698,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -180,8 +181,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-4-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-4-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "inventory-main",
@@ -189,17 +190,17 @@
       "name": "Inventory",
       "label": "Inventory",
       "transform": {
-        "x": 306,
+        "x": 508,
         "y": 648,
-        "width": 700,
-        "height": 136,
+        "width": 566,
+        "height": 134,
         "z": 20
       },
       "inventory": {
         "rows": 2,
-        "columns": 7,
-        "slotWidth": 92,
-        "slotHeight": 62,
+        "columns": 6,
+        "slotWidth": 88,
+        "slotHeight": 59,
         "direction": "horizontal"
       },
       "style": {
@@ -213,10 +214,10 @@
       "name": "Save button",
       "label": "Save",
       "transform": {
-        "x": 1066,
-        "y": 626,
-        "width": 140,
-        "height": 70,
+        "x": 1094,
+        "y": 614,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -229,8 +230,8 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-7-.png",
-      "assetFit": "stretch"
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_26-PM-7-.webp",
+      "assetFit": "contain"
     },
     {
       "id": "load-button",
@@ -238,10 +239,10 @@
       "name": "Load button",
       "label": "Load",
       "transform": {
-        "x": 1066,
-        "y": 704,
-        "width": 140,
-        "height": 70,
+        "x": 1094,
+        "y": 698,
+        "width": 154,
+        "height": 82,
         "z": 20
       },
       "action": {
@@ -254,7 +255,7 @@
         "color": "#eee9dc",
         "showLabel": false
       },
-      "asset": "ChatGPT-Image-Aug-15-2026-01_00_27-PM-8-.png",
+      "asset": "ChatGPT-Image-Aug-15-2026-01_00_27-PM-8-.webp",
       "assetFit": "contain"
     },
     {
@@ -263,10 +264,10 @@
       "name": "Interaction status",
       "label": "",
       "transform": {
-        "x": 306,
-        "y": 616,
-        "width": 700,
-        "height": 30,
+        "x": 508,
+        "y": 612,
+        "width": 566,
+        "height": 34,
         "z": 21
       },
       "style": {

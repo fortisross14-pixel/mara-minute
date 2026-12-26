@@ -5,7 +5,7 @@
   "name": "Long Ruler",
   "description": "The longer ruler from the lost-property shelf.",
   "pickupMessage": "You picked up a Long Ruler.",
-  "asset": "large_ruler.png",
+  "asset": "large_ruler.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

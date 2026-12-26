@@ -5,7 +5,7 @@
   "name": "Captain’s Hat",
   "description": "Captain Nib’s ceremonial hat, recovered from the Mechanical Gull.",
   "pickupMessage": "You picked up Captain Nib’s Hat.",
-  "asset": "ChatGPT-Image-Aug-11-2026-12_06_19-AM-1-.png",
+  "asset": "ChatGPT-Image-Aug-11-2026-12_06_19-AM-1-.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

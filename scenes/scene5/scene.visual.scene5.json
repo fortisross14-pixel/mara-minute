@@ -55,7 +55,7 @@
   },
   "viewport": {
     "followPlayer": true,
-    "zoom": 1,
+    "zoom": 0.72,
     "startX": 0,
     "startY": 0,
     "limits": {
@@ -242,7 +242,33 @@
       ]
     }
   ],
-  "scaleAreas": [],
+  "scaleAreas": [
+    {
+      "id": "s5-depth-scale",
+      "name": "Whole floor: smaller when far away",
+      "enabled": true,
+      "topScale": 0.5134,
+      "bottomScale": 1,
+      "points": [
+        {
+          "x": 0,
+          "y": 570
+        },
+        {
+          "x": 1800,
+          "y": 570
+        },
+        {
+          "x": 1800,
+          "y": 1013
+        },
+        {
+          "x": 0,
+          "y": 1013
+        }
+      ]
+    }
+  ],
   "objectRefs": [
     "entry-hall-bg",
     "mara",

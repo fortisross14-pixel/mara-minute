@@ -5,7 +5,7 @@
   "name": "Stamped Harbor Departure Slip",
   "description": "The departure slip, now bearing a completely irrelevant Department of Lost Causes seal.",
   "pickupMessage": "You recovered the Stamped Harbor Departure Slip.",
-  "asset": "ChatGPT-Image-Aug-13-2026-09_05_31-PM.png",
+  "asset": "ChatGPT-Image-Aug-13-2026-09_05_31-PM.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

@@ -6,17 +6,17 @@
   "name": "Madame Brine",
   "type": "character",
   "asset": {
-    "path": "madame.png",
+    "path": "madame.webp",
     "state": "default",
     "states": {
-      "default": "madame.png"
+      "default": "madame.webp"
     }
   },
   "transform": {
-    "x": 1806,
-    "y": 386,
-    "width": 248,
-    "height": 331,
+    "x": 1774.86,
+    "y": 302.9,
+    "width": 310.29,
+    "height": 414.1,
     "z": 38,
     "opacity": 1,
     "visible": true,

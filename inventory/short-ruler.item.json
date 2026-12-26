@@ -5,7 +5,7 @@
   "name": "Short Ruler",
   "description": "One of two rulers from the lost-property shelf.",
   "pickupMessage": "You picked up a Short Ruler.",
-  "asset": "small_ruler.png",
+  "asset": "small_ruler.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

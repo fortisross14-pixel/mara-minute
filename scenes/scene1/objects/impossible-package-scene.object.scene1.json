@@ -6,11 +6,11 @@
   "name": "Impossible Package",
   "type": "prop",
   "asset": {
-    "path": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png",
+    "path": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.webp",
     "state": "accessible",
     "states": {
-      "accessible": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png",
-      "default": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.png"
+      "accessible": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.webp",
+      "default": "ChatGPT-Image-Aug-14-2026-12_55_28-AM-3-.webp"
     }
   },
   "transform": {

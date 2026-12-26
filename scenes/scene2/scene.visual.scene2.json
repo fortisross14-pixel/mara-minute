@@ -8,7 +8,7 @@
     "backgroundColor": "#31434a"
   },
   "background": {
-    "path": "background.png",
+    "path": "background.webp",
     "fit": "stretch"
   },
   "titleScreen": {
@@ -55,7 +55,7 @@
   },
   "viewport": {
     "followPlayer": true,
-    "zoom": 0.65,
+    "zoom": 0.67,
     "startX": 0,
     "startY": 0,
     "limits": {
@@ -93,8 +93,8 @@
       "enabled": true,
       "points": [
         {
-          "x": 85,
-          "y": 666
+          "x": 125,
+          "y": 672
         },
         {
           "x": 340,
@@ -106,15 +106,15 @@
         },
         {
           "x": 1089,
-          "y": 678
+          "y": 690
         },
         {
           "x": 1208,
-          "y": 664
+          "y": 684
         },
         {
           "x": 1800,
-          "y": 673
+          "y": 684
         },
         {
           "x": 1937,
@@ -122,14 +122,18 @@
         },
         {
           "x": 2182,
-          "y": 699
+          "y": 705
         },
         {
-          "x": 2465,
+          "x": 2270,
+          "y": 760
+        },
+        {
+          "x": 2270,
           "y": 837
         },
         {
-          "x": 107,
+          "x": 140,
           "y": 808
         }
       ]
@@ -209,7 +213,33 @@
       ]
     }
   ],
-  "scaleAreas": [],
+  "scaleAreas": [
+    {
+      "id": "s2-depth-scale",
+      "name": "Whole floor: smaller when far away",
+      "enabled": true,
+      "topScale": 0.6025,
+      "bottomScale": 1,
+      "points": [
+        {
+          "x": 0,
+          "y": 544
+        },
+        {
+          "x": 2600,
+          "y": 544
+        },
+        {
+          "x": 2600,
+          "y": 900
+        },
+        {
+          "x": 0,
+          "y": 900
+        }
+      ]
+    }
+  ],
   "objectRefs": [
     "mara",
     "madame-brine",

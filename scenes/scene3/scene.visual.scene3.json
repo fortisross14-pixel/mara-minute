@@ -55,7 +55,7 @@
   },
   "viewport": {
     "followPlayer": true,
-    "zoom": 0.85,
+    "zoom": 0.79,
     "startX": 0,
     "startY": 0,
     "limits": {
@@ -94,19 +94,19 @@
       "points": [
         {
           "x": 365,
-          "y": 654
+          "y": 676
         },
         {
           "x": 684,
-          "y": 604
+          "y": 628
         },
         {
           "x": 769,
-          "y": 616
+          "y": 634
         },
         {
           "x": 895,
-          "y": 670
+          "y": 688
         },
         {
           "x": 890,
@@ -221,7 +221,33 @@
       ]
     }
   ],
-  "scaleAreas": [],
+  "scaleAreas": [
+    {
+      "id": "s3-depth-scale",
+      "name": "Whole floor: smaller when far away",
+      "enabled": true,
+      "topScale": 0.6095,
+      "bottomScale": 1,
+      "points": [
+        {
+          "x": 0,
+          "y": 484
+        },
+        {
+          "x": 1630,
+          "y": 484
+        },
+        {
+          "x": 1630,
+          "y": 1000
+        },
+        {
+          "x": 0,
+          "y": 1000
+        }
+      ]
+    }
+  ],
   "objectRefs": [
     "misty-minnow-deck",
     "mara",

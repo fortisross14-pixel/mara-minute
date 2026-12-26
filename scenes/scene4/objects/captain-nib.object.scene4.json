@@ -14,10 +14,10 @@
     }
   },
   "transform": {
-    "x": 449.5,
-    "y": 408,
-    "width": 91,
-    "height": 187,
+    "x": 419.15,
+    "y": 283.3,
+    "width": 151.7,
+    "height": 311.7,
     "z": 38,
     "opacity": 1,
     "visible": true,
@@ -43,8 +43,8 @@
     "alphaThreshold": 8
   },
   "interactionPoint": {
-    "x": 505,
-    "y": 595,
+    "x": 600,
+    "y": 580,
     "facingMode": "auto",
     "facing": "left"
   },

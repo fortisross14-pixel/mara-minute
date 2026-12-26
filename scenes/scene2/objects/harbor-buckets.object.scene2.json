@@ -6,10 +6,10 @@
   "name": "Buckets and Dock Clutter",
   "type": "prop",
   "asset": {
-    "path": "dock_clutter.png",
+    "path": "dock_clutter.webp",
     "state": "default",
     "states": {
-      "default": "dock_clutter.png"
+      "default": "dock_clutter.webp"
     }
   },
   "transform": {

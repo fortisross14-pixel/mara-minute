@@ -5,7 +5,7 @@
   "name": "Combined Rulers",
   "description": "Two rulers joined into one long, not-yet-grabby tool.",
   "pickupMessage": "You made Combined Rulers.",
-  "asset": "combined_rulers.png",
+  "asset": "combined_rulers.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,

@@ -3,8 +3,8 @@
   "kind": "scemq-scene-object",
   "sceneId": "scene1",
   "id": "new-prop",
-  "name": "private door",
-  "type": "exit",
+  "name": "Staff door",
+  "type": "hotspot",
   "asset": {
     "path": "",
     "state": "default",
@@ -30,13 +30,22 @@
   },
   "hotspot": {
     "enabled": true,
-    "label": "private door",
+    "label": "staff door",
     "actions": {
       "open": {
         "textResponse": "Seems locked"
       },
       "walk": {
         "textResponse": "It says staff only."
+      },
+      "look": {
+        "textResponse": "“Staff only.” I am staff. The door has never been convinced."
+      },
+      "use": {
+        "textResponse": "Locked. Mr. Pindle keeps the key somewhere he can enjoy not lending it."
+      },
+      "talk": {
+        "textResponse": "Nobody answers. Typical staff."
       }
     },
     "shape": "visual",
@@ -56,14 +65,6 @@
   },
   "speechAnchor": null,
   "character": null,
-  "exit": {
-    "destinationSceneId": "",
-    "spawnPointId": "default",
-    "transition": "fade",
-    "walkFirst": true,
-    "availabilityRuleId": "",
-    "hiddenUntilAvailable": false,
-    "blockedMessage": "You cannot go there yet."
-  },
+  "exit": null,
   "notes": ""
 }

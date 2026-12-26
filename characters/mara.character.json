@@ -9,7 +9,7 @@
   "notes": "",
   "assets": {
     "portrait": "",
-    "idle": "mara.png",
+    "idle": "mara.webp",
     "walkLeft": "",
     "walkRight": "",
     "walkUp": "",
@@ -18,7 +18,7 @@
   "animations": {
     "idle": {
       "name": "idle",
-      "src": "Mara-idle.png",
+      "src": "Mara-idle.webp",
       "columns": 7,
       "rows": 7,
       "frames": 49,
@@ -60,7 +60,7 @@
     },
     "talk": {
       "name": "talk",
-      "src": "Mara-talk-v1.png",
+      "src": "Mara-talk-v1.webp",
       "columns": 7,
       "rows": 7,
       "frames": 49,
@@ -102,7 +102,7 @@
     },
     "pickup": {
       "name": "pickup",
-      "src": "Mara-pickup-v1.png",
+      "src": "Mara-pickup-v1.webp",
       "columns": 7,
       "rows": 7,
       "frames": 49,
@@ -144,7 +144,7 @@
     },
     "walk": {
       "name": "walk",
-      "src": "Mara_walk_detailpng.png",
+      "src": "Mara_walk_detailpng.webp",
       "columns": 7,
       "rows": 7,
       "frames": 49,

@@ -6,10 +6,10 @@
   "name": "Beacon Room Background",
   "type": "scenery",
   "asset": {
-    "path": "Scene-7-background.png",
+    "path": "Scene-7-background.webp",
     "state": "default",
     "states": {
-      "default": "Scene-7-background.png"
+      "default": "Scene-7-background.webp"
     }
   },
   "transform": {

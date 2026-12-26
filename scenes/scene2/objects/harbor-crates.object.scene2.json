@@ -6,10 +6,10 @@
   "name": "Crates and Ropes",
   "type": "scenery",
   "asset": {
-    "path": "buckets.png",
+    "path": "buckets.webp",
     "state": "default",
     "states": {
-      "default": "buckets.png"
+      "default": "buckets.webp"
     }
   },
   "transform": {

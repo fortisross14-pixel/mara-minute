@@ -6,14 +6,14 @@
   "name": "Misty Minnow Deck",
   "type": "scenery",
   "asset": {
-    "path": "background.png",
+    "path": "background.webp",
     "state": "underway",
     "states": {
-      "underway": "background.png",
+      "underway": "background.webp",
       "stopped": "",
       "approaching": "",
       "docked": "",
-      "default": "background.png"
+      "default": "background.webp"
     }
   },
   "transform": {
