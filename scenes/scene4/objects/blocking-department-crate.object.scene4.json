@@ -10,17 +10,17 @@
     "state": "blocking-obscured",
     "states": {
       "blocking-obscured": "",
-      "blocking-visible": "",
-      "hooked": "",
+      "blocking-visible": "crate-in-shadow.webp",
+      "hooked": "crate-in-shadow.webp",
       "moved-evidence": "",
       "default": ""
     }
   },
   "transform": {
-    "x": 1290,
-    "y": 326,
-    "width": 105,
-    "height": 72,
+    "x": 1322,
+    "y": 352,
+    "width": 62,
+    "height": 50,
     "z": 21,
     "opacity": 1,
     "visible": true,

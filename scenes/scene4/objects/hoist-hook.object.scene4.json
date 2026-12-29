@@ -6,20 +6,20 @@
   "name": "Hoist Hook and Cable",
   "type": "prop",
   "asset": {
-    "path": "",
+    "path": "hoist-hook.webp",
     "state": "hanging",
     "states": {
-      "hanging": "",
+      "hanging": "hoist-hook.webp",
       "through-opening": "",
       "loaded": "",
-      "default": ""
+      "default": "hoist-hook.webp"
     }
   },
   "transform": {
     "x": 1438,
-    "y": 261,
-    "width": 97,
-    "height": 181,
+    "y": 220,
+    "width": 95,
+    "height": 222,
     "z": 34,
     "opacity": 1,
     "visible": true,

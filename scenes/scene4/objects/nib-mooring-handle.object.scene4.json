@@ -6,12 +6,12 @@
   "name": "Nib’s Improvised Mooring Hardware",
   "type": "prop",
   "asset": {
-    "path": "",
+    "path": "mooring-handle.webp",
     "state": "in-use",
     "states": {
-      "in-use": "",
-      "removed": "",
-      "default": ""
+      "in-use": "mooring-handle.webp",
+      "removed": "mooring-empty.webp",
+      "default": "mooring-handle.webp"
     }
   },
   "transform": {

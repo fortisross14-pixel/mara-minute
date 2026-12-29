@@ -6,13 +6,13 @@
   "name": "Rusty Cargo Winch",
   "type": "prop",
   "asset": {
-    "path": "",
+    "path": "winch-broken.webp",
     "state": "missing-handle",
     "states": {
-      "missing-handle": "",
-      "working": "",
-      "operated": "",
-      "default": ""
+      "missing-handle": "winch-broken.webp",
+      "working": "winch-fixed.webp",
+      "operated": "winch-fixed.webp",
+      "default": "winch-broken.webp"
     }
   },
   "transform": {

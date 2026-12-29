@@ -6,7 +6,7 @@
     {
       "id": "beacon-activation-exterior",
       "name": "Beacon Activation / Never Was Reveal",
-      "video": "",
+      "video": "never-was-reveal.mp4",
       "trigger": "condition",
       "once": true,
       "skippable": true,

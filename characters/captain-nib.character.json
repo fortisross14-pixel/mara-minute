@@ -57,6 +57,92 @@
       "anchorY": 1,
       "allowHorizontalFlip": true,
       "sourceFacing": ""
+    },
+    "idle-with-hat": {
+      "name": "idle-with-hat",
+      "src": "nib-idle-with-hat.webp",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 10,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.35546875,
+        "y": 0.14453125,
+        "width": 0.2890625,
+        "height": 0.79296875
+      },
+      "contentBounds": {
+        "x": 0.35546875,
+        "y": 0.14453125,
+        "width": 0.2890625,
+        "height": 0.79296875
+      },
+      "contentPixelWidth": 148,
+      "contentPixelHeight": 406,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "",
+      "heightScale": 1.06
+    },
+    "talk-with-hat": {
+      "name": "talk-with-hat",
+      "src": "nib-talk-with-hat.webp",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 10,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.2890625,
+        "y": 0.142578125,
+        "width": 0.419921875,
+        "height": 0.794921875
+      },
+      "contentBounds": {
+        "x": 0.2890625,
+        "y": 0.142578125,
+        "width": 0.419921875,
+        "height": 0.794921875
+      },
+      "contentPixelWidth": 215,
+      "contentPixelHeight": 407,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "",
+      "heightScale": 1.06
     }
   },
   "defaultAnimation": "idle",

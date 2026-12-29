@@ -6,17 +6,17 @@
   "name": "Dock Maintenance Clutter",
   "type": "scenery",
   "asset": {
-    "path": "",
+    "path": "dock-clutter.webp",
     "state": "default",
     "states": {
-      "default": ""
+      "default": "dock-clutter.webp"
     }
   },
   "transform": {
-    "x": 882,
-    "y": 426,
-    "width": 220,
-    "height": 145,
+    "x": 917,
+    "y": 480,
+    "width": 150,
+    "height": 91,
     "z": 28,
     "opacity": 1,
     "visible": true,

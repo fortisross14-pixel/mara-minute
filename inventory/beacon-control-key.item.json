@@ -5,7 +5,7 @@
   "name": "Beacon Control Key",
   "description": "An old brass lighthouse control key. Surprisingly specific.",
   "pickupMessage": "You found the Beacon Control Key.",
-  "asset": "",
+  "asset": "beacon-control-key.webp",
   "cursorAsset": "",
   "initiallyOwned": false,
   "persistent": true,
