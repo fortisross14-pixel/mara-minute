@@ -12,6 +12,13 @@
       "with-handle": "fishbowl_handle.webp",
       "without-handle": "fishbowl_no_handle.webp",
       "default": "fishbowl_handle.webp"
+    },
+    "shadow": {
+      "width": 0.7,
+      "height": 0.12,
+      "opacity": 0.7,
+      "y": 0.84,
+      "x": 0.5
     }
   },
   "transform": {

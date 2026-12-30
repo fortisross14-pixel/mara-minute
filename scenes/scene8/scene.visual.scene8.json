@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-visual",
+  "sceneId": "scene8",
+  "canvas": {
+    "width": 1916,
+    "height": 821,
+    "backgroundColor": "#16202b"
+  },
+  "background": {
+    "path": "background.webp",
+    "fit": "stretch"
+  },
+  "titleScreen": {
+    "title": "",
+    "titleTransform": {
+      "x": 160,
+      "y": 120,
+      "width": 960,
+      "height": 110
+    },
+    "titleStyle": {
+      "fontSize": 54,
+      "color": "#f0dfb0",
+      "background": "transparent"
+    },
+    "newGame": {
+      "label": "New Game",
+      "transform": {
+        "x": 490,
+        "y": 560,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    },
+    "loadGame": {
+      "label": "Load Game",
+      "transform": {
+        "x": 490,
+        "y": 640,
+        "width": 300,
+        "height": 64
+      },
+      "style": {
+        "fontSize": 22,
+        "color": "#eee9dc",
+        "background": "#292d35"
+      }
+    }
+  },
+  "viewport": {
+    "followPlayer": true,
+    "zoom": 0.8,
+    "startX": 0,
+    "startY": 0,
+    "limits": {
+      "left": 0,
+      "top": 0,
+      "right": 1916,
+      "bottom": 821
+    }
+  },
+  "player": {
+    "characterObjectId": "mara",
+    "start": {
+      "x": 250,
+      "y": 700
+    },
+    "facing": "right"
+  },
+  "playerStart": {
+    "x": 250,
+    "y": 700
+  },
+  "spawnPoints": [
+    {
+      "id": "default",
+      "name": "From the lighthouse",
+      "x": 250,
+      "y": 700,
+      "facing": "right"
+    },
+    {
+      "id": "fromFoyer",
+      "name": "From the foyer",
+      "x": 1640,
+      "y": 625,
+      "facing": "left"
+    }
+  ],
+  "walkAreas": [
+    {
+      "id": "scene8-floor",
+      "name": "Floor",
+      "enabled": true,
+      "points": [
+        {
+          "x": 215,
+          "y": 640
+        },
+        {
+          "x": 420,
+          "y": 590
+        },
+        {
+          "x": 1000,
+          "y": 590
+        },
+        {
+          "x": 1860,
+          "y": 590
+        },
+        {
+          "x": 1890,
+          "y": 800
+        },
+        {
+          "x": 90,
+          "y": 800
+        }
+      ]
+    }
+  ],
+  "depthAreas": [
+    {
+      "id": "scene8-depth-back",
+      "name": "back",
+      "enabled": true,
+      "z": 28,
+      "points": [
+        {
+          "x": 0,
+          "y": 545
+        },
+        {
+          "x": 1916,
+          "y": 545
+        },
+        {
+          "x": 1916,
+          "y": 640
+        },
+        {
+          "x": 0,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "id": "scene8-depth-middle",
+      "name": "middle",
+      "enabled": true,
+      "z": 44,
+      "points": [
+        {
+          "x": 0,
+          "y": 640
+        },
+        {
+          "x": 1916,
+          "y": 640
+        },
+        {
+          "x": 1916,
+          "y": 710
+        },
+        {
+          "x": 0,
+          "y": 710
+        }
+      ]
+    },
+    {
+      "id": "scene8-depth-front",
+      "name": "front",
+      "enabled": true,
+      "z": 62,
+      "points": [
+        {
+          "x": 0,
+          "y": 710
+        },
+        {
+          "x": 1916,
+          "y": 710
+        },
+        {
+          "x": 1916,
+          "y": 821
+        },
+        {
+          "x": 0,
+          "y": 821
+        }
+      ]
+    }
+  ],
+  "scaleAreas": [
+    {
+      "id": "scene8-scale",
+      "name": "Whole floor: smaller when far away",
+      "enabled": true,
+      "topScale": 0.74,
+      "bottomScale": 1,
+      "points": [
+        {
+          "x": 0,
+          "y": 545
+        },
+        {
+          "x": 1916,
+          "y": 545
+        },
+        {
+          "x": 1916,
+          "y": 821
+        },
+        {
+          "x": 0,
+          "y": 821
+        }
+      ]
+    }
+  ],
+  "objectRefs": [
+    "mara",
+    "gangplank-exit",
+    "purser-lull",
+    "deck-clock",
+    "minute-crate",
+    "foyer-exit",
+    "lighthouse-view",
+    "ship-rail",
+    "portholes"
+  ]
+}

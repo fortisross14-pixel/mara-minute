@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene8",
+  "name": "The Never Was: Promenade Deck",
+  "notes": "Chapter 5, scene 1. Passenger card (Ch 1) + marlinspike (Ch 4) + oil can (Ch 4) + bottled minute move the ship’s clock from 4:17 to 4:18. Stand-in art until the painted version arrives.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-12-30T00:00:00Z",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "sceneType": "gameplay"
+}

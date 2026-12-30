@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene9",
+  "characterId": "gus",
+  "displayName": "Gus",
+  "entryNodeId": "steam",
+  "nodes": [
+    {
+      "id": "steam",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "steam-b1",
+          "speakerId": "gus",
+          "text": "You wish me to do what?"
+        },
+        {
+          "id": "steam-b2",
+          "speakerId": "mara",
+          "text": "Be an umbrella."
+        },
+        {
+          "id": "steam-b3",
+          "speakerId": "gus",
+          "text": "Against steam. Sideways. On a ship that doesn’t exist."
+        },
+        {
+          "id": "steam-b4",
+          "speakerId": "gus",
+          "text": "Finally. Weather worthy of me."
+        }
+      ],
+      "choices": [
+        {
+          "id": "steam-c1",
+          "text": "Hold steady, Gus.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

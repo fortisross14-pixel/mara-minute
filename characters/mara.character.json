@@ -182,7 +182,9 @@
       "anchorX": 0.5,
       "anchorY": 1,
       "allowHorizontalFlip": true,
-      "sourceFacing": "right"
+      "sourceFacing": "right",
+      "travelPerFrame": 0.0235,
+      "strideFrames": 48
     }
   },
   "defaultAnimation": "idle",

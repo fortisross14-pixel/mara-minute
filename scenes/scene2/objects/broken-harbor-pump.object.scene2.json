@@ -12,6 +12,13 @@
       "funnel-attached": "broken_pump.webp",
       "funnel-removed": "broken_pump_without.webp",
       "default": "broken_pump.webp"
+    },
+    "shadow": {
+      "width": 0.8,
+      "height": 0.14,
+      "opacity": 0.65,
+      "y": 0.98,
+      "x": 0.5
     }
   },
   "transform": {

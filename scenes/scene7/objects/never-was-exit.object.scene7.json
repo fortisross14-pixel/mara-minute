@@ -49,7 +49,7 @@
   },
   "character": null,
   "exit": {
-    "destinationSceneId": "scene0",
+    "destinationSceneId": "scene8",
     "spawnPointId": "default",
     "transition": "fade",
     "walkFirst": true,
@@ -57,5 +57,5 @@
     "hiddenUntilAvailable": true,
     "blockedMessage": ""
   },
-  "notes": "End of the lighthouse chapter: appears once the beacon reveals The Never Was. Leads back to the title screen until the next chapter exists."
+  "notes": "Appears once the beacon reveals The Never Was. Leads to chapter 5."
 }

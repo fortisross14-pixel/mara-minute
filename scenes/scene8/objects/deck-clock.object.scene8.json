@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene8",
+  "id": "deck-clock",
+  "name": "Deck Clock",
+  "type": "prop",
+  "asset": {
+    "path": "clock-stuck.webp",
+    "state": "stuck",
+    "states": {
+      "stuck": "clock-stuck.webp",
+      "ticking": "clock-ticking.webp",
+      "moved": "clock-moved.webp",
+      "default": "clock-stuck.webp"
+    },
+    "shadow": {
+      "width": 0.6,
+      "height": 0.07
+    },
+    "shade": "right"
+  },
+  "transform": {
+    "x": 1010,
+    "y": 205,
+    "width": 205,
+    "height": 355,
+    "z": 24,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Deck Clock",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1080,
+    "y": 620,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

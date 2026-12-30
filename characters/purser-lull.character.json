@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-character",
+  "id": "purser-lull",
+  "name": "Purser Lull",
+  "playable": false,
+  "walkSpeed": 160,
+  "defaultFacing": "left",
+  "notes": "Purser of The Never Was. Serenely polite; for her it has always been 4:17.",
+  "assets": {
+    "portrait": "",
+    "idle": "",
+    "walkLeft": "",
+    "walkRight": "",
+    "walkUp": "",
+    "walkDown": ""
+  },
+  "animations": {
+    "idle": {
+      "name": "idle",
+      "src": "purser-idle.webp",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 10,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.40625,
+        "y": 0.1484375,
+        "width": 0.2109375,
+        "height": 0.779296875
+      },
+      "contentBounds": {
+        "x": 0.40625,
+        "y": 0.1484375,
+        "width": 0.2109375,
+        "height": 0.779296875
+      },
+      "contentPixelWidth": 108,
+      "contentPixelHeight": 399,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "right",
+      "heightScale": 1
+    },
+    "talk": {
+      "name": "talk",
+      "src": "purser-talk.webp",
+      "columns": 5,
+      "rows": 5,
+      "frames": 25,
+      "fps": 10,
+      "loop": true,
+      "loopDelaySeconds": 0,
+      "frameWidth": 0,
+      "frameHeight": 0,
+      "detectedContentBounds": {
+        "x": 0.40625,
+        "y": 0.14453125,
+        "width": 0.294921875,
+        "height": 0.78515625
+      },
+      "contentBounds": {
+        "x": 0.40625,
+        "y": 0.14453125,
+        "width": 0.294921875,
+        "height": 0.78515625
+      },
+      "contentPixelWidth": 151,
+      "contentPixelHeight": 402,
+      "framePixelWidth": 512,
+      "framePixelHeight": 512,
+      "sheetCropPixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "sourceSheetPixelWidth": 0,
+      "sourceSheetPixelHeight": 0,
+      "croppedSheetPixelWidth": 0,
+      "croppedSheetPixelHeight": 0,
+      "anchorX": 0.5,
+      "anchorY": 1,
+      "allowHorizontalFlip": true,
+      "sourceFacing": "right",
+      "heightScale": 1
+    }
+  },
+  "defaultAnimation": "idle",
+  "actionAnimations": {
+    "walk": "walk",
+    "look": "look",
+    "pickUp": "pickup",
+    "give": "give",
+    "use": "interact",
+    "open": "interact",
+    "close": "interact",
+    "push": "interact",
+    "pull": "interact",
+    "talk": "talk"
+  },
+  "idleVariants": [],
+  "textColor": "#ff9db0"
+}

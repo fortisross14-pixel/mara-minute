@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene8",
+  "variables": [
+    {
+      "id": "deckIntroSeen",
+      "name": "deckIntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "cardChecked",
+      "name": "cardChecked",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "clockOiled",
+      "name": "clockOiled",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "clockMoved",
+      "name": "clockMoved",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "crateOpen",
+      "name": "crateOpen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "minuteTaken",
+      "name": "minuteTaken",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "boarded",
+      "name": "boarded",
+      "type": "boolean",
+      "initialValue": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s8-intro",
+      "name": "S8 intro",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "deckIntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "deck-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-talk-first",
+      "name": "S8 talk first",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "cardChecked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-talk-waiting",
+      "name": "S8 talk waiting",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "cardChecked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "waiting"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-talk-board",
+      "name": "S8 talk board",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "cardChecked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "boarded",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "all-aboard"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-talk-after",
+      "name": "S8 talk after",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "boarded",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "after"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-give-card-early",
+      "name": "S8 give card early",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "give",
+        "itemId": "never-was-passenger-card",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "cardChecked",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "card-early"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-give-card-board",
+      "name": "S8 give card board",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "give",
+        "itemId": "never-was-passenger-card",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "boarded",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "cardChecked",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "all-aboard"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-give-photo",
+      "name": "S8 give photo",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "give",
+        "itemId": "vellum-photograph",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Purser Lull: The Director! Not on duty, madam. Do ask me again inside."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-look-stuck",
+      "name": "S8 clock look stuck",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: 4:17. The hands are welded in place by salt. It needs oil, and possibly an apology."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-look-ticking",
+      "name": "S8 clock look ticking",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It ticks, reaches the end of 4:17, and starts 4:17 again. There’s no next minute for it to go to."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-look-moved",
+      "name": "S8 clock look moved",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: 4:18. I have personally delivered a minute. Pindle would want a receipt."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-use-stuck",
+      "name": "S8 clock use stuck",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Won’t budge. The salt got here first."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-use-ticking",
+      "name": "S8 clock use ticking",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I push it to 4:18. It politely goes back. You can’t point at a minute that isn’t there."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-oil",
+      "name": "S8 clock oil",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "keepers-oil-can",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "clockOiled",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "deck-clock",
+          "value": "ticking"
+        },
+        {
+          "type": "removeItem",
+          "targetId": "keepers-oil-can",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That’s the last of the oil."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The clock ticks. 4:17. 4:17. 4:17."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It works. It just has nowhere to go."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-minute-early",
+      "name": "S8 clock minute early",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "bottled-minute",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The hands can’t move yet. No sense spilling a perfectly good minute."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-minute",
+      "name": "S8 clock minute",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "bottled-minute",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockOiled",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "bottled-minute",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "clockMoved",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "deck-clock",
+          "value": "moved"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "minute-returns"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-clock-watch",
+      "name": "S8 clock watch",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "deck-clock",
+        "verb": "use",
+        "itemId": "cracked-pocket-watch",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "clockMoved",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: My watch says 4:17 too. Two broken clocks agreeing is not evidence."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-look-shut",
+      "name": "S8 crate look shut",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: SPECIAL TRANSFER 417. Nailed shut, and it’s humming. Crates shouldn’t hum."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-shut-open",
+      "name": "S8 crate shut open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nailed shut. I need something with a point and no sense of delicacy."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-shut-use",
+      "name": "S8 crate shut use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nailed shut. I need something with a point and no sense of delicacy."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-shut-pickup",
+      "name": "S8 crate shut pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Nailed shut. I need something with a point and no sense of delicacy."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-pry",
+      "name": "S8 crate pry",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "use",
+        "itemId": "rusty-marlinspike",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "crateOpen",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "minute-crate",
+          "value": "open"
+        },
+        {
+          "type": "removeItem",
+          "targetId": "rusty-marlinspike",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lid comes up. So does the end of the marlinspike."
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "crate-reveal"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-look-open",
+      "name": "S8 crate look open",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Dozens of jars. 4:18 MONDAY. 4:18 TUESDAY. He’s been stealing them one day at a time."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-empty-pickup",
+      "name": "S8 crate empty pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: One is borrowing. Two is a hobby."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-empty-use",
+      "name": "S8 crate empty use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: One is borrowing. Two is a hobby."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-empty-open",
+      "name": "S8 crate empty open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: One is borrowing. Two is a hobby."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-take-pickup",
+      "name": "S8 crate take pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "bottled-minute",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Tuesday’s. I don’t remember missing it, which I suppose is the point."
+        },
+        {
+          "type": "setVariable",
+          "targetId": "minuteTaken",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-take-use",
+      "name": "S8 crate take use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "bottled-minute",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Tuesday’s. I don’t remember missing it, which I suppose is the point."
+        },
+        {
+          "type": "setVariable",
+          "targetId": "minuteTaken",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-crate-take-open",
+      "name": "S8 crate take open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "minute-crate",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "crateOpen",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "minuteTaken",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "bottled-minute",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Tuesday’s. I don’t remember missing it, which I suppose is the point."
+        },
+        {
+          "type": "setVariable",
+          "targetId": "minuteTaken",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s8-look-lighthouse",
+      "name": "S8 look lighthouse",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "lighthouse-view",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The beacon’s still holding the ship. Nib is down there somewhere, bravely not helping."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-look-rail",
+      "name": "S8 look rail",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "ship-rail",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The railing is solid. The sea under it isn’t entirely sure."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-look-portholes",
+      "name": "S8 look portholes",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "portholes",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A ballroom, set for hundreds. The candles are lit. Nobody has ever sat down."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-look-doors",
+      "name": "S8 look doors",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "foyer-exit",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "boarded",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The foyer. Warm light, brass handles, and a purser who takes doors personally."
+        }
+      ]
+    },
+    {
+      "id": "r-s8-foyer-open",
+      "name": "S8 foyer open",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "boarded",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": []
+    }
+  ]
+}

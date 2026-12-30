@@ -896,6 +896,86 @@
           "value": "Mara: Department tags. Recent. Not subtle."
         }
       ]
+    },
+    {
+      "id": "r-s6-look-cargo-tag",
+      "name": "S6 look cargo tag",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "cargo-tag-prop",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Cargo Tag 417. Same number as the transfer. It’s hanging by one tired bit of string."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-take-cargo-tag-pickup",
+      "name": "S6 take cargo tag pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "cargo-tag-prop",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "cargo-tag-417",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "cargo-tag-prop",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: If the Department moves cargo with this, it might move me."
+        }
+      ]
+    },
+    {
+      "id": "r-s6-take-cargo-tag-use",
+      "name": "S6 take cargo tag use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "cargo-tag-prop",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "cargo-tag-417",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "cargo-tag-prop",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: If the Department moves cargo with this, it might move me."
+        }
+      ]
     }
   ]
 }

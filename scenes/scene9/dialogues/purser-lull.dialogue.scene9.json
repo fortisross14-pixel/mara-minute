@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene9",
+  "characterId": "purser-lull",
+  "displayName": "Purser Lull",
+  "entryNodeId": "topics",
+  "nodes": [
+    {
+      "id": "topics",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "topics-b1",
+          "speakerId": "purser-lull",
+          "text": "How may I help? I’ve waited ever so long to say that."
+        }
+      ],
+      "choices": [
+        {
+          "id": "topics-c1",
+          "text": "Where are the passengers?",
+          "targetNodeId": "passengers",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "topics-c2",
+          "text": "What is this ship for?",
+          "targetNodeId": "ship",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "topics-c3",
+          "text": "Where is Director Vellum?",
+          "targetNodeId": "vellum",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "topics-c4",
+          "text": "What’s the Clock Hold?",
+          "targetNodeId": "hold",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "topics-c5",
+          "text": "That’s all.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "passengers",
+      "x": 440,
+      "y": 100,
+      "beats": [
+        {
+          "id": "passengers-b1",
+          "speakerId": "purser-lull",
+          "text": "Expected, madam. Four hundred and seventeen of them."
+        },
+        {
+          "id": "passengers-b2",
+          "speakerId": "mara",
+          "text": "Since when?"
+        },
+        {
+          "id": "passengers-b3",
+          "speakerId": "purser-lull",
+          "text": "Since 4:17."
+        }
+      ],
+      "choices": [
+        {
+          "id": "passengers-c1",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "x": 760,
+      "y": 100,
+      "beats": [
+        {
+          "id": "ship-b1",
+          "speakerId": "purser-lull",
+          "text": "She was going to sail. Then the minute she sailed in was taken out."
+        },
+        {
+          "id": "ship-b2",
+          "speakerId": "mara",
+          "text": "So she never left."
+        },
+        {
+          "id": "ship-b3",
+          "speakerId": "purser-lull",
+          "text": "She never was, madam. It’s painted on the front."
+        }
+      ],
+      "choices": [
+        {
+          "id": "ship-c1",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "vellum",
+      "x": 1080,
+      "y": 100,
+      "beats": [
+        {
+          "id": "vellum-b1",
+          "speakerId": "purser-lull",
+          "text": "I couldn’t place the name. I am better with faces."
+        }
+      ],
+      "choices": [
+        {
+          "id": "vellum-c1",
+          "text": "I might have a picture.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "x": 120,
+      "y": 360,
+      "beats": [
+        {
+          "id": "photo-b1",
+          "speakerId": "purser-lull",
+          "text": "Ah! The Director. He goes straight down in the service lift."
+        },
+        {
+          "id": "photo-b2",
+          "speakerId": "mara",
+          "text": "Can I?"
+        },
+        {
+          "id": "photo-b3",
+          "speakerId": "purser-lull",
+          "text": "It only carries cargo. He wears a tag. It doesn’t suit him."
+        }
+      ],
+      "choices": [
+        {
+          "id": "photo-c1",
+          "text": "Good to know.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "x": 440,
+      "y": 360,
+      "beats": [
+        {
+          "id": "hold-b1",
+          "speakerId": "purser-lull",
+          "text": "It’s where the jars go. He is building a Clock that chooses which minutes happen."
+        },
+        {
+          "id": "hold-b2",
+          "speakerId": "mara",
+          "text": "And the ones it doesn’t choose?"
+        },
+        {
+          "id": "hold-b3",
+          "speakerId": "purser-lull",
+          "text": "Well, madam. Look at us."
+        }
+      ],
+      "choices": [
+        {
+          "id": "hold-c1",
+          "text": "Back.",
+          "targetNodeId": "topics",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,13 @@
     "state": "default",
     "states": {
       "default": "side_table.webp"
+    },
+    "shadow": {
+      "width": 1,
+      "height": 0.16,
+      "opacity": 0.6,
+      "y": 0.98,
+      "x": 0.5
     }
   },
   "transform": {

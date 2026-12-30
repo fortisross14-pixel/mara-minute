@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "keepers-oil-can",
+  "name": "Keeper’s Oil Can",
+  "description": "Brass, dented, and still a third full. Somebody loved a machine once.",
+  "pickupMessage": "You picked up the Keeper’s Oil Can.",
+  "asset": "oil-can.webp",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": false,
+    "pickUp": false,
+    "give": false,
+    "open": false,
+    "close": false,
+    "push": false,
+    "pull": false
+  },
+  "folder": "Chapter 5",
+  "sourceSceneId": "scene5"
+}

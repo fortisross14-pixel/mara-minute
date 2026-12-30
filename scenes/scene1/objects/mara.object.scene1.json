@@ -51,7 +51,7 @@
     "characterId": "mara",
     "displayName": "Mara Quibble",
     "role": "playable",
-    "walkSpeed": 350
+    "walkSpeed": 290
   },
   "exit": null,
   "notes": "Playable character instance."

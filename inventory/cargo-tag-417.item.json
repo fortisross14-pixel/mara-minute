@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "cargo-tag-417",
+  "name": "Cargo Tag 417",
+  "description": "A brass Department tag: CARGO 417. It gets things moved without questions.",
+  "pickupMessage": "You picked up Cargo Tag 417.",
+  "asset": "cargo-tag.webp",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": false,
+    "pickUp": false,
+    "give": false,
+    "open": false,
+    "close": false,
+    "push": false,
+    "pull": false
+  },
+  "folder": "Chapter 5",
+  "sourceSceneId": "scene6"
+}

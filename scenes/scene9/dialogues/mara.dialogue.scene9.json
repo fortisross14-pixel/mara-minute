@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene9",
+  "characterId": "mara",
+  "displayName": "Mara",
+  "entryNodeId": "foyer-intro",
+  "nodes": [
+    {
+      "id": "foyer-intro",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "foyer-intro-b1",
+          "speakerId": "mara",
+          "text": "It’s beautiful. It smells of polish and nobody."
+        },
+        {
+          "id": "foyer-intro-b2",
+          "speakerId": "purser-lull",
+          "text": "Welcome aboard! Please sign the register. Oh. You already have."
+        },
+        {
+          "id": "foyer-intro-b3",
+          "speakerId": "mara",
+          "text": "I what?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "foyer-intro-c1",
+          "text": "Look around.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "foyerIntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "x": 440,
+      "y": 100,
+      "beats": [
+        {
+          "id": "register-b1",
+          "speakerId": "mara",
+          "text": "One name in the whole book. “M. Quibble. Arrived 4:18.”"
+        },
+        {
+          "id": "register-b2",
+          "speakerId": "mara",
+          "text": "That’s my handwriting. The ink is dry. I got here five minutes ago."
+        },
+        {
+          "id": "register-b3",
+          "speakerId": "mara",
+          "text": "Under “destination” it says: Clock Hold."
+        }
+      ],
+      "choices": [
+        {
+          "id": "register-c1",
+          "text": "Close the book.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "going-down",
+      "x": 760,
+      "y": 100,
+      "beats": [
+        {
+          "id": "going-down-b1",
+          "speakerId": "gus",
+          "text": "Collect me, please. I refuse to be left propping up plumbing."
+        },
+        {
+          "id": "going-down-b2",
+          "speakerId": "mara",
+          "text": "Come on, Gus. We’re going down."
+        },
+        {
+          "id": "going-down-b3",
+          "speakerId": "purser-lull",
+          "text": "Mind the Clock, madam! The Director says it’s nearly finished."
+        },
+        {
+          "id": "going-down-b4",
+          "speakerId": "mara",
+          "text": "Finished doing what?"
+        },
+        {
+          "id": "going-down-b5",
+          "speakerId": "mara",
+          "text": "Did you hear that? Far below. Something enormous just ticked. Once."
+        }
+      ],
+      "choices": [
+        {
+          "id": "going-down-c1",
+          "text": "Go down. (End of the story so far)",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "giveItem",
+              "targetId": "gus-umbrella",
+              "value": ""
+            },
+            {
+              "type": "hideObject",
+              "targetId": "gus-shield",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "neverWasFoyerComplete",
+              "value": "true"
+            },
+            {
+              "type": "changeScene",
+              "targetId": "default",
+              "value": "scene0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

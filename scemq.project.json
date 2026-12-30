@@ -54,6 +54,18 @@
       "name": "Lighthouse Beacon Room",
       "folder": "scene7",
       "sceneType": "gameplay"
+    },
+    {
+      "id": "scene8",
+      "name": "The Never Was: Promenade Deck",
+      "folder": "scene8",
+      "sceneType": "gameplay"
+    },
+    {
+      "id": "scene9",
+      "name": "The Never Was: Grand Foyer",
+      "folder": "scene9",
+      "sceneType": "gameplay"
     }
   ]
 }

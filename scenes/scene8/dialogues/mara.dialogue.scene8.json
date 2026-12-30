@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene8",
+  "characterId": "mara",
+  "displayName": "Mara",
+  "entryNodeId": "deck-intro",
+  "nodes": [
+    {
+      "id": "deck-intro",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "deck-intro-b1",
+          "speakerId": "mara",
+          "text": "A gangplank. From a lighthouse. To a ship that isn’t on any map."
+        },
+        {
+          "id": "deck-intro-b2",
+          "speakerId": "captain-nib",
+          "text": "I shall remain below, Miss Quibble! Extremely below!"
+        },
+        {
+          "id": "deck-intro-b3",
+          "speakerId": "mara",
+          "text": "Thank you, Captain."
+        },
+        {
+          "id": "deck-intro-b4",
+          "speakerId": "purser-lull",
+          "text": "Good afternoon, madam. You are early."
+        }
+      ],
+      "choices": [
+        {
+          "id": "deck-intro-c1",
+          "text": "Step aboard.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "setVariable",
+              "targetId": "deckIntroSeen",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crate-reveal",
+      "x": 440,
+      "y": 100,
+      "beats": [
+        {
+          "id": "crate-reveal-b1",
+          "speakerId": "mara",
+          "text": "Jars. Glowing jars."
+        },
+        {
+          "id": "crate-reveal-b2",
+          "speakerId": "mara",
+          "text": "“4:18, Monday. 4:18, Tuesday. Property of Director H. Vellum.”"
+        },
+        {
+          "id": "crate-reveal-b3",
+          "speakerId": "mara",
+          "text": "The missing minute isn’t missing. It’s been bottled."
+        }
+      ],
+      "choices": [
+        {
+          "id": "crate-reveal-c1",
+          "text": "That’s going in the report.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "minute-returns",
+      "x": 760,
+      "y": 100,
+      "beats": [
+        {
+          "id": "minute-returns-b1",
+          "speakerId": "mara",
+          "text": "Go on. Home you go."
+        },
+        {
+          "id": "minute-returns-b2",
+          "speakerId": "purser-lull",
+          "text": "Oh."
+        },
+        {
+          "id": "minute-returns-b3",
+          "speakerId": "purser-lull",
+          "text": "Oh, madam. It’s 4:18."
+        },
+        {
+          "id": "minute-returns-b4",
+          "speakerId": "mara",
+          "text": "My watch just ticked. Once."
+        }
+      ],
+      "choices": [
+        {
+          "id": "minute-returns-c1",
+          "text": "Better late than never.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,15 @@
       "rulers-present": "vase_rulers.webp",
       "rulers-removed": "vase_empty.webp",
       "default": "vase_rulers.webp"
-    }
+    },
+    "shadow": {
+      "width": 0.8,
+      "height": 0.14,
+      "opacity": 0.5,
+      "y": 0.98,
+      "x": 0.5
+    },
+    "shade": "left"
   },
   "transform": {
     "x": 1791,

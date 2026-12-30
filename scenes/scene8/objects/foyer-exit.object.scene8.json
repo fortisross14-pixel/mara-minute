@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene8",
+  "id": "foyer-exit",
+  "name": "Foyer Doors",
+  "type": "exit",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1540,
+    "y": 150,
+    "width": 220,
+    "height": 410,
+    "z": 21,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Foyer Doors",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1650,
+    "y": 600,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": {
+    "destinationSceneId": "scene9",
+    "spawnPointId": "default",
+    "transition": "fade",
+    "walkFirst": true,
+    "availabilityRuleId": "r-s8-foyer-open",
+    "hiddenUntilAvailable": false,
+    "blockedMessage": "Purser Lull: Boarding is at 4:18, madam. It is 4:17."
+  },
+  "notes": ""
+}

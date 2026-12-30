@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene9",
+  "id": "service-lift",
+  "name": "Service Lift",
+  "type": "prop",
+  "asset": {
+    "path": "lift-shut.webp",
+    "state": "shut",
+    "states": {
+      "shut": "lift-shut.webp",
+      "open": "lift-open.webp",
+      "default": "lift-shut.webp"
+    },
+    "shade": "right"
+  },
+  "transform": {
+    "x": 1505,
+    "y": 215,
+    "width": 250,
+    "height": 345,
+    "z": 22,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Service Lift",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1640,
+    "y": 625,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

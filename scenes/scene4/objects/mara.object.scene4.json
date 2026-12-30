@@ -51,7 +51,7 @@
     "characterId": "mara",
     "displayName": "Mara Quibble",
     "role": "playable",
-    "walkSpeed": 190
+    "walkSpeed": 257
   },
   "exit": null,
   "notes": "Playable protagonist, just off the ferry."

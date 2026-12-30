@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene9",
+  "id": "gus-shield",
+  "name": "Gus",
+  "type": "prop",
+  "asset": {
+    "path": "gus-open.webp",
+    "state": "default",
+    "states": {
+      "default": "gus-open.webp"
+    },
+    "shade": "right"
+  },
+  "transform": {
+    "x": 1400,
+    "y": 240,
+    "width": 190,
+    "height": 190,
+    "z": 38,
+    "opacity": 1,
+    "visible": false,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Gus",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1400,
+    "y": 650,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

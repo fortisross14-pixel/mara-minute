@@ -10,6 +10,13 @@
     "state": "default",
     "states": {
       "default": "umbrella-stand-empty.webp"
+    },
+    "shadow": {
+      "width": 0.75,
+      "height": 0.14,
+      "opacity": 0.6,
+      "y": 0.97,
+      "x": 0.5
     }
   },
   "transform": {

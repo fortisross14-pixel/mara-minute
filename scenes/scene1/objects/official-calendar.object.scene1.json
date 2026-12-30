@@ -12,7 +12,8 @@
       "today": "date_09.webp",
       "tomorrow": "date_10.webp",
       "default": "date_09.webp"
-    }
+    },
+    "shade": "left"
   },
   "transform": {
     "x": 547,

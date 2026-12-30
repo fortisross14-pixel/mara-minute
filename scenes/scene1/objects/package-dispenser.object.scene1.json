@@ -14,7 +14,8 @@
       "package-released": "packaging_open.webp",
       "empty": "packaging_open.webp",
       "default": "packaging_closed.webp"
-    }
+    },
+    "shade": "left"
   },
   "transform": {
     "x": 1095,

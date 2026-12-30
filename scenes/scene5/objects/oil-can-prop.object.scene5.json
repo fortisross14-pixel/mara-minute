@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene5",
+  "id": "oil-can-prop",
+  "name": "Oil Can",
+  "type": "prop",
+  "asset": {
+    "path": "oil-can.webp",
+    "state": "default",
+    "states": {
+      "default": "oil-can.webp"
+    },
+    "shadow": {
+      "width": 0.8,
+      "height": 0.2,
+      "opacity": 0.7
+    },
+    "shade": "right",
+    "filter": "brightness(.8)"
+  },
+  "transform": {
+    "x": 1510,
+    "y": 560,
+    "width": 74,
+    "height": 74,
+    "z": 31,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Oil Can",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1450,
+    "y": 860,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": "Used on the ship’s deck clock in chapter 5."
+}

@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-dialogue",
+  "sceneId": "scene8",
+  "characterId": "purser-lull",
+  "displayName": "Purser Lull",
+  "entryNodeId": "welcome",
+  "nodes": [
+    {
+      "id": "welcome",
+      "x": 120,
+      "y": 100,
+      "beats": [
+        {
+          "id": "welcome-b1",
+          "speakerId": "purser-lull",
+          "text": "Welcome to The Never Was. I am Purser Lull."
+        },
+        {
+          "id": "welcome-b2",
+          "speakerId": "mara",
+          "text": "I’m Mara Quibble. I think I’m expected."
+        },
+        {
+          "id": "welcome-b3",
+          "speakerId": "purser-lull",
+          "text": "Everybody is expected, madam. Nobody has come yet. May I see your passenger card?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "welcome-c1",
+          "text": "I’ll find it.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "card-early",
+      "x": 440,
+      "y": 100,
+      "beats": [
+        {
+          "id": "card-early-b1",
+          "speakerId": "purser-lull",
+          "text": "A genuine card. How lovely. I have only seen the drawing."
+        },
+        {
+          "id": "card-early-b2",
+          "speakerId": "purser-lull",
+          "text": "Boarding begins at 4:18."
+        },
+        {
+          "id": "card-early-b3",
+          "speakerId": "mara",
+          "text": "And what time is it now?"
+        },
+        {
+          "id": "card-early-b4",
+          "speakerId": "purser-lull",
+          "text": "4:17."
+        },
+        {
+          "id": "card-early-b5",
+          "speakerId": "mara",
+          "text": "How long has it been 4:17?"
+        },
+        {
+          "id": "card-early-b6",
+          "speakerId": "purser-lull",
+          "text": "It has always been 4:17, madam."
+        }
+      ],
+      "choices": [
+        {
+          "id": "card-early-c1",
+          "text": "Then I’ll need to fix that.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "x": 760,
+      "y": 100,
+      "beats": [
+        {
+          "id": "waiting-b1",
+          "speakerId": "purser-lull",
+          "text": "Yes, madam?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "waiting-c1",
+          "text": "When will it be 4:18?",
+          "targetNodeId": "when",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "waiting-c2",
+          "text": "What’s in that crate?",
+          "targetNodeId": "crate",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "waiting-c3",
+          "text": "Who sent the ship here?",
+          "targetNodeId": "who",
+          "condition": null,
+          "actions": []
+        },
+        {
+          "id": "waiting-c4",
+          "text": "I’ll wait.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "x": 1080,
+      "y": 100,
+      "beats": [
+        {
+          "id": "when-b1",
+          "speakerId": "purser-lull",
+          "text": "When the deck clock says so. I go by the deck clock."
+        },
+        {
+          "id": "when-b2",
+          "speakerId": "mara",
+          "text": "The deck clock is stuck."
+        },
+        {
+          "id": "when-b3",
+          "speakerId": "purser-lull",
+          "text": "It is very consistent."
+        }
+      ],
+      "choices": [
+        {
+          "id": "when-c1",
+          "text": "Back.",
+          "targetNodeId": "waiting",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "crate",
+      "x": 120,
+      "y": 360,
+      "beats": [
+        {
+          "id": "crate-b1",
+          "speakerId": "purser-lull",
+          "text": "The Director’s cargo. I am told not to listen to it."
+        },
+        {
+          "id": "crate-b2",
+          "speakerId": "mara",
+          "text": "Listen to it?"
+        },
+        {
+          "id": "crate-b3",
+          "speakerId": "purser-lull",
+          "text": "It ticks, madam."
+        }
+      ],
+      "choices": [
+        {
+          "id": "crate-c1",
+          "text": "Back.",
+          "targetNodeId": "waiting",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "x": 440,
+      "y": 360,
+      "beats": [
+        {
+          "id": "who-b1",
+          "speakerId": "purser-lull",
+          "text": "A light calls us and we arrive. Then we have never been."
+        },
+        {
+          "id": "who-b2",
+          "speakerId": "mara",
+          "text": "Doesn’t that bother you?"
+        },
+        {
+          "id": "who-b3",
+          "speakerId": "purser-lull",
+          "text": "I expect it would, if there were time."
+        }
+      ],
+      "choices": [
+        {
+          "id": "who-c1",
+          "text": "Back.",
+          "targetNodeId": "waiting",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    },
+    {
+      "id": "all-aboard",
+      "x": 760,
+      "y": 360,
+      "beats": [
+        {
+          "id": "all-aboard-b1",
+          "speakerId": "purser-lull",
+          "text": "4:18. Boarding time."
+        },
+        {
+          "id": "all-aboard-b2",
+          "speakerId": "purser-lull",
+          "text": "I have practised this. All aboard!"
+        },
+        {
+          "id": "all-aboard-b3",
+          "speakerId": "purser-lull",
+          "text": "I’ll keep the card, if I may. It’s my first."
+        }
+      ],
+      "choices": [
+        {
+          "id": "all-aboard-c1",
+          "text": "Go ahead.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": [
+            {
+              "type": "removeItem",
+              "targetId": "never-was-passenger-card",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "targetId": "boarded",
+              "value": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "x": 1080,
+      "y": 360,
+      "beats": [
+        {
+          "id": "after-b1",
+          "speakerId": "purser-lull",
+          "text": "The foyer is through those doors, madam. I shall be at my desk. I have a desk!"
+        }
+      ],
+      "choices": [
+        {
+          "id": "after-c1",
+          "text": "Congratulations.",
+          "targetNodeId": "",
+          "condition": null,
+          "actions": []
+        }
+      ]
+    }
+  ]
+}

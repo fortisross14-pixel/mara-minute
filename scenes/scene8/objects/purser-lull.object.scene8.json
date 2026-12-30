@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene8",
+  "id": "purser-lull",
+  "name": "Purser Lull",
+  "type": "character",
+  "asset": {
+    "path": "",
+    "state": "default",
+    "states": {
+      "default": ""
+    }
+  },
+  "transform": {
+    "x": 1325,
+    "y": 262,
+    "width": 190,
+    "height": 380,
+    "z": 46,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": true,
+    "anchor": "bottom-center",
+    "anchorX": 0.5,
+    "anchorY": 1,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Purser Lull",
+    "actions": {},
+    "shape": "visual",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 1270,
+    "y": 690,
+    "facingMode": "manual",
+    "facing": "right"
+  },
+  "character": {
+    "characterId": "purser-lull",
+    "displayName": "Purser Lull",
+    "role": "npc",
+    "walkSpeed": 150
+  },
+  "exit": null,
+  "notes": ""
+}

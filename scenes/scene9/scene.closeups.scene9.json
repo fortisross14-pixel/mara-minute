@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-closeups",
+  "sceneId": "scene9",
+  "closeUps": [
+    {
+      "id": "lift-dial",
+      "name": "Service Lift Controls",
+      "modal": true,
+      "dimBackground": true,
+      "closeOnOutsideClick": true,
+      "pauseWorldInput": true,
+      "closeOnEscape": true,
+      "position": "center",
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "width": 560,
+        "height": 400
+      },
+      "style": {
+        "background": "#15202a",
+        "color": "#f0d59c",
+        "borderColor": "#b98535",
+        "borderRadius": 12
+      },
+      "elements": [
+        {
+          "id": "lift-title",
+          "type": "text",
+          "name": "SERVICE LIFT",
+          "label": "SERVICE LIFT",
+          "transform": {
+            "x": 40,
+            "y": 22,
+            "width": 480,
+            "height": 46,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 30,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "lift-sub",
+          "type": "text",
+          "name": "Set your time of arrival",
+          "label": "Set your time of arrival",
+          "transform": {
+            "x": 40,
+            "y": 66,
+            "width": 480,
+            "height": 30,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 17,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": ""
+        },
+        {
+          "id": "lift-d1",
+          "type": "numberStepper",
+          "name": "lift-d1",
+          "label": "",
+          "transform": {
+            "x": 55,
+            "y": 108,
+            "width": 130,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "liftDigit1",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "lift-d2",
+          "type": "numberStepper",
+          "name": "lift-d2",
+          "label": "",
+          "transform": {
+            "x": 215,
+            "y": 108,
+            "width": 130,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "liftDigit2",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "lift-d3",
+          "type": "numberStepper",
+          "name": "lift-d3",
+          "label": "",
+          "transform": {
+            "x": 375,
+            "y": 108,
+            "width": 130,
+            "height": 190,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 54,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "liftDigit3",
+          "number": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "wrap": true,
+            "pad": 0
+          }
+        },
+        {
+          "id": "lift-close",
+          "type": "closeButton",
+          "name": "Done",
+          "label": "Done",
+          "transform": {
+            "x": 205,
+            "y": 322,
+            "width": 150,
+            "height": 52,
+            "z": 25
+          },
+          "style": {
+            "fontSize": 20,
+            "background": "transparent",
+            "color": "#f0d59c"
+          },
+          "asset": "",
+          "assetFit": "contain",
+          "variableId": "",
+          "action": {
+            "type": "closeCloseUp",
+            "targetId": "",
+            "value": ""
+          }
+        }
+      ]
+    }
+  ]
+}

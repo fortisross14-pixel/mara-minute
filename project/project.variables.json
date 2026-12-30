@@ -37,6 +37,12 @@
       "name": "vellumBeaconLinkKnown",
       "type": "boolean",
       "initialValue": false
+    },
+    {
+      "id": "neverWasFoyerComplete",
+      "name": "neverWasFoyerComplete",
+      "type": "boolean",
+      "initialValue": false
     }
   ]
 }

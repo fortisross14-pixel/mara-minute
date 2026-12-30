@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-meta",
+  "sceneId": "scene9",
+  "name": "The Never Was: Grand Foyer",
+  "notes": "Chapter 5, scene 2. Gus blocks the steam, Cargo Tag 417 wakes the lift, and the letter’s advice (“trust the small things”) points to the small print on the schedule: 4:18. Ends the current build. Stand-in art until the painted version arrives.",
+  "audio": {
+    "music": "",
+    "ambient": "",
+    "sfx": []
+  },
+  "createdAt": "2026-12-30T00:00:00Z",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "sceneType": "gameplay"
+}

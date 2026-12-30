@@ -264,6 +264,7 @@
     "stamp-station",
     "freight-rail",
     "cargo-hatch",
-    "transfer-crate"
+    "transfer-crate",
+    "cargo-tag-prop"
   ]
 }

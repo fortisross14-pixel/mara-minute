@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-inventory-item",
+  "id": "bottled-minute",
+  "name": "Bottled Minute",
+  "description": "A warm glass jar holding sixty glowing seconds. The label says 4:18, TUESDAY.",
+  "pickupMessage": "You picked up a Bottled Minute.",
+  "asset": "bottled-minute.webp",
+  "cursorAsset": "",
+  "initiallyOwned": false,
+  "persistent": true,
+  "stackable": false,
+  "combinations": [],
+  "interactions": {
+    "look": true,
+    "use": true,
+    "talk": false,
+    "pickUp": false,
+    "give": false,
+    "open": false,
+    "close": false,
+    "push": false,
+    "pull": false
+  },
+  "folder": "Chapter 5",
+  "sourceSceneId": "scene8"
+}

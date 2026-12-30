@@ -41,6 +41,7 @@ jobs:
         working-directory: engine
         env:
           SCEMQ_BASE: ./
+          GAME_VERSION: 0.5.${{ github.run_number }}
         run: |
           npm ci
           npm test

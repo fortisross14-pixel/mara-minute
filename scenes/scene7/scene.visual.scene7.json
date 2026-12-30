@@ -91,6 +91,13 @@
       "x": 300,
       "y": 890,
       "facing": "right"
+    },
+    {
+      "id": "fromShip",
+      "name": "Back from The Never Was",
+      "x": 1120,
+      "y": 930,
+      "facing": "left"
     }
   ],
   "walkAreas": [

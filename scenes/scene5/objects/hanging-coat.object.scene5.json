@@ -6,11 +6,13 @@
   "name": "Hanging Keeper's Coat",
   "type": "prop",
   "asset": {
-    "path": "",
+    "path": "hanging-coat.webp",
     "state": "default",
     "states": {
-      "default": ""
-    }
+      "default": "hanging-coat.webp"
+    },
+    "filter": "brightness(.72)",
+    "shade": "right"
   },
   "transform": {
     "x": 120,

@@ -399,6 +399,86 @@
           "value": "Mara: Records and Shipping. Suspicion with shelves."
         }
       ]
+    },
+    {
+      "id": "r-s5-look-oil-can",
+      "name": "S5 look oil can",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "oil-can-prop",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The keeper’s oil can. Everything out here that moves has met it."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-take-oil-can-pickup",
+      "name": "S5 take oil can pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "oil-can-prop",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "keepers-oil-can",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "oil-can-prop",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Coming with me. The sea seizes things up."
+        }
+      ]
+    },
+    {
+      "id": "r-s5-take-oil-can-use",
+      "name": "S5 take oil can use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "oil-can-prop",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "giveItem",
+          "targetId": "keepers-oil-can",
+          "value": ""
+        },
+        {
+          "type": "hideObject",
+          "targetId": "oil-can-prop",
+          "value": ""
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Coming with me. The sea seizes things up."
+        }
+      ]
     }
   ]
 }

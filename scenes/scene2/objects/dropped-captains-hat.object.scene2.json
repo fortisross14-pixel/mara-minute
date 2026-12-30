@@ -11,6 +11,13 @@
     "states": {
       "dropped": "dropped_captains_hat.webp",
       "default": "dropped_captains_hat.webp"
+    },
+    "shadow": {
+      "width": 0.9,
+      "height": 0.25,
+      "opacity": 0.7,
+      "y": 0.92,
+      "x": 0.5
     }
   },
   "transform": {

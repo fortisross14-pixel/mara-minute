@@ -10,6 +10,13 @@
     "state": "default",
     "states": {
       "default": "ChatGPT-Image-Aug-14-2026-12_55_29-AM-6-.webp"
+    },
+    "shadow": {
+      "width": 0.9,
+      "height": 0.25,
+      "opacity": 0.6,
+      "y": 0.85,
+      "x": 0.5
     }
   },
   "transform": {

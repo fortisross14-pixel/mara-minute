@@ -3,7 +3,7 @@
   "kind": "scemq-inventory-item",
   "id": "blank-harbor-departure-slip",
   "name": "Blank Harbor Departure Slip",
-  "description": "Nib’s unsigned departure paperwork. Madame Brine must stamp it.",
+  "description": "Nib’s unstamped departure paperwork. Only the Department of Lost Causes can stamp it.",
   "pickupMessage": "You received a Blank Harbor Departure Slip.",
   "asset": "ChatGPT-Image-Aug-11-2026-12_06_20-AM-2-.webp",
   "cursorAsset": "",

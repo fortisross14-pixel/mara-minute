@@ -1,0 +1,1523 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-logic",
+  "sceneId": "scene9",
+  "variables": [
+    {
+      "id": "foyerIntroSeen",
+      "name": "foyerIntroSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "scheduleSeen",
+      "name": "scheduleSeen",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "letterReread",
+      "name": "letterReread",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "steamBlocked",
+      "name": "steamBlocked",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "liftPowered",
+      "name": "liftPowered",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "liftSet",
+      "name": "liftSet",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "liftKnown",
+      "name": "liftKnown",
+      "type": "boolean",
+      "initialValue": false
+    },
+    {
+      "id": "liftDigit1",
+      "name": "liftDigit1",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "liftDigit2",
+      "name": "liftDigit2",
+      "type": "number",
+      "initialValue": 0
+    },
+    {
+      "id": "liftDigit3",
+      "name": "liftDigit3",
+      "type": "number",
+      "initialValue": 0
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-s9-intro",
+      "name": "S9 intro",
+      "event": {
+        "type": "onEnterScene",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "foyerIntroSeen",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "foyer-intro"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-talk",
+      "name": "S9 talk",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "topics"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-give-photo",
+      "name": "S9 give photo",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "give",
+        "itemId": "vellum-photograph",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "liftKnown",
+          "value": "true"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "purser-lull",
+          "value": "photo"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-give-letter",
+      "name": "S9 give letter",
+      "event": {
+        "type": "onGive",
+        "targetType": "object",
+        "targetId": "purser-lull",
+        "verb": "give",
+        "itemId": "future-mara-letter",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Purser Lull: I couldn’t, madam. It’s addressed to you, by you. That’s very private."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-register",
+      "name": "S9 register",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "passenger-register",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "register"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-register-use",
+      "name": "S9 register use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "passenger-register",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’m already signed in. Apparently I’m very organised in the future."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-schedule-look",
+      "name": "S9 schedule look",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "sailing-schedule",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "letterReread",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "scheduleSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Boarding, 4:17. Dinner, 4:17. Dancing, 4:17. Clock Hold, 4:17."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Everything on this ship happens at once and never. I had a warning about schedules somewhere."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-schedule-small",
+      "name": "S9 schedule small",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "sailing-schedule",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "letterReread",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "scheduleSeen",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: “Trust the small things.” There’s small print at the very bottom."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: “Clock Hold departs 4:18.” Hello, small print."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-letter",
+      "name": "S9 letter",
+      "event": {
+        "type": "onLook",
+        "targetType": "inventory",
+        "targetId": "future-mara-letter",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "letterReread",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: “The clock is lying to you. Don’t trust the schedule. Trust the small things.”"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I could have just written the answer down. Thanks, me."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-keys",
+      "name": "S9 keys",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "key-rack",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Hundreds of cabin keys, none ever used. One hook is empty: Cabin 0, H. Vellum."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-stairs",
+      "name": "S9 stairs",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "grand-stairs",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Grand, sweeping, and roped off. The answer is usually where the cargo goes."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-emblem",
+      "name": "S9 emblem",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "ship-emblem",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: That gear. It’s on Vellum’s flag in the photograph. This is his ship."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-steam-look",
+      "name": "S9 steam look",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "steam-jet",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A burst pipe, right across the lift doors. I need something between me and that."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-steam-bare-use",
+      "name": "S9 steam bare use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "steam-jet",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’m fond of this hand."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-steam-bare-pickup",
+      "name": "S9 steam bare pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "steam-jet",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I’m fond of this hand."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-steam-gus",
+      "name": "S9 steam gus",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "steam-jet",
+        "verb": "use",
+        "itemId": "gus-umbrella",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "gus-umbrella",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "steamBlocked",
+          "value": "true"
+        },
+        {
+          "type": "setVisualState",
+          "targetId": "steam-jet",
+          "value": "blocked"
+        },
+        {
+          "type": "showObject",
+          "targetId": "gus-shield",
+          "value": ""
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "gus",
+          "value": "steam"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-gus-look",
+      "name": "S9 gus look",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "gus-shield",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Gus, holding back a steam pipe with pure disapproval."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-gus-talk",
+      "name": "S9 gus talk",
+      "event": {
+        "type": "onTalk",
+        "targetType": "object",
+        "targetId": "gus-shield",
+        "verb": "talk",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Gus: I am working. Converse faster."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-gus-take-pickup",
+      "name": "S9 gus take pickup",
+      "event": {
+        "type": "onPickUp",
+        "targetType": "object",
+        "targetId": "gus-shield",
+        "verb": "pickUp",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Gus: Not until you are inside that lift, madam."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-gus-take-use",
+      "name": "S9 gus take use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "gus-shield",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Gus: Not until you are inside that lift, madam."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-panel-off",
+      "name": "S9 panel off",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lift-panel",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: “CARGO ONLY. INSERT TAG.” The Records Room had transfer tags."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-panel-look-off",
+      "name": "S9 panel look off",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "lift-panel",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A dead dial and a slot. “CARGO ONLY. INSERT TAG.” Like the tag on that crate in the Records Room."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-panel-tag",
+      "name": "S9 panel tag",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lift-panel",
+        "verb": "use",
+        "itemId": "cargo-tag-417",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "removeItem",
+          "targetId": "cargo-tag-417",
+          "value": ""
+        },
+        {
+          "type": "setVariable",
+          "targetId": "liftPowered",
+          "value": "true"
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Clunk. The dial lights up."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: I am now officially cargo. Not my worst job title."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-panel-open-use",
+      "name": "S9 panel open use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "lift-panel",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "lift-dial",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s9-panel-open-look",
+      "name": "S9 panel open look",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "lift-panel",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "openCloseUp",
+          "targetId": "lift-dial",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-set",
+      "name": "S9 lift set",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "equals",
+          "value": "1"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "8"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "liftSet",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-unset-1",
+      "name": "S9 lift unset 1",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "notEquals",
+          "value": "4"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "liftSet",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-unset-2",
+      "name": "S9 lift unset 2",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "notEquals",
+          "value": "1"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "liftSet",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-unset-3",
+      "name": "S9 lift unset 3",
+      "event": {
+        "type": "onVariableChanged",
+        "targetType": "object",
+        "targetId": "",
+        "verb": "",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "notEquals",
+          "value": "8"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVariable",
+          "targetId": "liftSet",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-look",
+      "name": "S9 lift look",
+      "event": {
+        "type": "onLook",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "look",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: A service lift. Down is where they keep the thing I’m not supposed to let him start."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-steam-use",
+      "name": "S9 lift steam use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Not through that steam."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-dead-use",
+      "name": "S9 lift dead use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The doors won’t open. The controls beside them are dead."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-417-use",
+      "name": "S9 lift 417 use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "equals",
+          "value": "1"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift sinks, sighs, and opens on exactly the same foyer."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: 4:17 goes nowhere. The schedule lied."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong-use",
+      "name": "S9 lift wrong use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "notEquals",
+          "value": "7"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It wants a time. The right one."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong2-use",
+      "name": "S9 lift wrong2 use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "notEquals",
+          "value": "4"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong3-use",
+      "name": "S9 lift wrong3 use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "notEquals",
+          "value": "1"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-go-use",
+      "name": "S9 lift go use",
+      "event": {
+        "type": "onUse",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "use",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "service-lift",
+          "value": "open"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "going-down"
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-steam-open",
+      "name": "S9 lift steam open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: Not through that steam."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-dead-open",
+      "name": "S9 lift dead open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "false"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: The doors won’t open. The controls beside them are dead."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-417-open",
+      "name": "S9 lift 417 open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "equals",
+          "value": "1"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift sinks, sighs, and opens on exactly the same foyer."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: 4:17 goes nowhere. The schedule lied."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong-open",
+      "name": "S9 lift wrong open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "notEquals",
+          "value": "7"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        },
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "Mara: It wants a time. The right one."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong2-open",
+      "name": "S9 lift wrong2 open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "notEquals",
+          "value": "4"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-wrong3-open",
+      "name": "S9 lift wrong3 open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "false"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit3",
+          "op": "equals",
+          "value": "7"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit1",
+          "op": "equals",
+          "value": "4"
+        },
+        {
+          "left": "variable",
+          "key": "liftDigit2",
+          "op": "notEquals",
+          "value": "1"
+        }
+      ],
+      "actions": [
+        {
+          "type": "say",
+          "targetId": "",
+          "value": "The lift considers this, and declines."
+        }
+      ]
+    },
+    {
+      "id": "r-s9-lift-go-open",
+      "name": "S9 lift go open",
+      "event": {
+        "type": "onOpen",
+        "targetType": "object",
+        "targetId": "service-lift",
+        "verb": "open",
+        "itemId": "",
+        "bothWays": false
+      },
+      "conditions": [
+        {
+          "left": "variable",
+          "key": "steamBlocked",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftPowered",
+          "op": "equals",
+          "value": "true"
+        },
+        {
+          "left": "variable",
+          "key": "liftSet",
+          "op": "equals",
+          "value": "true"
+        }
+      ],
+      "actions": [
+        {
+          "type": "setVisualState",
+          "targetId": "service-lift",
+          "value": "open"
+        },
+        {
+          "type": "startDialogue",
+          "targetId": "mara",
+          "value": "going-down"
+        }
+      ]
+    }
+  ]
+}

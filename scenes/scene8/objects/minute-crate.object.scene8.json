@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.4",
+  "kind": "scemq-scene-object",
+  "sceneId": "scene8",
+  "id": "minute-crate",
+  "name": "Special Transfer Crate",
+  "type": "prop",
+  "asset": {
+    "path": "crate-shut.webp",
+    "state": "shut",
+    "states": {
+      "shut": "crate-shut.webp",
+      "open": "crate-open.webp",
+      "default": "crate-shut.webp"
+    },
+    "shadow": {
+      "width": 1.05,
+      "height": 0.2
+    },
+    "shade": "right"
+  },
+  "transform": {
+    "x": 560,
+    "y": 425,
+    "width": 260,
+    "height": 215,
+    "z": 40,
+    "opacity": 1,
+    "visible": true,
+    "flipX": false,
+    "locked": false,
+    "lockAspect": false,
+    "anchor": "top-left",
+    "anchorX": 0,
+    "anchorY": 0,
+    "aspectRatio": 0
+  },
+  "hotspot": {
+    "enabled": true,
+    "label": "Special Transfer Crate",
+    "actions": {},
+    "shape": "rect",
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    "alphaThreshold": 8
+  },
+  "interactionPoint": {
+    "x": 700,
+    "y": 690,
+    "facingMode": "auto",
+    "facing": "right"
+  },
+  "character": null,
+  "exit": null,
+  "notes": ""
+}

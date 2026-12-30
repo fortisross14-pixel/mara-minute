@@ -10,6 +10,13 @@
     "state": "default",
     "states": {
       "default": "buckets.webp"
+    },
+    "shadow": {
+      "width": 1,
+      "height": 0.18,
+      "opacity": 0.6,
+      "y": 0.98,
+      "x": 0.5
     }
   },
   "transform": {

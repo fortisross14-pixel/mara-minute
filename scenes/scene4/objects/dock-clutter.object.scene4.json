@@ -10,7 +10,15 @@
     "state": "default",
     "states": {
       "default": "dock-clutter.webp"
-    }
+    },
+    "shadow": {
+      "width": 1.02,
+      "height": 0.26,
+      "opacity": 0.75,
+      "y": 0.9,
+      "x": 0.5
+    },
+    "shade": "left"
   },
   "transform": {
     "x": 917,

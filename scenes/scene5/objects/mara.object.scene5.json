@@ -51,7 +51,7 @@
     "characterId": "mara",
     "displayName": "Mara Quibble",
     "role": "playable",
-    "walkSpeed": 390
+    "walkSpeed": 329
   },
   "exit": null,
   "notes": "Playable character in the lighthouse entry hall."

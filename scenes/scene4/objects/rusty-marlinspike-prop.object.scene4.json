@@ -10,14 +10,21 @@
     "state": "default",
     "states": {
       "default": "marlinspike.webp"
+    },
+    "shadow": {
+      "width": 0.95,
+      "height": 0.35,
+      "opacity": 0.7,
+      "y": 0.85,
+      "x": 0.5
     }
   },
   "transform": {
-    "x": 945,
-    "y": 530,
+    "x": 1048,
+    "y": 556,
     "width": 92,
     "height": 43,
-    "z": 26,
+    "z": 33,
     "opacity": 1,
     "visible": true,
     "flipX": false,
